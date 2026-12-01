@@ -1,0 +1,54 @@
+{
+  "split": "dev",
+  "variant": "hard",
+  "seed": 7,
+  "by_feature": {
+    "alt_format": 179,
+    "compound": 91,
+    "elliptical": 174,
+    "hedge": 109,
+    "short_year": 72,
+    "date_period": 70,
+    "distractor": 104
+  },
+  "per_company_requested": 40,
+  "tickers": [
+    "AAPL",
+    "XOM",
+    "WMT",
+    "PG",
+    "NFLX"
+  ],
+  "outputs": 200,
+  "claims": 796,
+  "outputs_with_error": 104,
+  "incorrect_claims": 123,
+  "by_operator": {
+    "number_perturb": 38,
+    "entity_swap": 29,
+    "period_shift": 21,
+    "scale_error": 35
+  },
+  "by_difficulty": {
+    "small": 11,
+    "medium": 14,
+    "large": 13
+  },
+  "by_metric": {
+    "operating_income": 64,
+    "eps_diluted": 72,
+    "cash": 72,
+    "net_income": 86,
+    "gross_profit": 18,
+    "total_assets": 87,
+    "capex": 94,
+    "revenue": 68,
+    "stockholders_equity": 83,
+    "operating_cash_flow": 90,
+    "total_equity": 62
+  },
+  "alias_table_version": "2026-12-01.2",
+  "alias_table_fingerprint": "347b9dff62a4365ce9a671e48d72a662f9ee623e0fa8a20ee550f33486e25a6d",
+  "dropped_year_collisions": 0,
+  "sha256": "a247375d61be1d9179ddc94bd2eb467838b2e690634f673278e6852996d91327"
+}

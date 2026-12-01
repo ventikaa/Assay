@@ -14,3 +14,4 @@ data/raw/
 data/
 *.sqlite
 !.env.example
+results/pilot/

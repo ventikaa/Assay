@@ -12,6 +12,7 @@ Order of operations for each request:
 
 from __future__ import annotations
 
+import threading
 from collections.abc import Mapping
 from dataclasses import dataclass
 from typing import Any, Protocol
@@ -89,6 +90,7 @@ class LLMClient:
         self.budget = budget
         self.offline = offline
         self.pricing_by_model = dict(pricing_by_model or {})
+        self._lock = threading.Lock()  # budget bookkeeping must be safe across threads
 
     def complete(self, request: LLMRequest) -> LLMResponse:
         key = cache_key(request.payload())
@@ -103,13 +105,15 @@ class LLMClient:
             )
         if self.offline:
             raise CacheMissError(f"offline mode and no cached answer for request {key[:12]}")
-        self.budget.check()
+        with self._lock:
+            self.budget.check()
         result = self.backend.complete(request)
-        self.budget.record(
-            result.input_tokens,
-            result.output_tokens,
-            self.pricing_by_model.get(request.model),
-        )
+        with self._lock:
+            self.budget.record(
+                result.input_tokens,
+                result.output_tokens,
+                self.pricing_by_model.get(request.model),
+            )
         self.cache.put(
             key,
             {

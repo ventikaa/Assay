@@ -1,0 +1,44 @@
+{
+  "split": "calibration",
+  "seed": 7,
+  "per_company_requested": 60,
+  "tickers": [
+    "MSFT",
+    "CAT",
+    "NKE",
+    "TTWO",
+    "WMG"
+  ],
+  "outputs": 300,
+  "claims": 1202,
+  "outputs_with_error": 147,
+  "incorrect_claims": 170,
+  "by_operator": {
+    "entity_swap": 41,
+    "scale_error": 37,
+    "period_shift": 48,
+    "number_perturb": 44
+  },
+  "by_difficulty": {
+    "small": 12,
+    "medium": 14,
+    "large": 18
+  },
+  "by_metric": {
+    "cash": 148,
+    "revenue": 135,
+    "capex": 127,
+    "stockholders_equity": 109,
+    "gross_profit": 71,
+    "total_assets": 142,
+    "operating_income": 82,
+    "operating_cash_flow": 116,
+    "eps_diluted": 93,
+    "net_income": 91,
+    "total_equity": 88
+  },
+  "alias_table_version": "2026-12-01.2",
+  "alias_table_fingerprint": "347b9dff62a4365ce9a671e48d72a662f9ee623e0fa8a20ee550f33486e25a6d",
+  "dropped_year_collisions": 0,
+  "sha256": "7a1e2685d7e2345a46cb95eea0d716508a9fcb30d6756d18a7bd53dd4fa2883a"
+}

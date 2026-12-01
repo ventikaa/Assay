@@ -12,3 +12,5 @@ Things deliberately left out of the first release, and what each would need.
 | MCP server and pytest plugin | Easy adoption by other systems | Thin adapters over the three interfaces |
 | Rego policy backend | Closed-world, default-deny decisions | Second implementation of the `Policy` interface |
 | Small distilled verifier | Cheaper and faster checking | Training data from teacher verdicts; license review |
+| Cash including restricted cash as its own metric | Rescues companies like P&G whose cash tag changed in 2019 | New metric and tags; not added to avoid fitting to individual companies after the freeze |
+| Company-specific revenue definitions | Walmart and Exxon report two revenue totals | A documented per-company rule about which total counts as revenue |

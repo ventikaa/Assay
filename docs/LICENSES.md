@@ -1,0 +1,24 @@
+# Licenses and terms
+
+Metadata below was read from the Hugging Face API on 2026-11-30. **It is a starting point, not a legal check.** For each row, open the model page, read the license line and the "intended use" or "limitations" section of the card, and fill in the last two columns yourself.
+
+| Component | Used for | License (HF metadata) | Notes from metadata | Card read? | Commercial use OK? |
+|---|---|---|---|---|---|
+| vectara/hallucination_evaluation_model (HHEM-2.1-Open) | grounding verifier | apache-2.0 | needs custom code (`trust_remote_code`): pin a specific revision | | |
+| BAAI/bge-small-en-v1.5 | embeddings | mit | | | |
+| BAAI/bge-reranker-base | reranking | mit | | | |
+| lytang/MiniCheck-Flan-T5-Large | optional grounding baseline | mit | | | |
+| bespokelabs/Bespoke-MiniCheck-7B | optional offline baseline only | **none listed in metadata** | earlier source called it non-commercial; read the card | | |
+
+## Data
+| Source | Terms to confirm |
+|---|---|
+| SEC EDGAR filings and XBRL data | SEC's own site terms and fair-access rules (identify yourself, stay under 10 requests per second). Confirm on sec.gov. |
+
+## API-served models (OpenRouter)
+Use is governed by OpenRouter's terms and each provider's terms. Generated benchmark outputs are your own data, but read the terms before publishing them. Models used are recorded in `docs/decisions/0001-model-selection.md`.
+
+## Rules
+- Prefer MIT or Apache-2.0 components for anything that might later be adapted elsewhere.
+- A non-commercial model may be used for private research comparisons, but is never a default dependency.
+- When a model needs `trust_remote_code`, pin the exact commit hash you reviewed.

@@ -60,11 +60,7 @@ class SecClient:
         load_dotenv()
         return cls(os.environ.get("SEC_USER_AGENT", ""), **kwargs)
 
-    def get_json(self, url: str) -> dict[str, Any]:
-        key = cache_key({"url": url})
-        hit = self._cache.get(key)
-        if hit is not None:
-            return hit
+    def _fetch(self, url: str) -> httpx.Response:
         wait = self._min_interval - (self._clock() - self._last_request)
         if wait > 0:
             self._sleep(wait)
@@ -72,11 +68,28 @@ class SecClient:
         self._last_request = self._clock()
         self.requests_made += 1
         response.raise_for_status()
-        data = response.json()
+        return response
+
+    def get_json(self, url: str) -> dict[str, Any]:
+        key = cache_key({"url": url})
+        hit = self._cache.get(key)
+        if hit is not None:
+            return hit
+        data = self._fetch(url).json()
         if not isinstance(data, dict):
             raise RuntimeError(f"unexpected response shape from {url}")
         self._cache.put(key, data)
         return data
+
+    def get_text(self, url: str) -> str:
+        """A document (for example a filing's HTML), cached on disk like JSON responses."""
+        key = cache_key({"url": url, "kind": "text"})
+        hit = self._cache.get(key)
+        if hit is not None:
+            return str(hit["text"])
+        text = self._fetch(url).text
+        self._cache.put(key, {"text": text})
+        return text
 
 
 @dataclass(frozen=True)
