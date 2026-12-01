@@ -20,6 +20,7 @@ from collections.abc import Sequence
 from dataclasses import dataclass
 from typing import Any
 
+from assay.core.interfaces import Verifier
 from assay.core.types import Claim, Evidence, Finding, FindingLabel
 from assay.corpus.filings import Chunk
 from assay.llm.backends import EmptyAnswerError
@@ -51,7 +52,7 @@ JUDGE_SCHEMA: dict[str, Any] = {
 
 def claim_sentence(text: str) -> str:
     """The claim without its 'According to X's annual report for fiscal Y:' lead-in."""
-    return text.split(": ", 1)[1] if ": " in text else text
+    return text.split(": ", 1)[1] if ": " in text else text  # works for both lead-in forms
 
 
 @dataclass
@@ -71,10 +72,16 @@ class FilingTextSource:
         self.k = k
         self.resolver = resolver
         self._by_year: dict[tuple[str, int], _FilingIndex] = {}
+        all_chunks: dict[str, list[Chunk]] = {}
         for (ticker, accession), (year, chunks) in filings.items():
             self._by_year[(ticker, year)] = _FilingIndex(
                 accession, chunks, BM25([c.text for c in chunks])
             )
+            all_chunks.setdefault(ticker, []).extend(chunks)
+        # for claims that do not name a year: one index over all of a company's filings
+        self._by_company = {
+            t: _FilingIndex("*", cs, BM25([c.text for c in cs])) for t, cs in all_chunks.items()
+        }
         from assay.bench.generate import FactIndex
 
         self._empty_index = FactIndex([])
@@ -84,7 +91,10 @@ class FilingTextSource:
         if ticker is None:
             return []
         year = resolve_period(claim.period, ticker, self._empty_index)
-        filing = self._by_year.get((ticker, year)) if year is not None else None
+        if year is None and not claim.period:
+            filing = self._by_company.get(ticker)  # no year given: read all their filings
+        else:
+            filing = self._by_year.get((ticker, year)) if year is not None else None
         if filing is None:
             return []
         out: list[Evidence] = []
@@ -202,4 +212,49 @@ class OverlapVerifier:
             label=FindingLabel.NOT_FOUND,
             score=0.5,
             rationale=f"best overlap {best:.0%}",
+        )
+
+
+class DecomposingVerifier:
+    """Check each sentence of a multi-fact claim on its own evidence; all must pass.
+
+    A claim with two facts retrieves a blend of passages, and a strict checker that is
+    shown both facts at once tends to say "not enough information" when either is hard
+    to find. Splitting the claim, retrieving evidence for each part and combining the
+    verdicts fixes that without loosening the standard: every part must still be backed.
+
+    Combination: any part contradicted -> contradicted; every part supported -> supported;
+    otherwise not found. Single-sentence claims go straight to the inner verifier.
+    """
+
+    def __init__(self, source: FilingTextSource, inner: Verifier) -> None:
+        self.source = source
+        self.inner = inner
+        self.name = f"{inner.name}+parts"
+
+    def verify(self, claim: Claim, evidence: Sequence[Evidence]) -> Finding:
+        from assay.corpus.filings import split_sentences
+
+        lead = claim.text.split(": ", 1)[0] + ": " if ": " in claim.text else ""
+        parts = split_sentences(claim_sentence(claim.text))
+        if len(parts) < 2:
+            return self.inner.verify(claim, evidence)
+        findings: list[Finding] = []
+        for i, part in enumerate(parts):
+            sub = claim.model_copy(update={"id": f"{claim.id}#{i}", "text": f"{lead}{part}"})
+            findings.append(self.inner.verify(sub, self.source.retrieve(sub)))
+        labels = {f.label for f in findings}
+        if FindingLabel.CONTRADICTED in labels:
+            label, score = FindingLabel.CONTRADICTED, 0.0
+        elif labels == {FindingLabel.SUPPORTED}:
+            label, score = FindingLabel.SUPPORTED, min(f.score for f in findings)
+        else:
+            label, score = FindingLabel.NOT_FOUND, min(f.score for f in findings)
+        return Finding(
+            claim_id=claim.id,
+            verifier=self.name,
+            label=label,
+            score=score,
+            evidence_ids=tuple(i for f in findings for i in f.evidence_ids),
+            rationale=f"{len(parts)} parts: " + ", ".join(f.label.value for f in findings),
         )

@@ -419,3 +419,49 @@ def test_summary_breaks_unsupported_claims_down_by_error_type() -> None:
         "called_contradicted": 0.0,
     }
     assert s["by_error_type"]["unsupported_inference"]["called_contradicted"] == 1.0
+
+
+# ---------- decomposing multi-fact claims ----------
+
+
+def test_a_two_fact_claim_is_checked_part_by_part_and_all_parts_must_pass() -> None:
+    import tempfile
+
+    from assay.verify.textual import DecomposingVerifier
+
+    def checker_with(second: str) -> tuple[DecomposingVerifier, FilingTextSource]:
+        verdicts = {"Sales rose 6%.": "supported", "Costs fell 2%.": second}
+
+        def responder(req):  # type: ignore[no-untyped-def]
+            claim = req.prompt.split("Claim:\n", 1)[1].split("\n\nReturn", 1)[0].strip()
+            return json.dumps({"label": verdicts[claim], "passage": 0})
+
+        # a fresh cache for each scenario, so answers from one cannot leak into the next
+        client = LLMClient(
+            FakeBackend(responder), DiskCache(tempfile.mkdtemp()), Budget(max_calls=50)
+        )
+        src = source()
+        return DecomposingVerifier(src, LLMJudgeVerifier(client, "fake")), src
+
+    two = claim_for("Alpha", 2025, "Sales rose 6%. Costs fell 2%.")
+    for second, expected in (
+        ("supported", FindingLabel.SUPPORTED),
+        ("not_enough_info", FindingLabel.NOT_FOUND),
+        ("contradicted", FindingLabel.CONTRADICTED),
+    ):
+        checker, src = checker_with(second)
+        assert checker.verify(two, src.retrieve(two)).label is expected
+
+
+def test_a_single_sentence_claim_goes_straight_to_the_inner_checker() -> None:
+    import tempfile
+
+    from assay.verify.textual import DecomposingVerifier
+
+    backend = FakeBackend(lambda req: '{"label": "supported", "passage": 0}')
+    client = LLMClient(backend, DiskCache(tempfile.mkdtemp()), Budget(max_calls=50))
+    src = source()
+    checker = DecomposingVerifier(src, LLMJudgeVerifier(client, "fake"))
+    one = claim_for("Alpha", 2025, "Net sales increased 6% during 2025.")
+    assert checker.verify(one, src.retrieve(one)).label is FindingLabel.SUPPORTED
+    assert backend.calls == 1

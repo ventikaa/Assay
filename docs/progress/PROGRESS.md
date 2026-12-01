@@ -379,3 +379,43 @@ Newest entries at the bottom. Copy the template below for each change.
 2. Why is AUROC 1.000 on this benchmark a reason to be careful rather than to celebrate?
 3. Why is it better that the fabricated claims were written by a model that is not one of the judges?
 **My answers (fill in yourself):**
+
+### [Phase 3] 2026-12-01: the hard prose benchmark and what it found
+**What changed:** `assay/bench/prose_hard.py`, `generate_prose_hard.py`, `assay/eval/style_control.py`, `report_hard.py`, a `DecomposingVerifier`, cross-filing retrieval for claims with no citation, per-class reporting, tests, experiment record 0006.
+**Why:** the earlier prose benchmark was too easy: claims named their filing, contradictions were single flipped words, and fabrications sounded like press releases. Perfect scores there said little.
+**How it works:**
+1. **Harder claim kinds**, each with a labelling rule that does not depend on a model: stale facts (another year's sentence), figure swaps, year swaps, segment swaps, two-fact claims, instructions aimed at the checker, and claims that do not name their filing (retrieval then searches all of a company's filings).
+2. **Part-by-part checking.** A claim with several sentences is split, each sentence is checked against its own retrieved evidence, and every part must pass. A strict checker shown two facts at once often says "not enough information" if either is hard to find.
+3. **A style control.** A trivial word-counting classifier tries to tell fabrications from real filing sentences. If it succeeds, a checker's detection may be style detection.
+**What it found:**
+- **Multi-fact claims were the judges' weak spot** (26 to 38% of true two-fact claims rejected); part-by-part checking cut that to 2 to 12% and raised headline accuracy to 97 to 99%.
+- **NLI and judges fail differently.** NLI almost never rejects a true claim but misses subtle edits (year swap 82%, figure swap 79%, segment swap 68%). A cascade of NLI then one judge matches the judge alone at about a third of the calls.
+- **My labels were wrong in one class.** Year swaps with no specific figure were often true elsewhere in the filing; all 7 "misses" by the checkers were my errors. Fixed by requiring a specific figure and rejecting shifts a passage already states.
+- **Fabrications cannot be tested style-free with what I built.** The style classifier scored 0.975 to 1.000 on every variant, including two attempts to keep a real sentence and swap names and figures. I removed the unsuccessful code and kept the negative result.
+- **A bug that inflated results:** identical model requests hit the cache, so "variations" of fabricated claims were duplicates. Fixed by adding a varying seed to each request.
+**What is not shown:** nothing here is confirmed on calibration or test; fabrication scores are not evidence of grounding; the benchmark is still synthetic; no human has reviewed labels.
+**Concepts used:** class-wise evaluation, decomposition of multi-fact claims, controls (a deliberately simple model to expose a shortcut), label noise found by reading checker "misses", negative results.
+**How to check it:** `make check` (307 tests); `python -m assay.eval.report_hard results/prose_hard`; `python -m assay.eval.style_control`.
+**Teach-back:**
+1. Why does checking each sentence of a claim separately reduce false alarms without lowering the standard?
+2. What did the style classifier show, and why does it mean a checker's 100% on fabrications is weak evidence?
+3. When the checkers "missed" some year swaps, why did I conclude my labels were wrong and not the checkers?
+**My answers (fill in yourself):**
+
+### [Phase 3] 2026-12-01: outside benchmarks and real model-written notes
+**What changed:** `assay/eval/external.py` (VitaminC and WikiBio runners), `assay/eval/real_outputs.py` (generate, run and review-sheet for real notes), tests, experiment record 0007, notes in LICENSES and LIMITATIONS.
+**Why:** all earlier numbers came from data I built and tuned on, so they could not show how the checkers do on text and errors I did not design.
+**How it works:**
+1. Two open benchmarks (VitaminC: minimal-edit claims; WikiBio: model-written sentences about real people, labelled by people). Settings were fixed on dev first and not changed afterwards.
+2. A model that is neither a judge nor the extractor writes 60 notes about the dev companies from memory. The full pipeline checks every figure and sentence; a review sheet lets a person grade a sample.
+3. Outside text is not stored in the results (share-alike license).
+**What it showed:** the synthetic results do not transfer. NLI went from 95% on my hard set to 77% on VitaminC; WikiBio AUROC is 0.7 to 0.8 for the local models; the strict judge flags nearly everything there; all 60 real notes were blocked and no sentence was backed.
+**A bug caught:** NLI's "contradicted" fires on unrelated text, so the first real-notes run reported 168 "contradicted" sentences. The cascade now trusts NLI only for "supported".
+**What is not shown:** whether the pipeline's flags on real notes are right (needs your review); anything about financial text beyond the dev companies.
+**Concepts used:** out-of-sample evaluation, trivial baselines (a guesser scoring 67%), base rates, AUC-PR vs AUROC, domain shift.
+**How to check it:** `make check` (317 tests); `python -m assay.eval.external --dataset vitaminc --method nli`; `python -m assay.eval.real_outputs run`.
+**Teach-back:**
+1. Why is 77% on VitaminC less impressive than it sounds?
+2. Why can a checker that flags nearly everything still have recall near 100%, and why is that not a good result?
+3. Why were the thresholds fixed before running the outside data?
+**My answers (fill in yourself):**

@@ -49,3 +49,9 @@
 - **internal_inconsistency (numeric, hard variant):** about 15% of outputs restate one correct figure later with a different wrong value ("To summarise, X's revenue for the period came to $Y."). The restatement is labelled `incorrect` with `partner_id` pointing at the correct claim. Feature name `self_contradiction`; dev has 29 such claims.
 - **fabricated_fact and unsupported_inference (prose):** `bench/generated/prose_dev_extra.jsonl` (166 claims: 47 fabricated, 119 inference), written by `google/gemini-3.1-flash-lite` and checked by code (see EXP-005). Calibration and test extras are not generated.
 - Error types now present: incorrect_number, temporal_error, misattribution, internal_inconsistency (numeric); contradicted_by_source, misattribution, fabricated_fact, unsupported_inference (prose). The numeric hard dev and calibration sets were regenerated, so earlier numeric hard results no longer match them.
+
+## Hard prose benchmark (2026-12-01)
+- `bench/generated/prose_dev_hard.jsonl` (1,085 claims; 13 class tags in `extra.class`) with a `.meta.json`. About 44% of claims omit the "According to ... for fiscal Y" citation; those are checked against all of the company's filings. Stale facts and compound claims always keep the citation.
+- New builders live in `assay/bench/prose_hard.py`; assembly in `generate_prose_hard.py`; the per-class report in `assay/eval/report_hard.py`; the fabrication style control in `assay/eval/style_control.py`.
+- Labels: `number_swap` is contradicted (the filing states a different figure); `year_swap`, `segment_swap` and `stale_fact` are unsupported; `stale_fact` requires a specific figure that the target filing never mentions; `year_swap` requires a specific figure and is rejected if any passage already states that figure next to the shifted years.
+- Calibration and test hard sets are not generated yet.

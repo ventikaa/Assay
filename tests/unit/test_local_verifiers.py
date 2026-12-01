@@ -51,3 +51,21 @@ def test_nli_takes_the_strongest_sentence_not_the_average() -> None:
     v.probabilities = lambda p, h: next(scores)  # type: ignore[method-assign]
     evidence = [Evidence(id="e", kind="text", content="One. Two sentence here. Three here too.")]
     assert v.verify(claim(), evidence).label is FindingLabel.SUPPORTED
+
+
+def test_nli_needs_every_sentence_of_a_compound_claim_to_be_backed() -> None:
+    v = NLIVerifier(cache_dir=tempfile.mkdtemp())
+    two = Claim(
+        id="c", text="According to Alpha's annual report for fiscal 2025: Sales rose 6%. Costs fell 2%.",
+        type=ClaimType.TEXTUAL, entity="Alpha", period="fiscal 2025",
+    )  # fmt: skip
+    evidence = [Evidence(id="e", kind="text", content="Sales rose 6% in 2025. Costs were flat.")]
+    scores = {"Sales rose 6%.": (0.95, 0.01), "Costs fell 2%.": (0.1, 0.8)}
+    v.probabilities = lambda premise, hypothesis: scores[hypothesis]  # type: ignore[method-assign]
+    assert (
+        v.verify(two, evidence).label is FindingLabel.CONTRADICTED
+    )  # one backed, one contradicted
+    scores["Costs fell 2%."] = (0.9, 0.02)
+    assert v.verify(two, evidence).label is FindingLabel.SUPPORTED
+    scores["Costs fell 2%."] = (0.1, 0.2)
+    assert v.verify(two, evidence).label is FindingLabel.NOT_FOUND  # one backed, one unknown

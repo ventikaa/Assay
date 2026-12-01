@@ -96,6 +96,7 @@ class ProseClaim:
     donor: dict[str, str] | None = None
     extra: dict[str, str] = field(default_factory=dict)
     original_sentence: str | None = None  # set when `sentence` is a paraphrase
+    cite: bool = True  # False: the claim does not name the filing or year it relies on
 
 
 def clean(sentence: str) -> str:
@@ -186,8 +187,12 @@ def _jaccard(a: str, b: str) -> float:
     return len(x & y) / len(x | y) if x and y else 0.0
 
 
-def claim_text(company: str, fiscal_year: int, sentence: str) -> str:
-    return f"According to {company}'s annual report for fiscal {fiscal_year}: {sentence}"
+def claim_text(company: str, fiscal_year: int, sentence: str, cite: bool = True) -> str:
+    """With a citation the claim names the report and year it relies on; without one it
+    only names the company, and the checker must work out which filing to read."""
+    if cite:
+        return f"According to {company}'s annual report for fiscal {fiscal_year}: {sentence}"
+    return f"{company}: {sentence}"
 
 
 def _make_claim(
@@ -303,11 +308,19 @@ def validate_claims(claims: list[ProseClaim]) -> list[str]:
     if len(set(ids)) != len(ids):
         problems.append("duplicate claim ids")
     for c in claims:
-        if c.text != claim_text(c.company, c.fiscal_year, c.sentence):
+        if c.text != claim_text(c.company, c.fiscal_year, c.sentence, c.cite):
             problems.append(f"{c.id}: text does not match its parts")
-        if c.label == "contradicted" and not c.flipped:
-            problems.append(f"{c.id}: contradicted without a recorded flip")
-        if c.label == "unsupported" and c.error_type == "misattribution" and not c.donor:
+        if c.label == "contradicted" and not (
+            c.flipped or c.extra.get("changed") or c.extra.get("parts")
+        ):
+            problems.append(f"{c.id}: contradicted without a recorded change")
+        donor_class = c.extra.get("class") in (None, "other_company")
+        if (
+            c.label == "unsupported"
+            and c.error_type == "misattribution"
+            and donor_class
+            and not c.donor
+        ):
             problems.append(f"{c.id}: misattributed claim without a recorded donor")
         if (c.label == "supported") != (c.error_type is None):
             problems.append(f"{c.id}: error_type present iff not supported")

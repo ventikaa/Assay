@@ -156,17 +156,31 @@ class NLIVerifier:
     def verify(self, claim: Claim, evidence: Sequence[Evidence]) -> Finding:
         if not evidence:
             return _empty(claim, self.name, "no passages retrieved")
-        hypothesis = claim_sentence(claim.text)
+        hypotheses = [h.strip() for h in _SENT.split(claim_sentence(claim.text)) if h.strip()]
         pool = [s.strip() for e in evidence for s in _SENT.split(e.content) if s.strip()]
-        if not pool:
-            return _empty(claim, self.name, "no sentences in the passages")
-        best = BM25(pool).top(hypothesis, self.sentences) or [
-            (i, 0.0) for i in range(min(len(pool), self.sentences))
-        ]  # no shared words: check the first few sentences rather than only one
-        entail = contradict = 0.0
-        for index, _ in best:
-            e, c = self.probabilities(pool[index], hypothesis)
-            entail, contradict = max(entail, e), max(contradict, c)
+        if not pool or not hypotheses:
+            return _empty(claim, self.name, "no sentences to compare")
+        searcher = BM25(pool)
+        # Every sentence of the claim must be backed. Any sentence that is contradicted and
+        # not entailed makes the whole claim contradicted.
+        entails: list[float] = []
+        contradicts: list[float] = []
+        for hypothesis in hypotheses:
+            best = searcher.top(hypothesis, self.sentences) or [
+                (i, 0.0) for i in range(min(len(pool), self.sentences))
+            ]  # no shared words: check the first few sentences rather than only one
+            e_max = c_max = 0.0
+            for index, _ in best:
+                e, c = self.probabilities(pool[index], hypothesis)
+                e_max, c_max = max(e_max, e), max(c_max, c)
+            entails.append(e_max)
+            contradicts.append(c_max)
+        entail = min(entails)
+        contradict = (
+            max(c for e, c in zip(entails, contradicts, strict=True) if e < self.entail_threshold)
+            if any(e < self.entail_threshold for e in entails)
+            else 0.0
+        )
         if entail >= self.entail_threshold:
             label = FindingLabel.SUPPORTED
         elif contradict >= self.contradict_threshold:

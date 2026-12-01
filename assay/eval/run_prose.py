@@ -47,7 +47,7 @@ def to_claim(pc: ProseClaim) -> Claim:
         text=pc.text,
         type=ClaimType.TEXTUAL,
         entity=pc.company,
-        period=f"fiscal {pc.fiscal_year}",
+        period=f"fiscal {pc.fiscal_year}" if pc.cite else None,
     )
 
 
@@ -102,11 +102,24 @@ def summarize(rows: list[dict[str, Any]]) -> dict[str, Any]:
                 sum(r["pred"] == "contradicted" for r in group), len(group)
             ),
         }
+    by_class: dict[str, dict[str, Any]] = {}
+    for cls in sorted({str(r["cls"]) for r in rows if r.get("cls")}):
+        group = [r for r in rows if r.get("cls") == cls]
+        not_passed = sum(r["pred"] != "supported" for r in group)
+        by_class[cls] = {
+            "n": len(group),
+            "gt": group[0]["gt"],
+            "not_passed": ratio(not_passed, len(group)),
+            "called_contradicted": ratio(
+                sum(r["pred"] == "contradicted" for r in group), len(group)
+            ),
+        }
     scores = {r["score"] for r in rows if r.get("score") is not None}
     auroc_value = (
         auroc([r["score"] for r in good], [r["score"] for r in bad]) if len(scores) > 3 else None
     )
     return {
+        "by_class": by_class,
         "by_error_type": by_error_type,
         "auroc_supported_vs_not": auroc_value,
         "claims": len(rows),
@@ -170,9 +183,12 @@ def fmt(x: float | None) -> str:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Evaluate prose-claim checkers")
     parser.add_argument("--split", default="dev")
-    parser.add_argument("--variant", choices=["original", "para"], default="original")
+    parser.add_argument("--variant", choices=["original", "para", "hard"], default="original")
     parser.add_argument("--method", choices=["overlap", "llm", "hhem", "nli"], required=True)
     parser.add_argument("--extra", action="store_true", help="add fabricated and inference claims")
+    parser.add_argument(
+        "--decompose", action="store_true", help="check each sentence of a claim separately"
+    )
     parser.add_argument("--model", default=None)
     parser.add_argument("--provider", default=None)
     parser.add_argument("--threshold", type=float, default=0.8, help="overlap baseline only")
@@ -187,7 +203,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     load_dotenv()
 
-    suffix_v = "" if args.variant == "original" else "_para"
+    suffix_v = {"original": "", "para": "_para", "hard": "_hard"}[args.variant]
     data = Path(f"bench/generated/prose_{args.split}{suffix_v}.jsonl")
     claims = read_claims(data)
     if args.extra:
@@ -229,6 +245,11 @@ def main(argv: list[str] | None = None) -> int:
     else:
         verifier = OverlapVerifier(args.threshold)
 
+    if args.decompose:
+        from assay.verify.textual import DecomposingVerifier
+
+        verifier = DecomposingVerifier(source, verifier)
+
     def run_one(pc: ProseClaim) -> dict[str, Any]:
         claim = to_claim(pc)
         evidence = source.retrieve(claim)
@@ -239,6 +260,8 @@ def main(argv: list[str] | None = None) -> int:
             "ticker": pc.ticker,
             "gt": pc.label,
             "error_type": pc.error_type,
+            "cls": pc.extra.get("class") or pc.label,
+            "cite": pc.cite,
             "score": finding.score,
             "pred": finding.label.value,
             "gold_rank": rank,
@@ -270,6 +293,7 @@ def main(argv: list[str] | None = None) -> int:
             "model": args.model,
             "threshold": args.threshold if args.method != "llm" else None,
             "extra": args.extra,
+            "decompose": args.decompose,
             "k": args.k,
             "claims": len(rows),
             "data_sha256": meta["sha256"],
@@ -291,6 +315,8 @@ def main(argv: list[str] | None = None) -> int:
     suffix = f"_t{args.threshold}" if args.method != "llm" else ""
     if args.extra:
         suffix += "_extra"
+    if args.decompose:
+        suffix += "_parts"
     path = args.out_dir / f"{args.split}{suffix_v}_{label.replace('/', '_')}{suffix}.json"
     path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
 

@@ -218,7 +218,7 @@ def paraphrase_claims(
             replace(
                 c,
                 sentence=rewrite,
-                text=claim_text(c.company, c.fiscal_year, rewrite),
+                text=claim_text(c.company, c.fiscal_year, rewrite, c.cite),
                 original_sentence=c.sentence,
             ),
             None,

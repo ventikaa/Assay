@@ -56,3 +56,16 @@ These replace the earlier prose and paraphrase notes where they conflict.
 - **Local models:** HHEM is binary and nearly blind to one-word flips; the NLI model over-labels unrelated text "contradicted" (about 70% of other-company claims). Thresholds were chosen on dev.
 - **Internal inconsistency covers one pattern:** two stated amounts for the same company, metric and year. It does not cover arithmetic relations (parts versus totals) or growth rates versus stated values. It flags both sides of a conflict (it cannot tell which is wrong), so the correct side is flagged too by design.
 - **One miss in 29:** a restatement whose period was written as "for the period" after an "as of" date, where the extractor did not carry the period over correctly.
+
+## The hard prose benchmark (added 2026-12-01)
+- **No style-clean fabrication test exists.** Every fabrication I built is separable from real filing text by a bag-of-words classifier (AUROC 0.975 to 1.000). Fabrication detection scores therefore do not show a checker can ground claims; they are reported separately and excluded from headline numbers.
+- **Wrong claims are edits of true sentences** (a changed figure, shifted years, a swapped segment name, an appended conclusion). Real agent errors may look different.
+- **Part-by-part checking is not an injection defence.** It handles an instruction that sits in its own sentence. An instruction embedded inside a factual sentence is untested.
+- **Label noise can remain in `year_swap`, `stale_fact` and `segment_swap`**, and no person has reviewed a sample.
+- **Dev-tuned settings** (judge prompt, thresholds, year-swap rule, decomposition) are unconfirmed on calibration or test.
+- **Small counts:** 30 to 120 claims per class, five companies, ten filings.
+
+## What the outside evidence showed (2026-12-01, EXP-007)
+- **Synthetic scores overstate real performance.** The same settings that gave 95 to 99% on my hard set gave 77 to 86% on VitaminC and AUROC 0.7 to 0.8 on WikiBio.
+- **The tightened judge prompt is domain-specific.** It over-flags on text that is true but not stated in full in the evidence. Its strictness should be calibrated, not assumed.
+- **Real model-written notes are almost entirely flagged** (all 60 blocked; no sentence backed). Until a person reviews a sample, this cannot be separated from over-strictness.

@@ -31,3 +31,11 @@ Use is governed by OpenRouter's terms and each provider's terms. Generated bench
 | cross-encoder/nli-deberta-v3-base | apache-2.0 | Standard weights, no custom code. Pinned to revision `6c749ce3425cd33b46d187e45b92bbf96ee12ec7`. |
 | google/gemini-3.1-flash-lite (via OpenRouter) | provider terms | Used only to write fabricated and inference test claims. |
 The "Card read?" and "Commercial use OK?" columns above still need a person to read each model card.
+
+## Outside datasets used for evaluation (added 2026-12-01)
+| Dataset | License (HF metadata) | Use here |
+|---|---|---|
+| tals/vitaminc (VitaminC) | CC-BY-SA 3.0 | A sample of 600 test claims, downloaded at run time to `data/external/` (git-ignored). Not redistributed in this repository. |
+| potsawee/wiki_bio_gpt3_hallucination (SelfCheckGPT WikiBio) | CC-BY-SA 3.0 | All 238 passages (about 1,900 sentences), downloaded at run time to `data/external/` (git-ignored). Not redistributed. |
+| lytang/LLM-AggreFact | CC-BY-ND 4.0, **gated** | Not used. It needs an account holder to accept the dataset's terms and use an access token. Optional follow-up if you choose to do that yourself. |
+Result files in `results/external/` contain per-row labels and our predictions (sentence text is included for WikiBio and VitaminC claims); they are derived from CC-BY-SA data, so keep attribution if you share them.
