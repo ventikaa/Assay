@@ -15,6 +15,8 @@ dependencies = [
 
 [project.optional-dependencies]
 llm = ["anthropic>=0.40"]
+# local grounding models (HHEM, NLI). Large download; not needed for CI or the API-based checkers.
+local = ["torch>=2.2", "transformers>=4.45", "sentencepiece>=0.2"]
 dev = [
     "pytest>=8",
     "hypothesis>=6",
@@ -44,3 +46,8 @@ python_version = "3.11"
 strict = true
 plugins = ["pydantic.mypy"]
 files = ["assay"]
+
+[[tool.mypy.overrides]]
+# optional installs, imported lazily inside the local verifiers
+module = ["torch", "transformers", "transformers.*"]
+ignore_missing_imports = true
