@@ -49,7 +49,7 @@ SCHEMA: dict[str, Any] = {
                 "properties": {
                     "quote": {"type": "string"},
                     "company": {"type": "string"},
-                    "metric": {"type": "string"},
+                    "metric": {"type": "string", "enum": [*METRICS, "other"]},
                     "period_text": {"type": "string"},
                     "amount_text": {"type": "string"},
                 },
@@ -64,7 +64,8 @@ SCHEMA: dict[str, Any] = {
 
 
 def _metric_list() -> str:
-    return "; ".join(f"{m.name} = {m.label}" for m in METRICS.values())
+    """Name first, then a gloss, so the model returns the identifier and not the gloss."""
+    return "; ".join(f'"{m.name}" (the company\'s {m.label})' for m in METRICS.values())
 
 
 @dataclass
@@ -88,7 +89,8 @@ class LLMExtractor:
     def _ask(self, text: str, attempt: int) -> tuple[str | None, int, int]:
         reminder = "" if attempt == 0 else "\n\nYour previous answer was not valid JSON. "
         prompt = (
-            f"Allowed metric names: {_metric_list()}.\n\n"
+            f"The metric field must be exactly one of these identifiers: {_metric_list()}, "
+            'or "other".\n\n'
             f"Paragraph:\n{text}\n\nReturn the claims as JSON.{reminder}"
         )
         request = LLMRequest(

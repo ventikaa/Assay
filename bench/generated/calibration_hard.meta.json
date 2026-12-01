@@ -24,14 +24,14 @@
   "outputs_with_error": 148,
   "incorrect_claims": 182,
   "by_operator": {
-    "number_perturb": 46,
+    "number_perturb": 45,
     "entity_swap": 58,
     "period_shift": 45,
-    "scale_error": 33
+    "scale_error": 34
   },
   "by_difficulty": {
     "small": 14,
-    "large": 16,
+    "large": 15,
     "medium": 16
   },
   "by_metric": {
@@ -50,5 +50,5 @@
   "alias_table_version": "2026-12-01.2",
   "alias_table_fingerprint": "347b9dff62a4365ce9a671e48d72a662f9ee623e0fa8a20ee550f33486e25a6d",
   "dropped_year_collisions": 0,
-  "sha256": "26e423c203412517519a4a86c8009f811a51f9985ed286f3416e84758132393d"
+  "sha256": "2965dd3aa6c34fe064571304d9c5440c218d69b829af6146003d34159a32b1bf"
 }

@@ -296,3 +296,12 @@ def test_perfect_extraction_means_every_injected_error_is_caught(
     assert missed == 0
     assert false_alarms == 0
     assert caught > 20
+
+
+def test_the_schema_only_accepts_the_allowed_metric_identifiers() -> None:
+    from assay.bench.metrics import METRICS
+    from assay.extract.extractor import SCHEMA
+
+    allowed = SCHEMA["properties"]["claims"]["items"]["properties"]["metric"]["enum"]
+    assert set(allowed) == {*METRICS, "other"}
+    assert "net income" not in allowed  # the human label must not be an accepted answer

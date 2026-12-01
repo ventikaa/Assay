@@ -229,20 +229,46 @@ def _sentence(
     return template.format(co=company, label=label, yr=yr, v=value_text)
 
 
+def _coincides_with_known_value(index: FactIndex, ref: FactRef, c: Corruption) -> bool:
+    """Does a made-up wrong number happen to equal a real value elsewhere?
+
+    If a "random wrong number" equals the same company's figure for another year, or
+    another company's figure for this year, its error type is genuinely ambiguous
+    (wrong number, wrong period, or wrong company?). Such cases are left out.
+    """
+    shown, unit = c.rendered.stated_value, c.rendered.rounding_unit
+    known = [v for y, v in index.years(ref.ticker, ref.metric).items() if y != ref.fiscal_year]
+    for other in index.tickers():
+        if other != ref.ticker:
+            match = index.get(other, ref.metric, ref.fiscal_year)
+            if match is not None:
+                known.append(match.value)
+    return any(within_rounding(shown, unit, v) for v in known)
+
+
 def _corrupt(
     rng: random.Random,
     index: FactIndex,
     ref: FactRef,
     style: str,
     forced_operator: str,
+    unambiguous_types: bool = False,
 ) -> Corruption | None:
     company = SHORT_NAMES[ref.ticker]
-    if forced_operator == "number_perturb":
-        return number_perturb(
-            rng, ref.value, ref.unit, style, company, ref.fiscal_year, rng.choice(DIFFICULTIES)
-        )
-    if forced_operator == "scale_error":
-        return scale_error(rng, ref.value, ref.unit, company, ref.fiscal_year)
+    if forced_operator in ("number_perturb", "scale_error"):
+        if forced_operator == "number_perturb":
+            result = number_perturb(
+                rng, ref.value, ref.unit, style, company, ref.fiscal_year, rng.choice(DIFFICULTIES)
+            )
+        else:
+            result = scale_error(rng, ref.value, ref.unit, company, ref.fiscal_year)
+        if (
+            result is not None
+            and unambiguous_types
+            and _coincides_with_known_value(index, ref, result)
+        ):
+            return None
+        return result
     if forced_operator == "period_shift":
         return period_shift(
             rng,

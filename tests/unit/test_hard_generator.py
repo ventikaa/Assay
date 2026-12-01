@@ -162,3 +162,48 @@ def test_a_perfect_extractor_gets_every_hard_output_right_and_matches_every_clai
             assert c.metric_ok and c.year_ok and c.company_ok and c.value_ok
             assert (c.finding == "contradicted") == c.gt_incorrect
         assert all(f.label is not FindingLabel.NOT_FOUND for f in report.findings)
+
+
+def test_a_random_wrong_number_that_equals_a_real_value_elsewhere_is_rejected() -> None:
+    import assay.bench.generate as gen
+    from assay.bench.inject import Corruption
+    from assay.bench.render import render_usd
+    from assay.core.types import ErrorType
+
+    idx = make_index()
+    ref = idx.get("AAA", "revenue", 2024)
+    assert ref is not None
+    other_year_value = idx.get("AAA", "revenue", 2023)
+    assert other_year_value is not None
+    coincidence = Corruption(
+        "number_perturb",
+        ErrorType.INCORRECT_NUMBER,
+        render_usd(other_year_value.value, "billions_1dp"),
+        2024,
+        "Alpha",
+    )
+    assert gen._coincides_with_known_value(idx, ref, coincidence)
+    unrelated = Corruption(
+        "number_perturb",
+        ErrorType.INCORRECT_NUMBER,
+        render_usd(ref.value * Decimal("3.7"), "billions_1dp"),
+        2024,
+        "Alpha",
+    )
+    assert not gen._coincides_with_known_value(idx, ref, unrelated)
+
+
+def test_hard_outputs_never_contain_ambiguous_number_errors() -> None:
+    from assay.bench.render import within_rounding
+
+    idx = make_index()
+    for o in generate_hard_split(idx, "dev", ["AAA", "BBB", "CCC"], 120, seed=8):
+        for c in o.claims:
+            if c.operator in ("number_perturb", "scale_error"):
+                others = [v for y, v in idx.years(c.ticker, c.metric).items() if y != c.stated_year]
+                others += [
+                    r.value
+                    for t in idx.tickers()
+                    if t != c.ticker and (r := idx.get(t, c.metric, c.stated_year))
+                ]
+                assert not any(within_rounding(c.stated_value, c.rounding_unit, v) for v in others)

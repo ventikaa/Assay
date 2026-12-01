@@ -124,7 +124,7 @@ def generate_hard_output(
         if i in corrupt_positions:
             order = [corrupt_positions[i]] + [o for o in OPERATORS if o != corrupt_positions[i]]
             for operator in order:
-                corruption = _corrupt(rng, index, ref, style, operator)
+                corruption = _corrupt(rng, index, ref, style, operator, unambiguous_types=True)
                 if corruption is not None:
                     break
         shown = corruption.rendered if corruption else render_for_unit(ref.value, ref.unit, style)

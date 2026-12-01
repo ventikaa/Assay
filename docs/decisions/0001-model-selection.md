@@ -36,3 +36,9 @@ Assay needs models for four jobs: generating benchmark outputs, extracting claim
 ## Consequences
 - Estimated model spend for the project stays small (tens of dollars at most), pending real token counts.
 - If the dev-split bake-off disagrees, supersede this record.
+
+
+## Update 2026-12-01: dev-split comparison (see docs/experiments/0001-extractor-comparison-dev-hard.md)
+- On the hard dev set, `deepseek/deepseek-v4-flash` and `anthropic/claude-haiku-5.5` both scored 100% on extraction, detection and diagnosis. DeepSeek costs about \$0.022 per 200 outputs against \$0.098 for Haiku. **Proposed default extractor: deepseek/deepseek-v4-flash**, with a pinned serving provider for the final run. Haiku 5.5 is the fallback.
+- The earlier proposal to use gpt-6.1-terra as the judge baseline and sonnet-5.5 as a second judge still stands; neither has been run yet (no judge baseline exists until the textual path in Phase 3).
+- The dev set no longer separates the top models, so this choice rests mostly on cost. It must be re-confirmed on calibration.
