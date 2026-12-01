@@ -1,0 +1,29 @@
+{
+  "_note": "Copy to bakeoff.json. Replace every REPLACE_ME with a real model id from the provider's live model list, and fill in price_in / price_out (dollars per million tokens) from the provider's pricing page. Prices here are zero on purpose: Assay does not guess prices.",
+  "candidates": [
+    {
+      "name": "candidate-1",
+      "model": "REPLACE_ME",
+      "backend": "openrouter",
+      "price_in": 0.0,
+      "price_out": 0.0,
+      "provider": null
+    },
+    {
+      "name": "candidate-2",
+      "model": "REPLACE_ME",
+      "backend": "openrouter",
+      "price_in": 0.0,
+      "price_out": 0.0,
+      "provider": null
+    },
+    {
+      "name": "anthropic-direct",
+      "model": "REPLACE_ME",
+      "backend": "anthropic",
+      "price_in": 0.0,
+      "price_out": 0.0,
+      "provider": null
+    }
+  ]
+}

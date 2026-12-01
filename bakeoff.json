@@ -1,0 +1,16 @@
+{
+  "_note": "Prices are dollars per million tokens, read from OpenRouter's public model list (openrouter.ai/api/v1/models) on 2026-11-30. Re-check before the final run. Candidates with an expiration_date or a ':batch' suffix were left out on purpose.",
+  "candidates": [
+    {"name": "haiku-5.5",       "model": "anthropic/claude-haiku-5.5",        "backend": "openrouter", "price_in": 0.100, "price_out": 0.500, "provider": null},
+    {"name": "gpt-6-luna",      "model": "openai/gpt-6-luna",                 "backend": "openrouter", "price_in": 0.100, "price_out": 0.500, "provider": null},
+    {"name": "gemini-3.1-lite", "model": "google/gemini-3.1-flash-lite",      "backend": "openrouter", "price_in": 0.250, "price_out": 1.500, "provider": null},
+    {"name": "deepseek-v4-flash","model": "deepseek/deepseek-v4-flash",       "backend": "openrouter", "price_in": 0.090, "price_out": 0.180, "provider": null},
+    {"name": "glm-5.3-flash",   "model": "z-ai/glm-5.3-flash",                "backend": "openrouter", "price_in": 0.036, "price_out": 0.081, "provider": null},
+    {"name": "qwen3.5-flash",   "model": "qwen/qwen3.5-flash-02-23",          "backend": "openrouter", "price_in": 0.065, "price_out": 0.260, "provider": null},
+    {"name": "kimi-k2.6",       "model": "moonshotai/kimi-k2.6",              "backend": "openrouter", "price_in": 0.650, "price_out": 3.410, "provider": null},
+    {"name": "gemini-3.7-flash","model": "google/gemini-3.7-flash",           "backend": "openrouter", "price_in": 0.750, "price_out": 3.750, "provider": null},
+    {"name": "deepseek-v4-pro", "model": "deepseek/deepseek-v4-pro",          "backend": "openrouter", "price_in": 0.888, "price_out": 1.508, "provider": null},
+    {"name": "gpt-6.1-terra",   "model": "openai/gpt-6.1-terra",              "backend": "openrouter", "price_in": 1.000, "price_out": 5.000, "provider": null},
+    {"name": "sonnet-5.5",      "model": "anthropic/claude-sonnet-5.5",       "backend": "openrouter", "price_in": 2.000, "price_out": 10.000, "provider": null}
+  ]
+}

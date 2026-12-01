@@ -66,9 +66,12 @@ agent_output (str) + evidence handles + policy
 class EvidenceSource(Protocol):
     def retrieve(self, claim: Claim) -> list[Evidence]: ...
 
+
 class Verifier(Protocol):
     name: str
+
     def verify(self, claim: Claim, evidence: list[Evidence]) -> Finding: ...
+
 
 class Policy(Protocol):
     def decide(self, findings: list[Finding]) -> Verdict: ...
@@ -249,10 +252,10 @@ A **metamorphic test** checks a relationship between outputs when you transform 
 ## 8. Repo layout and tooling
 
 ```
-agent-output-validator/
+Assay/
   pyproject.toml          # uv or pip; pinned deps; ruff, pytest, hypothesis
   Makefile                # make data | make bench | make eval | make test | make report
-  validator/
+  assay/
     core/      types.py  interfaces.py  scoring.py  calibrate.py  conformal.py  decide.py  audit.py
     extract/   extractor.py  numbers.py  schemas.py
     evidence/  xbrl.py  filings.py  retrieval.py

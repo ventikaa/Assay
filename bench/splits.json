@@ -1,0 +1,7 @@
+{
+  "_note": "From docs/decisions/0002-companies-and-splits.md. Split by company. The tag-alias table is built from dev, then calibration. Test companies are not inspected while building it.",
+  "dev": ["AAPL", "XOM", "WMT", "PG", "NFLX"],
+  "calibration": ["MSFT", "CAT", "NKE", "TTWO", "WMG"],
+  "test": ["NVDA", "AMZN", "DIS", "SBUX", "JNJ"],
+  "stress": ["TKO"]
+}

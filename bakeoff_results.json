@@ -1,0 +1,178 @@
+[
+  {
+    "name": "haiku-5.5",
+    "model": "anthropic/claude-haiku-5.5",
+    "calls": 20,
+    "valid_json_rate": 1.0,
+    "extraction_recall": 1.0,
+    "extraction_precision": 1.0,
+    "judge_accuracy": 1.0,
+    "input_tokens": 8395,
+    "output_tokens": 706,
+    "est_cost_usd": 0.0011925,
+    "mean_latency_s": 1.123674195748754,
+    "fully_correct": 20,
+    "cost_per_correct_usd": 5.9625e-05,
+    "served_by": [
+      "Anthropic",
+      "Azure",
+      "Google"
+    ]
+  },
+  {
+    "name": "gpt-6-luna",
+    "model": "openai/gpt-6-luna",
+    "calls": 20,
+    "valid_json_rate": 1.0,
+    "extraction_recall": 1.0,
+    "extraction_precision": 1.0,
+    "judge_accuracy": 1.0,
+    "input_tokens": 2979,
+    "output_tokens": 1170,
+    "est_cost_usd": 0.0008829,
+    "mean_latency_s": 1.710132756250823,
+    "fully_correct": 20,
+    "cost_per_correct_usd": 4.4145000000000005e-05,
+    "served_by": [
+      "OpenAI"
+    ]
+  },
+  {
+    "name": "gemini-3.1-lite",
+    "model": "google/gemini-3.1-flash-lite",
+    "calls": 20,
+    "valid_json_rate": 1.0,
+    "extraction_recall": 1.0,
+    "extraction_precision": 1.0,
+    "judge_accuracy": 1.0,
+    "input_tokens": 4186,
+    "output_tokens": 856,
+    "est_cost_usd": 0.0023305,
+    "mean_latency_s": 0.940588795797521,
+    "fully_correct": 20,
+    "cost_per_correct_usd": 0.000116525,
+    "served_by": [
+      "Google"
+    ]
+  },
+  {
+    "name": "deepseek-v4-flash",
+    "model": "deepseek/deepseek-v4-flash",
+    "calls": 20,
+    "valid_json_rate": 1.0,
+    "extraction_recall": 1.0,
+    "extraction_precision": 1.0,
+    "judge_accuracy": 1.0,
+    "input_tokens": 3276,
+    "output_tokens": 745,
+    "est_cost_usd": 0.00042893999999999994,
+    "mean_latency_s": 0.866144968651497,
+    "fully_correct": 20,
+    "cost_per_correct_usd": 2.1446999999999996e-05,
+    "served_by": [
+      "DeepInfra",
+      "StreamLake",
+      "Wafer"
+    ]
+  },
+  {
+    "name": "glm-5.3-flash",
+    "model": "z-ai/glm-5.3-flash",
+    "calls": 20,
+    "valid_json_rate": 1.0,
+    "extraction_recall": 1.0,
+    "extraction_precision": 0.9333333333333333,
+    "judge_accuracy": 1.0,
+    "input_tokens": 2191,
+    "output_tokens": 2597,
+    "est_cost_usd": 0.000289233,
+    "mean_latency_s": 1.0081278999525238,
+    "fully_correct": 18,
+    "cost_per_correct_usd": 1.60685e-05,
+    "served_by": [
+      "Cohere",
+      "Makora",
+      "Reka",
+      "Relace",
+      "River",
+      "Together",
+      "Wafer"
+    ]
+  },
+  {
+    "name": "kimi-k2.6",
+    "model": "moonshotai/kimi-k2.6",
+    "calls": 20,
+    "valid_json_rate": 0.55,
+    "extraction_recall": 0.1,
+    "extraction_precision": 0.1,
+    "judge_accuracy": 1.0,
+    "input_tokens": 1347,
+    "output_tokens": 2121,
+    "est_cost_usd": 0.008108160000000001,
+    "mean_latency_s": 2.676737927997072,
+    "fully_correct": 11,
+    "cost_per_correct_usd": 0.0007371054545454547,
+    "served_by": [
+      "CoreWeave",
+      "Crusoe",
+      "Inceptron",
+      "Venice"
+    ]
+  },
+  {
+    "name": "gemini-3.7-flash",
+    "model": "google/gemini-3.7-flash",
+    "calls": 20,
+    "valid_json_rate": 0.8,
+    "extraction_recall": 0.6,
+    "extraction_precision": 0.6,
+    "judge_accuracy": 1.0,
+    "input_tokens": 4186,
+    "output_tokens": 4867,
+    "est_cost_usd": 0.02139075,
+    "mean_latency_s": 2.5371320625999942,
+    "fully_correct": 16,
+    "cost_per_correct_usd": 0.001336921875,
+    "served_by": [
+      "Google"
+    ]
+  },
+  {
+    "name": "deepseek-v4-pro",
+    "model": "deepseek/deepseek-v4-pro",
+    "calls": 20,
+    "valid_json_rate": 0.85,
+    "extraction_recall": 0.7,
+    "extraction_precision": 0.7,
+    "judge_accuracy": 1.0,
+    "input_tokens": 2165,
+    "output_tokens": 4091,
+    "est_cost_usd": 0.008091748,
+    "mean_latency_s": 5.135914691001424,
+    "fully_correct": 17,
+    "cost_per_correct_usd": 0.0004759851764705882,
+    "served_by": [
+      "Baidu",
+      "StreamLake"
+    ]
+  },
+  {
+    "name": "gpt-6.1-terra",
+    "model": "openai/gpt-6.1-terra",
+    "calls": 20,
+    "valid_json_rate": 1.0,
+    "extraction_recall": 1.0,
+    "extraction_precision": 1.0,
+    "judge_accuracy": 1.0,
+    "input_tokens": 2979,
+    "output_tokens": 1006,
+    "est_cost_usd": 0.008009,
+    "mean_latency_s": 2.0799686958001984,
+    "fully_correct": 20,
+    "cost_per_correct_usd": 0.00040045,
+    "served_by": [
+      "OpenAI"
+    ]
+  }
+]

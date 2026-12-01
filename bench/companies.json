@@ -1,0 +1,689 @@
+[
+  {
+    "ticker": "AAPL",
+    "cik": "0000320193",
+    "name": "Apple Inc.",
+    "fiscal_year_end": "0925",
+    "annual_forms": {
+      "10-K": 12
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2026-09-26",
+        "filing_date": "2026-11-03",
+        "accession": "0000320193-26-000026",
+        "primary_document": "aapl-20260926.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2025-09-27",
+        "filing_date": "2025-10-31",
+        "accession": "0000320193-25-000079",
+        "primary_document": "aapl-20250927.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-09-28",
+        "filing_date": "2024-11-01",
+        "accession": "0000320193-24-000123",
+        "primary_document": "aapl-20240928.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-09-30",
+        "filing_date": "2023-11-03",
+        "accession": "0000320193-23-000106",
+        "primary_document": "aapl-20230930.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-09-24",
+        "filing_date": "2022-10-28",
+        "accession": "0000320193-22-000108",
+        "primary_document": "aapl-20220924.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "XOM",
+    "cik": "0000034088",
+    "name": "EXXON MOBIL CORP",
+    "fiscal_year_end": "1231",
+    "annual_forms": {
+      "10-K": 7
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2025-12-31",
+        "filing_date": "2026-02-18",
+        "accession": "0000034088-26-000045",
+        "primary_document": "xom-20251231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-12-31",
+        "filing_date": "2025-02-19",
+        "accession": "0000034088-25-000010",
+        "primary_document": "xom-20241231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-12-31",
+        "filing_date": "2024-02-28",
+        "accession": "0000034088-24-000018",
+        "primary_document": "xom-20231231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-12-31",
+        "filing_date": "2023-02-22",
+        "accession": "0000034088-23-000020",
+        "primary_document": "xom-20221231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2021-12-31",
+        "filing_date": "2022-02-23",
+        "accession": "0000034088-22-000011",
+        "primary_document": "xom-20211231.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "WMT",
+    "cik": "0000104169",
+    "name": "Walmart Inc.",
+    "fiscal_year_end": "0131",
+    "annual_forms": {
+      "10-K": 3
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2026-01-31",
+        "filing_date": "2026-03-13",
+        "accession": "0000104169-26-000055",
+        "primary_document": "wmt-20260131.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2025-01-31",
+        "filing_date": "2025-03-14",
+        "accession": "0000104169-25-000021",
+        "primary_document": "wmt-20250131.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-01-31",
+        "filing_date": "2024-03-15",
+        "accession": "0000104169-24-000056",
+        "primary_document": "wmt-20240131.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "PG",
+    "cik": "0000080424",
+    "name": "PROCTER & GAMBLE Co",
+    "fiscal_year_end": "0630",
+    "annual_forms": {
+      "10-K": 4
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2026-06-30",
+        "filing_date": "2026-08-04",
+        "accession": "0000080424-26-000103",
+        "primary_document": "pg-20260630.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2025-06-30",
+        "filing_date": "2025-08-04",
+        "accession": "0000080424-25-000076",
+        "primary_document": "pg-20250630.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-06-30",
+        "filing_date": "2024-08-05",
+        "accession": "0000080424-24-000083",
+        "primary_document": "pg-20240630.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-06-30",
+        "filing_date": "2023-08-04",
+        "accession": "0000080424-23-000073",
+        "primary_document": "pg-20230630.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "NFLX",
+    "cik": "0001065280",
+    "name": "NETFLIX INC",
+    "fiscal_year_end": "1231",
+    "annual_forms": {
+      "10-K": 3
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2025-12-31",
+        "filing_date": "2026-01-23",
+        "accession": "0001065280-26-000034",
+        "primary_document": "nflx-20251231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-12-31",
+        "filing_date": "2025-01-27",
+        "accession": "0001065280-25-000044",
+        "primary_document": "nflx-20241231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-12-31",
+        "filing_date": "2024-01-26",
+        "accession": "0001065280-24-000030",
+        "primary_document": "nflx-20231231.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "MSFT",
+    "cik": "0000789019",
+    "name": "MICROSOFT CORP",
+    "fiscal_year_end": "0630",
+    "annual_forms": {
+      "10-K": 6
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2026-06-30",
+        "filing_date": "2026-07-29",
+        "accession": "0001193125-26-323660",
+        "primary_document": "msft-20260630.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2025-06-30",
+        "filing_date": "2025-07-30",
+        "accession": "0000950170-25-100235",
+        "primary_document": "msft-20250630.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-06-30",
+        "filing_date": "2024-07-30",
+        "accession": "0000950170-24-087843",
+        "primary_document": "msft-20240630.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-06-30",
+        "filing_date": "2023-07-27",
+        "accession": "0000950170-23-035122",
+        "primary_document": "msft-20230630.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-06-30",
+        "filing_date": "2022-07-28",
+        "accession": "0001564590-22-026876",
+        "primary_document": "msft-10k_20220630.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "CAT",
+    "cik": "0000018230",
+    "name": "CATERPILLAR INC",
+    "fiscal_year_end": "1231",
+    "annual_forms": {
+      "10-K": 7
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2025-12-31",
+        "filing_date": "2026-02-13",
+        "accession": "0000018230-26-000008",
+        "primary_document": "cat-20251231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-12-31",
+        "filing_date": "2025-02-14",
+        "accession": "0000018230-25-000008",
+        "primary_document": "cat-20241231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-12-31",
+        "filing_date": "2024-02-16",
+        "accession": "0000018230-24-000009",
+        "primary_document": "cat-20231231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-12-31",
+        "filing_date": "2023-02-15",
+        "accession": "0000018230-23-000011",
+        "primary_document": "cat-20221231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2021-12-31",
+        "filing_date": "2022-02-16",
+        "accession": "0000018230-22-000050",
+        "primary_document": "cat-20211231.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "NKE",
+    "cik": "0000320187",
+    "name": "NIKE, Inc.",
+    "fiscal_year_end": "0531",
+    "annual_forms": {
+      "10-K": 11
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2026-05-31",
+        "filing_date": "2026-07-15",
+        "accession": "0000320187-26-000088",
+        "primary_document": "nke-20260531.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2025-05-31",
+        "filing_date": "2025-07-17",
+        "accession": "0000320187-25-000047",
+        "primary_document": "nke-20250531.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-05-31",
+        "filing_date": "2024-07-25",
+        "accession": "0000320187-24-000044",
+        "primary_document": "nke-20240531.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-05-31",
+        "filing_date": "2023-07-20",
+        "accession": "0000320187-23-000039",
+        "primary_document": "nke-20230531.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-05-31",
+        "filing_date": "2022-07-21",
+        "accession": "0000320187-22-000038",
+        "primary_document": "nke-20220531.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "TTWO",
+    "cik": "0000946581",
+    "name": "TAKE TWO INTERACTIVE SOFTWARE INC",
+    "fiscal_year_end": "0331",
+    "annual_forms": {
+      "10-K": 12
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2026-03-31",
+        "filing_date": "2026-05-22",
+        "accession": "0001628280-26-037434",
+        "primary_document": "ttwo-20260331.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2025-03-31",
+        "filing_date": "2025-05-20",
+        "accession": "0001628280-25-026694",
+        "primary_document": "ttwo-20250331.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-03-31",
+        "filing_date": "2024-05-22",
+        "accession": "0001628280-24-024623",
+        "primary_document": "ttwo-20240331.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-03-31",
+        "filing_date": "2023-05-26",
+        "accession": "0001628280-23-019851",
+        "primary_document": "ttwo-20230331.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-03-31",
+        "filing_date": "2022-05-17",
+        "accession": "0001628280-22-014580",
+        "primary_document": "ttwo-20220331.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "WMG",
+    "cik": "0001319161",
+    "name": "Warner Music Group Corp.",
+    "fiscal_year_end": "0930",
+    "annual_forms": {
+      "10-K": 22
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2026-09-30",
+        "filing_date": "2026-11-19",
+        "accession": "0001319161-26-000042",
+        "primary_document": "wmg-20260930.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2025-09-30",
+        "filing_date": "2025-11-20",
+        "accession": "0001319161-25-000034",
+        "primary_document": "wmg-20250930.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-09-30",
+        "filing_date": "2024-11-21",
+        "accession": "0001319161-24-000039",
+        "primary_document": "wmg-20240930.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-09-30",
+        "filing_date": "2023-11-21",
+        "accession": "0001319161-23-000036",
+        "primary_document": "wmg-20230930.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-09-30",
+        "filing_date": "2022-11-22",
+        "accession": "0001319161-22-000035",
+        "primary_document": "wmg-20220930.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "NVDA",
+    "cik": "0001045810",
+    "name": "NVIDIA CORP",
+    "fiscal_year_end": "0131",
+    "annual_forms": {
+      "10-K": 6
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2026-01-25",
+        "filing_date": "2026-02-25",
+        "accession": "0001045810-26-000021",
+        "primary_document": "nvda-20260125.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2025-01-26",
+        "filing_date": "2025-02-26",
+        "accession": "0001045810-25-000023",
+        "primary_document": "nvda-20250126.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-01-28",
+        "filing_date": "2024-02-21",
+        "accession": "0001045810-24-000029",
+        "primary_document": "nvda-20240128.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-01-29",
+        "filing_date": "2023-02-24",
+        "accession": "0001045810-23-000017",
+        "primary_document": "nvda-20230129.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-01-30",
+        "filing_date": "2022-03-18",
+        "accession": "0001045810-22-000036",
+        "primary_document": "nvda-20220130.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "AMZN",
+    "cik": "0001018724",
+    "name": "AMAZON COM INC",
+    "fiscal_year_end": "1231",
+    "annual_forms": {
+      "10-K": 6
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2025-12-31",
+        "filing_date": "2026-02-06",
+        "accession": "0001018724-26-000004",
+        "primary_document": "amzn-20251231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-12-31",
+        "filing_date": "2025-02-07",
+        "accession": "0001018724-25-000004",
+        "primary_document": "amzn-20241231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-12-31",
+        "filing_date": "2024-02-02",
+        "accession": "0001018724-24-000008",
+        "primary_document": "amzn-20231231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-12-31",
+        "filing_date": "2023-02-03",
+        "accession": "0001018724-23-000004",
+        "primary_document": "amzn-20221231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2021-12-31",
+        "filing_date": "2022-02-04",
+        "accession": "0001018724-22-000005",
+        "primary_document": "amzn-20211231.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "DIS",
+    "cik": "0001744489",
+    "name": "Walt Disney Co",
+    "fiscal_year_end": "1003",
+    "annual_forms": {
+      "10-K": 7
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2026-10-03",
+        "filing_date": "2026-11-17",
+        "accession": "0001744489-26-000066",
+        "primary_document": "dis-20261003.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2025-09-27",
+        "filing_date": "2025-11-13",
+        "accession": "0001744489-25-000155",
+        "primary_document": "dis-20250927.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-09-28",
+        "filing_date": "2024-11-14",
+        "accession": "0001744489-24-000276",
+        "primary_document": "dis-20240928.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-09-30",
+        "filing_date": "2023-11-21",
+        "accession": "0001744489-23-000216",
+        "primary_document": "dis-20230930.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-10-01",
+        "filing_date": "2022-11-29",
+        "accession": "0001744489-22-000213",
+        "primary_document": "dis-20221001.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "SBUX",
+    "cik": "0000829224",
+    "name": "STARBUCKS CORP",
+    "fiscal_year_end": "0928",
+    "annual_forms": {
+      "10-K": 11
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2026-09-27",
+        "filing_date": "2026-11-12",
+        "accession": "0000829224-26-000162",
+        "primary_document": "sbux-20260927.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2025-09-28",
+        "filing_date": "2025-11-14",
+        "accession": "0000829224-25-000114",
+        "primary_document": "sbux-20250928.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-09-29",
+        "filing_date": "2024-11-20",
+        "accession": "0000829224-24-000057",
+        "primary_document": "sbux-20240929.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-10-01",
+        "filing_date": "2023-11-17",
+        "accession": "0000829224-23-000058",
+        "primary_document": "sbux-20231001.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-10-02",
+        "filing_date": "2022-11-18",
+        "accession": "0000829224-22-000058",
+        "primary_document": "sbux-20221002.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "JNJ",
+    "cik": "0000200406",
+    "name": "JOHNSON & JOHNSON",
+    "fiscal_year_end": "0103",
+    "annual_forms": {
+      "10-K": 8
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2025-12-28",
+        "filing_date": "2026-02-11",
+        "accession": "0000200406-26-000016",
+        "primary_document": "jnj-20251228.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-12-29",
+        "filing_date": "2025-02-13",
+        "accession": "0000200406-25-000038",
+        "primary_document": "jnj-20241229.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-12-31",
+        "filing_date": "2024-02-16",
+        "accession": "0000200406-24-000013",
+        "primary_document": "jnj-20231231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-01-01",
+        "filing_date": "2023-02-16",
+        "accession": "0000200406-23-000016",
+        "primary_document": "jnj-20230101.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-01-02",
+        "filing_date": "2022-02-17",
+        "accession": "0000200406-22-000022",
+        "primary_document": "jnj-20220102.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "TKO",
+    "cik": "0001973266",
+    "name": "TKO Group Holdings, Inc.",
+    "fiscal_year_end": "1231",
+    "annual_forms": {
+      "10-K": 3
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2025-12-31",
+        "filing_date": "2026-02-25",
+        "accession": "0001193125-26-071651",
+        "primary_document": "tko-20251231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-12-31",
+        "filing_date": "2025-02-26",
+        "accession": "0000950170-25-027778",
+        "primary_document": "tko-20241231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-12-31",
+        "filing_date": "2024-02-27",
+        "accession": "0001562762-24-000038",
+        "primary_document": "tko-20231231x10k.htm"
+      }
+    ]
+  }
+]
