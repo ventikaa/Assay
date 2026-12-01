@@ -1,0 +1,58 @@
+{
+  "split": "calibration",
+  "seed": 7,
+  "per_class_requested": 30,
+  "tickers": [
+    "MSFT",
+    "CAT",
+    "NKE",
+    "TTWO",
+    "WMG"
+  ],
+  "filings": [
+    "CAT:0000018230-25-000008",
+    "CAT:0000018230-26-000008",
+    "MSFT:0000950170-25-100235",
+    "MSFT:0001193125-26-323660",
+    "NKE:0000320187-25-000047",
+    "NKE:0000320187-26-000088",
+    "TTWO:0001628280-25-026694",
+    "TTWO:0001628280-26-037434",
+    "WMG:0001319161-25-000034",
+    "WMG:0001319161-26-000042"
+  ],
+  "claims": 691,
+  "by_label": {
+    "supported": 300,
+    "contradicted": 91,
+    "unsupported": 300
+  },
+  "by_company_label": {
+    "MSFT": {
+      "supported": 60,
+      "contradicted": 8,
+      "unsupported": 60
+    },
+    "CAT": {
+      "supported": 60,
+      "contradicted": 5,
+      "unsupported": 60
+    },
+    "NKE": {
+      "supported": 60,
+      "contradicted": 9,
+      "unsupported": 60
+    },
+    "TTWO": {
+      "supported": 60,
+      "contradicted": 9,
+      "unsupported": 60
+    },
+    "WMG": {
+      "supported": 60,
+      "contradicted": 60,
+      "unsupported": 60
+    }
+  },
+  "sha256": "eadb9d5b5d4cdf681f38ad634bb0daaf7bcdb44b1f0eb8cb3d78d238254504aa"
+}

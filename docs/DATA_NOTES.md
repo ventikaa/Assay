@@ -37,3 +37,15 @@
 - Each claim also records `period_text`, the period phrase as written or inherited, so a scripted perfect extractor can be tested.
 - Test and stress splits are not generated in the hard variant yet.
 - The easy variant stays as a regression set.
+
+## Prose benchmark (2026-12-01)
+- **Corpus:** the two most recent 10-Ks for each dev and calibration company, downloaded through the cached SEC client, cut into passages of at most 120 words (`assay/corpus/`). Table rows, the hidden XBRL header and cross-references are dropped. The corpus lives in `data/corpus/` (git-ignored; rebuild with `python -m assay.corpus.build`).
+- **Claims:** `bench/generated/prose_dev.jsonl` (693 claims) and `prose_calibration.jsonl` (707), each with a `.meta.json` and sha256. Candidate sentences contain a number and a financial word, are 10 to 45 words, and contain no modal verbs ("may", "could"), pronoun openers or cross-references.
+- **Labels by construction:** supported = real sentence; contradicted = real sentence with exactly one direction word flipped (and no other direction-bearing word); unsupported = a real sentence from another company with no similar sentence (word-set similarity under 0.5) in the target filing.
+- **Not yet done:** a human check of these labels; the test split; paraphrased variants.
+
+
+## Added 2026-12-01: more error types
+- **internal_inconsistency (numeric, hard variant):** about 15% of outputs restate one correct figure later with a different wrong value ("To summarise, X's revenue for the period came to $Y."). The restatement is labelled `incorrect` with `partner_id` pointing at the correct claim. Feature name `self_contradiction`; dev has 29 such claims.
+- **fabricated_fact and unsupported_inference (prose):** `bench/generated/prose_dev_extra.jsonl` (166 claims: 47 fabricated, 119 inference), written by `google/gemini-3.1-flash-lite` and checked by code (see EXP-005). Calibration and test extras are not generated.
+- Error types now present: incorrect_number, temporal_error, misattribution, internal_inconsistency (numeric); contradicted_by_source, misattribution, fabricated_fact, unsupported_inference (prose). The numeric hard dev and calibration sets were regenerated, so earlier numeric hard results no longer match them.

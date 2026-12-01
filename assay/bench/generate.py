@@ -201,6 +201,7 @@ class GeneratedClaim:
     value_source: str | None = None
     evidence: dict[str, Any] = field(default_factory=dict)
     period_text: str = ""  # the period phrase as written (or inherited, for follow-up sentences)
+    partner_id: str | None = None  # for internal_inconsistency: the claim it conflicts with
 
 
 @dataclass

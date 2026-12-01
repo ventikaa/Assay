@@ -297,3 +297,85 @@ Newest entries at the bottom. Copy the template below for each change.
 2. Why match claims to ground truth by the amount's position instead of the sentence?
 3. Why must the parser agree with the generator on every amount, and which tests check that?
 **My answers (fill in yourself):**
+
+### [Phase 3] 2026-12-01: the prose checker (filing text, retrieval, judge, baselines, benchmark)
+**What changed:** `assay/corpus/` (filing text to passages), `assay/retrieval/bm25.py`, `assay/bench/prose.py` and `generate_prose.py`, `assay/verify/textual.py`, `assay/eval/run_prose.py`, tests (`test_corpus`, `test_prose`), experiment record 0002, and notes in LIMITATIONS and DATA_NOTES.
+**Why:** the number checker is exact but narrow. Most of what an agent says about a company is prose ("margins improved because of pricing"), and prose cannot be checked by lookup. This is the first piece that handles it, and the first one whose difficulty is real.
+**How it works:**
+1. **Corpus.** Each 10-K's HTML becomes passages of at most 120 words, tagged with company, filing, fiscal year and Item. Table rows and the hidden XBRL header are dropped, because they are numbers without sentences.
+2. **Retrieval (BM25).** A claim like "According to Walmart's annual report for fiscal 2026: ..." goes to that company's filing for that year only, and the five best-matching passages come back. BM25 scores passages by shared words, rare words counting more. No model is involved. The right passage was in the top five for every supported and contradicted claim.
+3. **Judge.** A language model sees the claim and the five passages, is told to use only them and to treat everything as data, and must answer from a fixed list: supported, contradicted or not_enough_info. Anything else, or invalid JSON, becomes "could not check", never "supported".
+4. **Baseline.** A word-overlap rule that cannot say "contradicted". It exists to show what retrieval alone can and cannot do.
+5. **Benchmark.** Labels come from how each claim was built (real sentence; real sentence with one direction word flipped; another company's real sentence), not from a model's opinion.
+**What the results showed (dev, details in experiment 0002):**
+- Retrieval finds the source passage 100% of the time within five passages.
+- Word overlap has 0% contradicted recall. A flipped sentence still shares nearly all its words with the original.
+- Three cheap judges score 98 to 99% strict accuracy and about 99% contradicted recall. Haiku 5.5 has the fewest false alarms (0.3%); GLM 5.3 Flash is the cheapest ($0.019 for 693 claims) with 1.3% false alarms; DeepSeek V4 Flash flags 3% of genuine claims.
+- The "exact match" overlap rule looks perfect (100% bad-claim recall) only because supported claims are verbatim. That is a flaw in the benchmark, found by having a deliberately weak baseline.
+**What is NOT shown:** the benchmark is easy (verbatim, one flipped word, passage always retrieved). Labels are unchecked by a person. The "unsupported" class overlaps with "contradicted". No grounding model other than an LLM judge has been tried. Prose claims are not yet connected to the extractor.
+**Concepts used:** retrieval and BM25, grounding vs factuality, LLM-as-judge and its prompt, weak baselines as diagnostics, benchmark labels by construction, label noise.
+**How to check it:** `make check` (218 tests); `python -m assay.eval.run_prose --split dev --method overlap --threshold 0.8`.
+**Teach-back:**
+1. Why does a one-word flip defeat a word-overlap check, but not a judge that reads the passage?
+2. Why is it a problem that the "exact match" baseline scores 100% bad-claim recall?
+3. Why restrict retrieval to the filing and fiscal year the claim names?
+**My answers (fill in yourself):**
+
+### [Phase 3] 2026-12-01: reworded prose claims and two-label scoring
+**What changed:** `assay/bench/paraphrase.py` (new), `run_prose.py` (variant switch, binary accuracy, honest contradiction precision), tests (`test_paraphrase`, extended `test_prose`), generated `prose_dev_para.jsonl` (555 claims), experiment record 0003, notes in LIMITATIONS.
+**Why:** the first prose benchmark used verbatim sentences, so "do the words match exactly?" looked like a strong checker. Real agent text is reworded. Separately, my "unsupported" label (another company's sentence) sometimes overlaps with "contradicted", which made contradiction precision look worse than it was.
+**How it works:**
+1. **Reword every claim with a model, then check the rewrite with code.** A rewrite is accepted only if every number survives exactly, the direction of change survives (a "decreased" claim cannot turn into an "increased" one, and a directionless sentence cannot gain a direction), it is one sentence of similar length, and it is clearly different from the original. One retry names the problem; a second failure drops the claim and counts it.
+2. **The label is inherited from the source claim**, never re-judged. That is why the checks must be strict: the label is only right if the meaning did not change.
+3. **Two-label scoring.** The main score is supported vs not supported. Contradiction precision is computed only where the truth is known (supported claims and flipped ones). Another company's sentence that a judge calls contradicted is counted separately, not as an error.
+**What it showed (dev, details in experiment 0003):** the exact-match word-overlap baseline fell from 97.5% to 56.8% binary accuracy (98.8% false alarms), so the old strength was an artifact. The three judges fell 1 to 2 points to about 97% binary accuracy, with false alarms of 4 to 6% and contradiction precision of 93 to 95%.
+**What is not shown:** whether the rewrites preserve meaning beyond numbers and direction (no human sample yet); how many hard claims were lost to the 20% drop; why the judges call some genuine claims contradicted.
+**Concepts used:** label inheritance, automatic invariants as safety checks, selection effects from filtering, two-class vs three-class scoring, benchmark artifacts exposed by a weak baseline.
+**How to check it:** `make check` (236 tests); `python -m assay.bench.paraphrase --split dev`, then `python -m assay.eval.run_prose --split dev --variant para --method overlap --threshold 1.0`.
+**Teach-back:**
+1. Why must the rewrite checks be strict if the label is inherited from the original claim?
+2. Why did dropping 20% of claims create a risk, even though every kept claim passed the checks?
+3. Why is contradiction precision measured only on supported and flipped claims?
+**My answers (fill in yourself):**
+
+### [Phase 3] 2026-12-01: fixing the label problems in the prose benchmark
+**What changed:** `prose.py` (stricter candidate filters; provable other-company labels), `paraphrase.py` (value-based number check, negation check, independent equivalence check, three attempts), tests, experiment record 0004 (supersedes 0002 and 0003; old results moved to `results/prose_v1/`), notes in LIMITATIONS.
+**Why:** the earlier results showed "false contradictions" and "false alarms". Reading them showed most were **errors in my benchmark, not in the checkers**: a reworded sentence had silently changed meaning, some sentences depended on the one before them, and some "unsupported" claims were generic enough to be true of any company. A benchmark with wrong labels makes good checkers look bad.
+**How it works:**
+1. **Independent equivalence check.** After the number, direction and negation checks pass, a model from a *different family* than the rewriter (Haiku checking DeepSeek) is asked whether the rewrite states exactly the same facts. A rewriter must not grade its own work. A silent or malformed answer rejects the rewrite (fail closed).
+2. **A bug found along the way.** The checker was asked to explain differences, and my 200-token limit cut the JSON off mid-answer, so real rejections showed up as "no usable answer". Raising the limit and asking for short explanations fixed it. It is a reminder to look at *why* a number is surprising: zero meaning-change rejections was a warning sign, not good news.
+3. **Provable other-company labels.** A sentence from another company is used only if it has a specific figure (not a year, not a small whole number) that does not appear in the target filing, even after rescaling millions to billions. Then the target filing cannot support it.
+4. **Context-dependent sentences are removed** ("No *other* customer...", "such", "same", footnote lines).
+5. **Selection effect measured, not assumed:** claims dropped by the rewrite checks were not harder for judges in their original wording.
+**What it showed:** with the labels fixed, judges reach 98.8 to 99.5% binary accuracy on reworded claims (false alarms 1.2 to 2.3%, down from 4 to 6%). The word-overlap baseline still collapses on rewording. Judges said "supported" for 0 or 1 of about 255 other-company claims.
+**What is not shown:** the benchmark is still easy; no human has checked a sample; four genuine claims are still called contradicted by some judges (undiagnosed).
+**Concepts used:** label noise, an independent checker, fail closed, measuring a suspected bias, how a surprising zero can signal a bug.
+**How to check it:** `make check` (245 tests); results in `results/prose/`; experiment record 0004.
+**Teach-back:**
+1. Why should the model that rewrites a sentence not be the model that checks the rewrite?
+2. The equivalence checker rejected nothing at first. Why was that a warning sign, and what was actually happening?
+3. Why does requiring a specific figure that the target filing never mentions make an "unsupported" label trustworthy?
+**My answers (fill in yourself):**
+
+
+### [Phase 3] 2026-12-01: the three remaining error types and the local grounding comparison
+**What changed:** `assay/verify/consistency.py` (new), `assay/bench/prose_llm.py` and `generate_prose_extra.py` (new), `assay/verify/local.py` (new), changes to `generate_hard.py`, `run.py`, `run_prose.py`, `metrics.py`, the judge prompt in `textual.py`, tests, experiment record 0005.
+**Why:** the plan listed seven error types and only four existed. And the pitch to the Labs team needs an honest answer to "does a model you run yourself do as well as paying for an LLM judge?"
+**How it works:**
+1. **Internal inconsistency.** The hard generator restates a correct figure later with a different wrong value. `ConsistencyChecker` groups claims by company, metric and fiscal year and flags a group whose stated amounts cannot all be right once rounding is allowed. It needs no filing. It flags both sides because it cannot tell which is wrong; the filing-based check then says which. Scoring uses the filing-based verdict for each claim and records the consistency flag separately, otherwise the correct partner would count as a false alarm.
+2. **Fabricated facts and unsupported inferences.** A model that is NOT one of the judges writes them; code then proves they are unsupported (an invented name and a dollar figure that appear nowhere in the target filing; or the original sentence kept intact plus an unstated conclusion, with no new numbers and mostly new words).
+3. **Local models.** HHEM answers "is the claim consistent with this text?" as a probability. The NLI model returns entailment, contradiction and neutral probabilities for sentence pairs; the verifier takes the strongest entailing sentence among the best BM25 matches. Both cache every score so thresholds can change without recomputing. HHEM's repository code was read in full before running and the revision is pinned.
+**Bugs found and fixed along the way:**
+- Numbers followed by a comma ("2024,") did not equal "2024", so valid inferences were rejected. A test caught it.
+- Four threads loading the HHEM model at once left it on PyTorch's "meta" device (weights not filled in). Fixed with a lock and one worker for local models.
+- The NLI verifier checked only one sentence when no sentence shared a word with the claim.
+- A scoring edit did not apply because the formatter had reflowed the line; found because a printed number did not change. Fixed and covered by a test.
+**What it showed (dev):** see EXP-005. In short: a free local NLI model scored 99 to 99.5% binary accuracy, level with the best LLM judge; HHEM is weaker (AUROC 0.97, blind to flips); a first judge prompt missed 40 to 70% of unsupported inferences until it was tightened.
+**What is not shown:** the perfect NLI AUROC mostly reflects an easy benchmark; the fabricated claims may be caught on style; the prompt and thresholds were tuned on dev; nothing here is confirmed on calibration.
+**Concepts used:** natural-language inference, consistency-only checking, threading hazards, why a perfect score deserves suspicion, tuning on the dev set and confirming elsewhere.
+**How to check it:** `make check` (270 tests); `python -m assay.eval.run_prose --split dev --variant para --extra --method nli --threshold 0.8`.
+**Teach-back:**
+1. Why does the consistency check flag both claims in a conflicting pair, and why must scoring treat that differently from a filing-based contradiction?
+2. Why is AUROC 1.000 on this benchmark a reason to be careful rather than to celebrate?
+3. Why is it better that the fabricated claims were written by a model that is not one of the judges?
+**My answers (fill in yourself):**

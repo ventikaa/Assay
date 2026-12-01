@@ -13,6 +13,7 @@ from dataclasses import dataclass, field
 from assay.core.interfaces import EvidenceSource, Policy, Verifier
 from assay.core.types import Claim, Finding, FindingLabel, Verdict
 from assay.extract.extractor import Extractor
+from assay.verify.consistency import ConsistencyChecker
 
 
 @dataclass
@@ -33,7 +34,9 @@ class Pipeline:
         source: EvidenceSource,
         verifier: Verifier,
         policy: Policy,
+        consistency: ConsistencyChecker | None = None,
     ) -> None:
+        self.consistency = consistency
         self.extractor = extractor
         self.source = source
         self.verifier = verifier
@@ -44,6 +47,8 @@ class Pipeline:
         findings: list[Finding] = []
         for claim in extraction.claims:
             findings.append(self.verifier.verify(claim, self.source.retrieve(claim)))
+        if self.consistency is not None:
+            findings.extend(self.consistency.check(extraction.claims))
         for issue in extraction.issues:
             findings.append(_unchecked("extractor", output_id, issue))
         if not extraction.claims and not extraction.issues:

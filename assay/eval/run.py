@@ -40,6 +40,7 @@ from assay.extract.extractor import LLMExtractor
 from assay.llm import Budget, DiskCache, LLMClient, OpenRouterBackend, Pricing
 from assay.pipeline import Pipeline, Report
 from assay.policy.rules import RulePolicy
+from assay.verify.consistency import ConsistencyChecker
 from assay.verify.numeric import CompanyResolver, FactBookSource, NumericVerifier
 from assay.verify.periods import resolve_period
 
@@ -70,7 +71,9 @@ def match_and_score(
     sentence be told apart; ties between claims at the same spot go to the one whose
     metric agrees.
     """
-    by_claim_id = {f.claim_id: f for f in report.findings}
+    by_claim_id: dict[str, list[Any]] = {}
+    for f in report.findings:
+        by_claim_id.setdefault(f.claim_id, []).append(f)
     used: set[str] = set()
     claim_results: list[ClaimResult] = []
     for gt in record["claims"]:
@@ -94,7 +97,15 @@ def match_and_score(
         )
         if best is not None:
             used.add(best.id)
-            finding = by_claim_id.get(best.id)
+            found = by_claim_id.get(best.id, [])
+            # A claim can have a filing-based finding and a consistency finding. The
+            # filing-based one decides the claim's own verdict. The consistency check flags
+            # BOTH sides of a conflicting pair (it cannot tell which is wrong), so its
+            # flag must not make the correct side count as a false alarm; it is only
+            # used when no filing-based finding exists, and is recorded separately.
+            filing_based = [f for f in found if f.verifier != "consistency"]
+            finding = filing_based[0] if filing_based else (found[0] if found else None)
+            result.consistency_flag = any(f.verifier == "consistency" for f in found)
             ticker = resolver.resolve(best.entity)
             result.metric_ok = best.metric == gt["metric"]
             result.company_ok = ticker == gt["ticker"]
@@ -211,6 +222,7 @@ def main(argv: list[str] | None = None) -> int:
         FactBookSource(index, resolver),
         NumericVerifier(),
         RulePolicy(),
+        consistency=ConsistencyChecker(resolver, index),
     )
 
     started = time.perf_counter()

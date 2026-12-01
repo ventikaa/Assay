@@ -26,9 +26,10 @@ from assay.bench.generate import (
     FactRef,
     GeneratedClaim,
     GeneratedOutput,
+    _coincides_with_known_value,
     _corrupt,
 )
-from assay.bench.inject import Corruption
+from assay.bench.inject import Corruption, number_perturb
 from assay.bench.metrics import METRICS
 from assay.bench.render import (
     ALT_FORMATS,
@@ -186,6 +187,35 @@ def generate_hard_output(
             phrase_of_claim[m] = unit_phrase
         sentences.append((sentence, members))
 
+    # Internal inconsistency: restate one correct figure with a different, wrong value.
+    # The restatement is wrong against the filings AND conflicts with its partner in the
+    # same output, so it can be caught without any filing.
+    inconsistent: tuple[int, Rendered, str] | None = None
+    clean_positions = [m for m, p in enumerate(planned) if p[3] is None]
+    if clean_positions and rng.random() < 0.15:
+        j = rng.choice(clean_positions)
+        j_name, j_ref, _j_shown, _c, _h = planned[j]
+        style = "per_share" if j_ref.unit == "USD/shares" else choose_style(j_ref.value, rng)
+        bump = number_perturb(
+            rng,
+            j_ref.value,
+            j_ref.unit,
+            style,
+            company,
+            year,
+            rng.choice(("medium", "large")),
+        )
+        if bump is not None and not _coincides_with_known_value(index, j_ref, bump):
+            sentence = (
+                f"To summarise, {company}'s {METRICS[j_name].label} for the period "
+                f"came to {bump.rendered.text}."
+            )
+            sentences.append((sentence, [len(planned)]))
+            planned.append((j_name, j_ref, bump.rendered, bump, ""))
+            phrase_of_claim[len(planned) - 1] = phrase_of_claim[j]
+            inconsistent = (len(planned) - 1, bump.rendered, f"{output_id}-c{j}")
+            features.add("self_contradiction")
+
     if rng.random() < 0.5:
         for _ in range(rng.choice((1, 2))):
             position = rng.randrange(1, len(sentences) + 1)
@@ -214,8 +244,16 @@ def generate_hard_output(
                 rounding_unit=shown.rounding_unit,
                 true_value=ref.value,
                 label="incorrect" if incorrect else "correct",
-                error_type=str(corruption.error_type) if corruption and incorrect else None,
-                operator=corruption.operator if corruption and incorrect else None,
+                error_type=(
+                    "internal_inconsistency"
+                    if inconsistent and inconsistent[0] == m
+                    else (str(corruption.error_type) if corruption and incorrect else None)
+                ),
+                operator=(
+                    "self_contradict"
+                    if inconsistent and inconsistent[0] == m
+                    else (corruption.operator if corruption and incorrect else None)
+                ),
                 difficulty=corruption.difficulty if corruption and incorrect else None,
                 value_source=corruption.value_source if corruption and incorrect else None,
                 evidence={
@@ -225,6 +263,7 @@ def generate_hard_output(
                     "period_end": ref.period_end,
                 },
                 period_text=phrase_of_claim[m],
+                partner_id=inconsistent[2] if inconsistent and inconsistent[0] == m else None,
             )
         )
     return GeneratedOutput(

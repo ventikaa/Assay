@@ -1,0 +1,56 @@
+{
+  "split": "dev",
+  "seed": 7,
+  "per_class_requested": 30,
+  "tickers": [
+    "AAPL",
+    "XOM",
+    "WMT",
+    "PG",
+    "NFLX"
+  ],
+  "filings": [
+    "AAPL:0000320193-25-000079",
+    "AAPL:0000320193-26-000026",
+    "NFLX:0001065280-25-000044",
+    "NFLX:0001065280-26-000034",
+    "PG:0000080424-25-000076",
+    "PG:0000080424-26-000103",
+    "WMT:0000104169-25-000021",
+    "WMT:0000104169-26-000055",
+    "XOM:0000034088-25-000010",
+    "XOM:0000034088-26-000045"
+  ],
+  "claims": 666,
+  "by_label": {
+    "supported": 297,
+    "unsupported": 300,
+    "contradicted": 69
+  },
+  "by_company_label": {
+    "AAPL": {
+      "supported": 60,
+      "unsupported": 60
+    },
+    "XOM": {
+      "supported": 60,
+      "contradicted": 23,
+      "unsupported": 60
+    },
+    "WMT": {
+      "supported": 60,
+      "contradicted": 29,
+      "unsupported": 60
+    },
+    "PG": {
+      "supported": 60,
+      "contradicted": 17,
+      "unsupported": 60
+    },
+    "NFLX": {
+      "supported": 57,
+      "unsupported": 60
+    }
+  },
+  "sha256": "a6cd3eed295a0b9ab0806f55cbe4141a68dac51c2a65ab46679e5a15cd066212"
+}

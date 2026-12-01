@@ -1,0 +1,378 @@
+[
+  [
+    "dev-AAPL-019325000079-s004",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-AAPL-019325000079-u009",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-AAPL-019325000079-u013",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-AAPL-019325000079-u014",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-AAPL-019325000079-u016",
+    "meaning changed: Sentence B adds a causal link, saying the sales were driven by advantaged volume growth. In sentence A, that phrase is only a heading, not a"
+  ],
+  [
+    "dev-AAPL-019325000079-u022",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-AAPL-019325000079-u025",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-AAPL-019325000079-u029",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-AAPL-019326000026-s002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-AAPL-019326000026-s015",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-AAPL-019326000026-s019",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-AAPL-019326000026-s023",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-AAPL-019326000026-u005",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-AAPL-019326000026-u010",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-NFLX-528025000044-s007",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "dev-NFLX-528025000044-s011",
+    "meaning changed: Sentence A says interest expense consists primarily of interest on Notes of $718 million; sentence B says interest expense was mainly $718 m"
+  ],
+  [
+    "dev-NFLX-528025000044-s026",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "dev-NFLX-528025000044-u008",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-NFLX-528025000044-u009",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "dev-NFLX-528025000044-u011",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-NFLX-528025000044-u025",
+    "meaning changed: Sentence A attributes the $270 million effect to the 'Base Volume' category; sentence B omits this attribution."
+  ],
+  [
+    "dev-NFLX-528026000034-s014",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "dev-NFLX-528026000034-s018",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-NFLX-528026000034-s021",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-NFLX-528026000034-s024",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "dev-NFLX-528026000034-u011",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-NFLX-528026000034-u015",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-NFLX-528026000034-u016",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-NFLX-528026000034-u025",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-NFLX-528026000034-u026",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "dev-PG-042425000076-s003",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-PG-042425000076-u018",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "dev-PG-042425000076-u029",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-PG-042426000103-s002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-PG-042426000103-s003",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "dev-PG-042426000103-s012",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "dev-PG-042426000103-s014",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-PG-042426000103-s021",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "dev-PG-042426000103-u007",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-PG-042426000103-u014",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-PG-042426000103-u016",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-PG-042426000103-u017",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-PG-042426000103-u024",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-PG-042426000103-u025",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-PG-042426000103-u026",
+    "meaning changed: Sentence A says the outflows generally consisted of capital expenditures (composition); sentence B says they were primarily due to capital e"
+  ],
+  [
+    "dev-WMT-416925000021-s002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-WMT-416925000021-s008",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-WMT-416925000021-s011",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-WMT-416925000021-s012",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "dev-WMT-416925000021-s015",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "dev-WMT-416925000021-s022",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-WMT-416925000021-u007",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-WMT-416925000021-u008",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-WMT-416925000021-u010",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-WMT-416925000021-u016",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-WMT-416925000021-u022",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-WMT-416925000021-u028",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "dev-WMT-416926000055-s003",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-WMT-416926000055-s007",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-WMT-416926000055-s024",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-WMT-416926000055-c011",
+    "meaning changed: Sentence A says fiscal 2026 benefited from the general merchandise sales decline; sentence B only says it saw the decline, dropping the bene"
+  ],
+  [
+    "dev-WMT-416926000055-c013",
+    "meaning changed: Sentence A says sales decreased 4.3% and 4.8% in fiscal 2026 and 2025 respectively; Sentence B says they fell 4.3% and 4.8%, mapped to years"
+  ],
+  [
+    "dev-WMT-416926000055-u010",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-WMT-416926000055-u016",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-WMT-416926000055-u028",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408825000010-s004",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408825000010-s010",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-XOM-408825000010-s012",
+    "too close to the original; use clearly different wording"
+  ],
+  [
+    "dev-XOM-408825000010-s018",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408825000010-c002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408825000010-c003",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408825000010-u001",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-XOM-408825000010-u006",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408825000010-u009",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-XOM-408825000010-u012",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408825000010-u025",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "dev-XOM-408826000045-s001",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408826000045-s005",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-XOM-408826000045-s007",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "dev-XOM-408826000045-s009",
+    "meaning changed: Sentence A says payment is typically due within 30 days (a payment term). Sentence B says transactions are usually paid within 30 days (actu"
+  ],
+  [
+    "dev-XOM-408826000045-s010",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-XOM-408826000045-s012",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-XOM-408826000045-s015",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408826000045-s019",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408826000045-s021",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-XOM-408826000045-c005",
+    "meaning changed: Sentence A attributes the $0.3 billion increase only to portfolio optimization and product sales mix. Sentence B adds base volume as a drive"
+  ],
+  [
+    "dev-XOM-408826000045-c008",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408826000045-c010",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408826000045-c014",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408826000045-c015",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408826000045-u002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408826000045-u007",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "dev-XOM-408826000045-u013",
+    "the direction of change must stay the same"
+  ],
+  [
+    "dev-XOM-408826000045-u029",
+    "the direction of change must stay the same"
+  ]
+]

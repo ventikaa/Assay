@@ -29,6 +29,7 @@ class ClaimResult:
     company_ok: bool = False
     finding: str | None = None  # supported | contradicted | not_found | ...
     diagnosed: str | None = None
+    consistency_flag: bool = False  # the evidence-free check flagged this claim
 
 
 @dataclass
@@ -101,8 +102,25 @@ def summarize(results: list[OutputResult], with_features: bool = True) -> dict[s
             ),
             "false_contradiction_rate": _ratio(len(flagged_correct), len(correct)),
             "by_operator": by_operator,
+            "internal_inconsistency": {
+                "n": len([c for c in incorrect if c.operator == "self_contradict"]),
+                "caught_by_consistency_check": _ratio(
+                    sum(c.consistency_flag for c in incorrect if c.operator == "self_contradict"),
+                    len([c for c in incorrect if c.operator == "self_contradict"]),
+                ),
+                # By design the correct side of a conflicting pair is flagged too, so a
+                # nonzero count here is expected; it equals the number of conflicts.
+                "correct_claims_flagged_by_consistency_check": sum(
+                    c.consistency_flag for c in correct
+                ),
+            },
             "diagnosis_accuracy": _ratio(
-                sum(c.diagnosed == c.error_type for c in caught), len(caught)
+                sum(
+                    c.diagnosed == c.error_type
+                    or (c.error_type == "internal_inconsistency" and c.consistency_flag)
+                    for c in caught
+                ),
+                len(caught),
             ),
         },
         "output_level": {

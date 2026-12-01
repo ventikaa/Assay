@@ -26,3 +26,33 @@ Write this as you go. Examples to fill with real findings:
 - **Follow-up sentences inherit the period of the sentence before.** An instant figure ("total assets") after a full-year phrase ("in fiscal 2025") is read as the same fiscal year's year end. That is a reasonable reading, but it is a convention.
 - **Dollar distractors are not included.** A filler sentence never contains a dollar amount, so the question of how to treat uncheckable dollar claims (for example a buyback announcement) is untested.
 - **Dates resolve against our own fact book.** "The fiscal year ended January 3, 2021" resolves for J&J only because the fact book holds that period end. A year outside the six-year window gives NOT_FOUND (flag), not a guess.
+
+## The prose benchmark (added 2026-12-01)
+- **Verbatim supported claims.** A supported claim is an unchanged sentence from the filing, so a rule that demands an exact word match scores well for the wrong reason. Paraphrasing is the planned fix.
+- **One kind of contradiction.** Contradicted claims differ from a true sentence by exactly one flipped direction word ("increased" to "decreased"). Real contradictions (a different number, a different cause, a missing qualifier) are not covered.
+- **"Unsupported" means "from another company's filing".** Such a claim can also be contradicted by what the target filing says on the same topic, or occasionally be true in different words. Scoring accepts "not found" or "contradicted" as a catch. Label noise is unmeasured.
+- **Claims name the filing** ("According to X's annual report for fiscal Y: ..."). That makes evidence selection easy. Real agent text often does not say which document it relies on.
+- **Uneven coverage.** Few sentences qualify for a clean flip at Apple and Netflix, so contradiction results rest mostly on Exxon, Walmart and P&G.
+- **Prose claims bypass extraction.** They are fed straight to the checkers; the extractor in the main pipeline still extracts only dollar claims.
+
+## Paraphrased prose claims (added 2026-12-01)
+- **Checks protect numbers and direction, not everything.** A rewrite passes if every number survives, the direction word's group is unchanged, it is one sentence of similar length and it is clearly reworded. Drifting causes, segments or qualifiers would not be caught. A person should check a sample.
+- **20% of claims fail the checks and are dropped**, mostly those with many numbers. The remaining set is probably easier than the original.
+- **One rewriting model.** All rewrites come from a single model, so its habits (for example turning "decreased" into "a decrease of") appear throughout the reworded set.
+- **Two-label scoring.** "Supported vs not supported" is the main accuracy. Contradiction precision is measured only on supported and flipped claims, because other-company claims may legitimately be contradicted by the filing.
+
+## Update after the label fixes (2026-12-01)
+These replace the earlier prose and paraphrase notes where they conflict.
+- **Rewrites are checked for numbers, direction, negation, and by an independent model for equivalence.** That removes the meaning drift found in the first rewrite pass, but the equivalence check is one model's opinion and no person has reviewed a sample.
+- **14% of claims fail the checks and are dropped.** Measured: the dropped claims were not harder for judges in their original wording, so the surviving set is not easier on that evidence.
+- **Other-company ("unsupported") claims are provable:** each has a specific figure the target filing never mentions. They can still be contradicted by what the filing says on the topic, so scoring accepts "not found" or "contradicted" as catching them.
+- **Four genuine claims are still called contradicted by some judges.** Undiagnosed; likely judge noise on multi-year "respectively" sentences.
+- **Calibration is not yet reworded; test is not generated.**
+
+
+## Added with the fabricated, inference and consistency work (2026-12-01)
+- **Fabricated and inference claims are model-written.** They come from Gemini Flash-Lite under code checks. The fabrications are in a promotional voice unlike a filing, so checkers may be catching style. Labels are checked by code, not by a person.
+- **Unsupported inferences are caught well only with a strict judge prompt**, and that prompt was tuned on dev after the first prompt failed (31 to 60% flagged). The stricter prompt raises false alarms for cheaper judges.
+- **Local models:** HHEM is binary and nearly blind to one-word flips; the NLI model over-labels unrelated text "contradicted" (about 70% of other-company claims). Thresholds were chosen on dev.
+- **Internal inconsistency covers one pattern:** two stated amounts for the same company, metric and year. It does not cover arithmetic relations (parts versus totals) or growth rates versus stated values. It flags both sides of a conflict (it cannot tell which is wrong), so the correct side is flagged too by design.
+- **One miss in 29:** a restatement whose period was written as "for the period" after an "as of" date, where the extractor did not carry the period over correctly.

@@ -1,0 +1,36 @@
+{
+  "split": "dev",
+  "source_sha256": "a6cd3eed295a0b9ab0806f55cbe4141a68dac51c2a65ab46679e5a15cd066212",
+  "paraphrase_model": "deepseek/deepseek-v4-flash",
+  "equivalence_checker_model": "anthropic/claude-haiku-5.5",
+  "claims_in": 666,
+  "claims_kept": 572,
+  "kept_by_label": {
+    "supported": 257,
+    "unsupported": 255,
+    "contradicted": 60
+  },
+  "dropped_by_label": {
+    "supported": 40,
+    "unsupported": 45,
+    "contradicted": 9
+  },
+  "dropped_reasons": {
+    "the direction of change must stay the same": 53,
+    "meaning changed: Sentence B adds a causal link, saying the sales were driven by advantaged volume growth. In sentence A, that phrase is only a heading, not a": 1,
+    "negation changed; keep every 'no', 'not' and 'without'": 12,
+    "meaning changed: Sentence A says interest expense consists primarily of interest on Notes of $718 million; sentence B says interest expense was mainly $718 m": 1,
+    "meaning changed: Sentence A attributes the $270 million effect to the 'Base Volume' category; sentence B omits this attribution.": 1,
+    "the numbers changed; keep every number exactly": 17,
+    "must be exactly one sentence ending in a full stop": 3,
+    "meaning changed: Sentence A says the outflows generally consisted of capital expenditures (composition); sentence B says they were primarily due to capital e": 1,
+    "meaning changed: Sentence A says fiscal 2026 benefited from the general merchandise sales decline; sentence B only says it saw the decline, dropping the bene": 1,
+    "meaning changed: Sentence A says sales decreased 4.3% and 4.8% in fiscal 2026 and 2025 respectively; Sentence B says they fell 4.3% and 4.8%, mapped to years": 1,
+    "too close to the original; use clearly different wording": 1,
+    "meaning changed: Sentence A says payment is typically due within 30 days (a payment term). Sentence B says transactions are usually paid within 30 days (actu": 1,
+    "meaning changed: Sentence A attributes the $0.3 billion increase only to portfolio optimization and product sales mix. Sentence B adds base volume as a drive": 1
+  },
+  "mean_word_similarity_to_original": 0.565,
+  "estimated_cost_usd": 0.0424,
+  "sha256": "7c47fc5f7ab8bba3b3056faf070ddb19fe251f9af2621d2baf311cce2badd4b1"
+}

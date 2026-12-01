@@ -58,3 +58,19 @@ def test_bootstrap_resamples_companies_and_is_repeatable() -> None:
     b = bootstrap_by_company(results, 200, seed=1)
     assert a == b
     assert a["claim_recall"] == (1.0, 1.0)  # perfect everywhere -> no uncertainty
+
+
+def test_a_self_contradiction_caught_by_both_checks_counts_as_correctly_diagnosed() -> None:
+    both = ClaimResult(
+        gt_id="x", operator="self_contradict", error_type="internal_inconsistency",
+        gt_incorrect=True, matched=True, finding="contradicted",
+        diagnosed="incorrect_number", consistency_flag=True,
+    )  # fmt: skip
+    wrong = ClaimResult(
+        gt_id="y", operator="scale_error", error_type="incorrect_number",
+        gt_incorrect=True, matched=True, finding="contradicted",
+        diagnosed="temporal_error", consistency_flag=False,
+    )  # fmt: skip
+    s = summarize([out("A", True, "block", [both, wrong])])
+    assert s["claim_detection"]["diagnosis_accuracy"] == 0.5  # only the first is right
+    assert s["claim_detection"]["internal_inconsistency"]["caught_by_consistency_check"] == 1.0

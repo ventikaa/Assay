@@ -5,11 +5,12 @@
   "by_feature": {
     "alt_format": 269,
     "compound": 113,
+    "distractor": 163,
     "elliptical": 255,
     "short_year": 106,
-    "distractor": 146,
     "hedge": 176,
-    "date_period": 106
+    "date_period": 106,
+    "self_contradiction": 45
   },
   "per_company_requested": 60,
   "tickers": [
@@ -20,35 +21,36 @@
     "WMG"
   ],
   "outputs": 300,
-  "claims": 1200,
-  "outputs_with_error": 148,
-  "incorrect_claims": 182,
+  "claims": 1245,
+  "outputs_with_error": 161,
+  "incorrect_claims": 227,
   "by_operator": {
     "number_perturb": 45,
     "entity_swap": 58,
     "period_shift": 45,
+    "self_contradict": 45,
     "scale_error": 34
   },
   "by_difficulty": {
     "small": 14,
-    "large": 15,
-    "medium": 16
+    "large": 37,
+    "medium": 39
   },
   "by_metric": {
-    "eps_diluted": 104,
-    "capex": 136,
-    "revenue": 130,
-    "operating_income": 71,
-    "cash": 145,
-    "total_assets": 157,
-    "net_income": 80,
-    "gross_profit": 73,
-    "operating_cash_flow": 109,
-    "stockholders_equity": 112,
-    "total_equity": 83
+    "eps_diluted": 110,
+    "capex": 141,
+    "revenue": 134,
+    "operating_income": 72,
+    "cash": 148,
+    "total_assets": 165,
+    "net_income": 83,
+    "gross_profit": 76,
+    "operating_cash_flow": 115,
+    "stockholders_equity": 115,
+    "total_equity": 86
   },
   "alias_table_version": "2026-12-01.2",
   "alias_table_fingerprint": "347b9dff62a4365ce9a671e48d72a662f9ee623e0fa8a20ee550f33486e25a6d",
   "dropped_year_collisions": 0,
-  "sha256": "2965dd3aa6c34fe064571304d9c5440c218d69b829af6146003d34159a32b1bf"
+  "sha256": "4ca11c36a3fc88f6cb9fe56065054f1ccbb1dc251dfdb03c9a9457a983ecbda1"
 }

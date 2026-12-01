@@ -22,3 +22,12 @@ Use is governed by OpenRouter's terms and each provider's terms. Generated bench
 - Prefer MIT or Apache-2.0 components for anything that might later be adapted elsewhere.
 - A non-commercial model may be used for private research comparisons, but is never a default dependency.
 - When a model needs `trust_remote_code`, pin the exact commit hash you reviewed.
+
+
+## Reviewed 2026-12-01 (local grounding models actually used)
+| Component | License (HF metadata) | Notes |
+|---|---|---|
+| vectara/hallucination_evaluation_model (HHEM-2.1-Open) | apache-2.0 | Runs custom code from its repository. The two files (73 and 21 lines) were read in full: imports only `transformers` and `torch`; no network, file, or shell access. Pinned to revision `de9a5e6ba9ba49531a022dba17e35ffeb2a6fad8`. Re-read before changing the revision. |
+| cross-encoder/nli-deberta-v3-base | apache-2.0 | Standard weights, no custom code. Pinned to revision `6c749ce3425cd33b46d187e45b92bbf96ee12ec7`. |
+| google/gemini-3.1-flash-lite (via OpenRouter) | provider terms | Used only to write fabricated and inference test claims. |
+The "Card read?" and "Commercial use OK?" columns above still need a person to read each model card.
