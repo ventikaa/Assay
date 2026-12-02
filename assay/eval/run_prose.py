@@ -189,6 +189,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--decompose", action="store_true", help="check each sentence of a claim separately"
     )
+    parser.add_argument("--judge-mode", choices=["strict", "reasoned"], default="strict")
     parser.add_argument("--model", default=None)
     parser.add_argument("--provider", default=None)
     parser.add_argument("--threshold", type=float, default=0.8, help="overlap baseline only")
@@ -233,7 +234,7 @@ def main(argv: list[str] | None = None) -> int:
             budget,
             pricing_by_model={args.model: pricing},
         )
-        verifier: Any = LLMJudgeVerifier(client, args.model, args.provider)
+        verifier: Any = LLMJudgeVerifier(client, args.model, args.provider, args.judge_mode)
     elif args.method == "hhem":
         from assay.verify.local import HHEMVerifier
 
@@ -294,6 +295,7 @@ def main(argv: list[str] | None = None) -> int:
             "threshold": args.threshold if args.method != "llm" else None,
             "extra": args.extra,
             "decompose": args.decompose,
+            "judge_mode": args.judge_mode,
             "k": args.k,
             "claims": len(rows),
             "data_sha256": meta["sha256"],
@@ -317,6 +319,8 @@ def main(argv: list[str] | None = None) -> int:
         suffix += "_extra"
     if args.decompose:
         suffix += "_parts"
+    if args.method == "llm" and args.judge_mode != "strict":
+        suffix += f"_{args.judge_mode}"
     path = args.out_dir / f"{args.split}{suffix_v}_{label.replace('/', '_')}{suffix}.json"
     path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
 

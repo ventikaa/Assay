@@ -69,3 +69,18 @@ These replace the earlier prose and paraphrase notes where they conflict.
 - **Synthetic scores overstate real performance.** The same settings that gave 95 to 99% on my hard set gave 77 to 86% on VitaminC and AUROC 0.7 to 0.8 on WikiBio.
 - **The tightened judge prompt is domain-specific.** It over-flags on text that is true but not stated in full in the evidence. Its strictness should be calibrated, not assumed.
 - **Real model-written notes are almost entirely flagged** (all 60 blocked; no sentence backed). Until a person reviews a sample, this cannot be separated from over-strictness.
+
+## Phase 4: decision rule, threshold and audit log (2026-12-01)
+- **The miss-rate promise is conditional on exchangeability** with the calibration claims (filing-sentence edits for five large US companies). It is not a promise about real agent errors in general.
+- **It does not bound false alarms.** In domain they were 8%; on VitaminC and WikiBio 60% and 79% of correct claims were flagged. Out of domain the checker stays "safe" by flagging nearly everything.
+- **The threshold is not the safety mechanism here.** The judge alone meets the target, so tau is chosen for cost. A different or weaker judge would change this.
+- **Audit log:** tampering is detectable, not impossible; a fully rewritten log needs the stored head hash to be caught, and cut-off tail entries need it too.
+- **Prose needs the company and fiscal year as input.** Without them prose sentences cannot be checked and the paragraph is flagged, never passed.
+
+## Judge strictness is a trade-off (experiment 0009)
+The strict judge flags ~3.6% of genuine claims on dev (faithful paraphrases). The reasoned mode cuts that to
+1.6% but passes ~13% of unsupported inferences. No setting removes both errors; production keeps strict.
+
+## Real-output notes are closed-book (experiment 0010)
+All three writer families were asked from memory, so nearly every note is wrong and gets blocked. That shows
+catch rate on fabrication, not false-alarm rate on correct writing. A writer given the filing is still to do.

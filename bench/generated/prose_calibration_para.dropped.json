@@ -1,0 +1,614 @@
+[
+  [
+    "calibration-CAT-823025000008-s008",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "calibration-CAT-823025000008-s009",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-CAT-823025000008-s010",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-CAT-823025000008-s011",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-CAT-823025000008-s016",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-CAT-823025000008-s017",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-CAT-823025000008-s018",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-CAT-823025000008-s019",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "calibration-CAT-823025000008-s020",
+    "too close to the original; use clearly different wording"
+  ],
+  [
+    "calibration-CAT-823025000008-s025",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-CAT-823025000008-s027",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-CAT-823025000008-s029",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-CAT-823025000008-u009",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "calibration-CAT-823025000008-u023",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-CAT-823025000008-u024",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-CAT-823025000008-u025",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-CAT-823026000008-s002",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-CAT-823026000008-s003",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-CAT-823026000008-s007",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-CAT-823026000008-s011",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-CAT-823026000008-s013",
+    "too close to the original; use clearly different wording"
+  ],
+  [
+    "calibration-CAT-823026000008-s014",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-CAT-823026000008-s017",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-CAT-823026000008-s028",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "calibration-CAT-823026000008-s029",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-CAT-823026000008-u016",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-CAT-823026000008-u017",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-CAT-823026000008-u025",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-CAT-823026000008-u027",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-MSFT-017025100235-s000",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-MSFT-017025100235-c004",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-MSFT-017025100235-u004",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-MSFT-017025100235-u007",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-MSFT-017025100235-u013",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-MSFT-017025100235-u020",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-MSFT-017025100235-u022",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-MSFT-017025100235-u023",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-MSFT-017025100235-u024",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-MSFT-017025100235-u025",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-MSFT-017025100235-u028",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "calibration-MSFT-312526323660-s000",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-MSFT-312526323660-s005",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-MSFT-312526323660-s013",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "calibration-MSFT-312526323660-c001",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-MSFT-312526323660-u002",
+    "meaning changed: Sentence A says 'a fourth customer' (the fourth-largest), but Sentence B says only 'one customer', dropping the ranking qualifier."
+  ],
+  [
+    "calibration-MSFT-312526323660-u005",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-MSFT-312526323660-u006",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-MSFT-312526323660-u008",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-MSFT-312526323660-u013",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-MSFT-312526323660-u016",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-MSFT-312526323660-u021",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-MSFT-312526323660-u026",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "calibration-MSFT-312526323660-u029",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-NKE-018725000047-s017",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-NKE-018725000047-s022",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018725000047-s023",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-NKE-018725000047-s028",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "calibration-NKE-018725000047-c001",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018725000047-u001",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018725000047-u002",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "calibration-NKE-018725000047-u005",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018725000047-u008",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018725000047-u014",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018725000047-u015",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018725000047-u018",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018725000047-u021",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018725000047-u022",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018725000047-u026",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-NKE-018726000088-s000",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018726000088-s006",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018726000088-s012",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018726000088-s024",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "calibration-NKE-018726000088-u000",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018726000088-u002",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-NKE-018726000088-u004",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018726000088-u008",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-NKE-018726000088-u018",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018726000088-u024",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018726000088-u025",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-NKE-018726000088-u026",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-NKE-018726000088-u027",
+    "too close to the original; use clearly different wording"
+  ],
+  [
+    "calibration-NKE-018726000088-u028",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-TTWO-828025026694-s001",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-TTWO-828025026694-s008",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-TTWO-828025026694-s014",
+    "too close to the original; use clearly different wording"
+  ],
+  [
+    "calibration-TTWO-828025026694-s016",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-TTWO-828025026694-s022",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-TTWO-828025026694-c002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-TTWO-828025026694-u013",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-TTWO-828025026694-u022",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-TTWO-828025026694-u027",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-TTWO-828025026694-u028",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-TTWO-828026037434-s004",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-TTWO-828026037434-s008",
+    "meaning changed: Sentence A says the fiscal year ended March 31, 2025 (completed); sentence B says the fiscal year ending March 31, 2025, which changes the p"
+  ],
+  [
+    "calibration-TTWO-828026037434-s021",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-TTWO-828026037434-s027",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "calibration-TTWO-828026037434-c000",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-TTWO-828026037434-u003",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-TTWO-828026037434-u008",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-TTWO-828026037434-u009",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "calibration-TTWO-828026037434-u023",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916125000034-s017",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916125000034-s022",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "calibration-WMG-916125000034-s023",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-WMG-916125000034-c000",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-WMG-916125000034-c002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-WMG-916125000034-c004",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "calibration-WMG-916125000034-c006",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916125000034-c009",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916125000034-c010",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916125000034-c011",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916125000034-c016",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-WMG-916125000034-c017",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916125000034-c018",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-WMG-916125000034-c019",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-WMG-916125000034-c020",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "calibration-WMG-916125000034-c023",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916125000034-c024",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916125000034-c025",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-WMG-916125000034-c027",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916125000034-c029",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916125000034-u002",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "calibration-WMG-916125000034-u007",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-WMG-916125000034-u016",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-WMG-916125000034-u024",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-WMG-916125000034-u025",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-WMG-916125000034-u026",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-WMG-916126000042-s003",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-WMG-916126000042-s004",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-WMG-916126000042-s006",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916126000042-s009",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916126000042-s018",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "calibration-WMG-916126000042-s020",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916126000042-s025",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-WMG-916126000042-s026",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "calibration-WMG-916126000042-c002",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-WMG-916126000042-c003",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-WMG-916126000042-c005",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916126000042-c010",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "calibration-WMG-916126000042-c011",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-WMG-916126000042-c017",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "calibration-WMG-916126000042-c018",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916126000042-c019",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916126000042-c020",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-WMG-916126000042-c023",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "calibration-WMG-916126000042-c026",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "calibration-WMG-916126000042-c028",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "calibration-WMG-916126000042-u003",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-WMG-916126000042-u020",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-WMG-916126000042-u021",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-WMG-916126000042-u022",
+    "the direction of change must stay the same"
+  ],
+  [
+    "calibration-WMG-916126000042-u025",
+    "meaning changed: Sentence A says the fiscal year ended March 31, 2025 (completed); sentence B says the fiscal year ending March 31, 2025, which changes the p"
+  ],
+  [
+    "calibration-WMG-916126000042-u027",
+    "answer was not valid JSON with a 'rewrite' field"
+  ]
+]

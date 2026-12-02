@@ -192,7 +192,7 @@ def make_verifier(args: argparse.Namespace) -> Any:
         OpenRouterBackend(), DiskCache(".cache/llm"),
         Budget(max_cost_usd=args.max_cost, pricing=pricing), pricing_by_model={args.model: pricing},
     )  # fmt: skip
-    return LLMJudgeVerifier(client, args.model)
+    return LLMJudgeVerifier(client, args.model, mode=args.judge_mode)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -201,6 +201,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--method", choices=["hhem", "nli", "llm"], required=True)
     parser.add_argument("--threshold", type=float, default=None)
     parser.add_argument("--model", default="anthropic/claude-haiku-5.5")
+    parser.add_argument("--judge-mode", choices=["strict", "reasoned"], default="strict")
     parser.add_argument("--per-label", type=int, default=200)
     parser.add_argument("--limit", type=int, default=None)
     parser.add_argument("--workers", type=int, default=4)
@@ -245,6 +246,8 @@ def main(argv: list[str] | None = None) -> int:
     summary = vitaminc_metrics(rows) if args.dataset == "vitaminc" else wikibio_metrics(rows)
     args.out_dir.mkdir(parents=True, exist_ok=True)
     tag = args.method if args.method != "llm" else f"llm_{args.model.replace('/', '_')}"
+    if args.method == "llm" and args.judge_mode != "strict":
+        tag += f"_{args.judge_mode}"
     path = args.out_dir / f"{args.dataset}_{tag}.json"
     path.write_text(json.dumps({
         "settings": {"dataset": args.dataset, "method": args.method, "threshold": args.threshold,

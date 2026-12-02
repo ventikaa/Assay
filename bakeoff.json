@@ -11,6 +11,8 @@
     {"name": "gemini-3.7-flash","model": "google/gemini-3.7-flash",           "backend": "openrouter", "price_in": 0.750, "price_out": 3.750, "provider": null},
     {"name": "deepseek-v4-pro", "model": "deepseek/deepseek-v4-pro",          "backend": "openrouter", "price_in": 0.888, "price_out": 1.508, "provider": null},
     {"name": "gpt-6.1-terra",   "model": "openai/gpt-6.1-terra",              "backend": "openrouter", "price_in": 1.000, "price_out": 5.000, "provider": null},
-    {"name": "sonnet-5.5",      "model": "anthropic/claude-sonnet-5.5",       "backend": "openrouter", "price_in": 2.000, "price_out": 10.000, "provider": null}
+    {"name": "sonnet-5.5",      "model": "anthropic/claude-sonnet-5.5",       "backend": "openrouter", "price_in": 2.000, "price_out": 10.000, "provider": null},
+    {"name": "mistral-small", "model": "mistralai/mistral-small-2603",    "backend": "openrouter", "price_in": 0.150, "price_out": 0.600, "provider": null},
+    {"name": "llama-4-scout",  "model": "meta-llama/llama-4-scout",          "backend": "openrouter", "price_in": 0.100, "price_out": 0.300, "provider": null}
   ]
 }

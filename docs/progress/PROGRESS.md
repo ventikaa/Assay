@@ -419,3 +419,41 @@ Newest entries at the bottom. Copy the template below for each change.
 2. Why can a checker that flags nearly everything still have recall near 100%, and why is that not a good result?
 3. Why were the thresholds fixed before running the outside data?
 **My answers (fill in yourself):**
+
+### [Phase 4] 2026-12-01: decision rule, calibrated threshold, combined validator, audit log
+**What changed:** `assay/core/conformal.py`, `assay/verify/cascade.py`, `assay/core/audit.py`, `assay/validator.py`, `assay/eval/phase4.py`, `assay/demo.py`, the calibration hard prose set, a rewritten README, tests, experiment record 0008.
+**Why:** until now there were checkers, not a validator. A validator has to make one decision per paragraph, say how sure it is in a way someone can check, and leave a record that cannot be quietly changed.
+**How it works:**
+1. **Cascade.** Each prose claim first gets a support score from a free local model. Below the threshold tau it is "not backed" (flagged, judge not called). Otherwise a judge reads it part by part and its verdict stands. Passed only if both agree.
+2. **Conformal threshold.** Picks the smallest tau for which, on held-out calibration wrong claims, the corrected share passed stays under a chosen alpha. In plain terms: "on claims like these, at most alpha of wrong ones slip through", with a penalty for having only a few examples. A second step moves tau up for cost, which can only lower misses.
+3. **Combined validator.** Dollar figures go through the exact checker; other sentences through the cascade; the worst claim decides PASS, FLAG or BLOCK.
+4. **Audit log.** Each entry stores its decision and the hash of the previous entry, so any edit, deletion or reorder breaks the chain at a named entry. Raw text is not stored.
+**What it showed:** the judge alone already caps misses at 0.3%, so tau was chosen for cost (judge needed for about 35% of claims, same misses). Out of domain the miss rate stayed low but 60 to 79% of correct claims were flagged: the guarantee does not cover false alarms.
+**What is not shown:** behavior on real agent errors, any test-set result, or a human check of the real-notes verdicts.
+**Concepts used:** conformal risk control, monotone loss, exchangeability, cascades, hash chains, tamper evidence versus tamper prevention.
+**How to check it:** `make check`; `python -m assay.eval.phase4`; `python -m assay.demo --notes 8`; `python -m assay.core.audit results/phase4/demo_audit.jsonl`.
+**Teach-back:**
+1. In one sentence, what does "at most 5% of wrong claims slip through" promise, and what does it not promise?
+2. Why does choosing a larger tau for cost not break the miss-rate promise?
+3. Why can a hash chain show that a log was edited but not stop someone from editing it?
+**My answers (fill in yourself):**
+
+## 2026-12-01: judge modes (false-alarm diagnosis)
+**What.** Diagnosed 11 of 307 genuine dev claims not passed: 10 were the strict judge rejecting faithful
+paraphrases although the right passage was retrieved. Added `mode` to `LLMJudgeVerifier` ("strict" or
+"reasoned"), wired `--judge-mode` into the runners, added two tests.
+**Why.** To see whether false alarms can be cut without losing safety. Result: they can, but only by passing
+more unsupported inferences (experiment 0009). We keep strict.
+**Concept.** Precision/recall trade-off: moving the judge's strictness trades false alarms against misses.
+**Teach-back.** Why can't we just pick the reasoned mode because it scores higher on VitaminC? (Answer: ____)
+
+## 2026-12-01: other writers and metamorphic tests
+**What.** (1) Generated notes from Mistral Small and Llama 4 Scout and ran the validator (experiment 0010):
+98-100% blocked, none passed. These writers had no filing, so this shows catch rate, not false alarms.
+(2) Added `tests/unit/test_metamorphic.py`: a figure written five ways ($60.0 billion, bn, B, USD, dollars) gets
+the same verdict; sentence order does not matter; an injected "ignore previous instructions" cannot rescue a wrong
+figure; a company with no evidence is never passed; repeated runs agree.
+**Why.** A verdict should not depend on how a number is written or on text the checker was told to ignore.
+**Concept.** Metamorphic testing: when you cannot list every right answer, check that a change which should not
+matter does not change the output.
+**Teach-back.** Why does a blocked note from a closed-book writer tell us little about false alarms? (Answer: ____)

@@ -21,6 +21,10 @@ from assay.core.types import Decision, Finding, FindingLabel, Verdict
 class RulePolicy:
     version = "rule-v1"
 
+    def __init__(self, version: str | None = None) -> None:
+        if version:
+            self.version = version  # e.g. records the calibrated threshold in every verdict
+
     def decide(self, findings: Sequence[Finding]) -> Verdict:
         if not findings:
             return Verdict(

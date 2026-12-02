@@ -1,0 +1,31 @@
+{
+  "split": "calibration",
+  "source_sha256": "eadb9d5b5d4cdf681f38ad634bb0daaf7bcdb44b1f0eb8cb3d78d238254504aa",
+  "paraphrase_model": "deepseek/deepseek-v4-flash",
+  "equivalence_checker_model": "anthropic/claude-haiku-5.5",
+  "claims_in": 691,
+  "claims_kept": 538,
+  "kept_by_label": {
+    "supported": 247,
+    "contradicted": 57,
+    "unsupported": 234
+  },
+  "dropped_by_label": {
+    "supported": 53,
+    "unsupported": 66,
+    "contradicted": 34
+  },
+  "dropped_reasons": {
+    "must be exactly one sentence ending in a full stop": 15,
+    "the direction of change must stay the same": 58,
+    "the numbers changed; keep every number exactly": 39,
+    "negation changed; keep every 'no', 'not' and 'without'": 6,
+    "too close to the original; use clearly different wording": 4,
+    "answer was not valid JSON with a 'rewrite' field": 28,
+    "meaning changed: Sentence A says 'a fourth customer' (the fourth-largest), but Sentence B says only 'one customer', dropping the ranking qualifier.": 1,
+    "meaning changed: Sentence A says the fiscal year ended March 31, 2025 (completed); sentence B says the fiscal year ending March 31, 2025, which changes the p": 2
+  },
+  "mean_word_similarity_to_original": 0.584,
+  "estimated_cost_usd": 0.0749,
+  "sha256": "acdf41511108c994af2109f6c110a37f413f5c0a31937a89d50ebd46ca66af8a"
+}

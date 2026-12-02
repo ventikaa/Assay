@@ -1,0 +1,123 @@
+{
+  "judge": "anthropic_claude-haiku-5.5",
+  "calibration_claims": 1021,
+  "choices": {
+    "0.1": {
+      "tau": 0.14,
+      "safety_floor": 0.0,
+      "bound": 0.004137931034482758,
+      "n_wrong": 724,
+      "results": {
+        "calibration": {
+          "claims": 1021,
+          "wrong": 724,
+          "miss_rate": 0.0027624309392265192,
+          "false_alarm_rate": 0.08080808080808081,
+          "share_sent_to_judge": 0.35063663075416257
+        },
+        "dev (hard)": {
+          "claims": 1046,
+          "wrong": 739,
+          "miss_rate": 0.0013531799729364006,
+          "false_alarm_rate": 0.035830618892508145,
+          "share_sent_to_judge": 0.369980879541109
+        },
+        "VitaminC": {
+          "claims": 600,
+          "wrong": 400,
+          "miss_rate": 0.025,
+          "false_alarm_rate": 0.6,
+          "share_sent_to_judge": 0.21833333333333332
+        },
+        "WikiBio": {
+          "claims": 1908,
+          "wrong": 1392,
+          "miss_rate": 0.0014367816091954023,
+          "false_alarm_rate": 0.7887596899224806,
+          "share_sent_to_judge": 0.09067085953878407
+        }
+      }
+    },
+    "0.05": {
+      "tau": 0.14,
+      "safety_floor": 0.0,
+      "bound": 0.004137931034482758,
+      "n_wrong": 724,
+      "results": {
+        "calibration": {
+          "claims": 1021,
+          "wrong": 724,
+          "miss_rate": 0.0027624309392265192,
+          "false_alarm_rate": 0.08080808080808081,
+          "share_sent_to_judge": 0.35063663075416257
+        },
+        "dev (hard)": {
+          "claims": 1046,
+          "wrong": 739,
+          "miss_rate": 0.0013531799729364006,
+          "false_alarm_rate": 0.035830618892508145,
+          "share_sent_to_judge": 0.369980879541109
+        },
+        "VitaminC": {
+          "claims": 600,
+          "wrong": 400,
+          "miss_rate": 0.025,
+          "false_alarm_rate": 0.6,
+          "share_sent_to_judge": 0.21833333333333332
+        },
+        "WikiBio": {
+          "claims": 1908,
+          "wrong": 1392,
+          "miss_rate": 0.0014367816091954023,
+          "false_alarm_rate": 0.7887596899224806,
+          "share_sent_to_judge": 0.09067085953878407
+        }
+      }
+    },
+    "0.02": {
+      "tau": 0.14,
+      "safety_floor": 0.0,
+      "bound": 0.004137931034482758,
+      "n_wrong": 724,
+      "results": {
+        "calibration": {
+          "claims": 1021,
+          "wrong": 724,
+          "miss_rate": 0.0027624309392265192,
+          "false_alarm_rate": 0.08080808080808081,
+          "share_sent_to_judge": 0.35063663075416257
+        },
+        "dev (hard)": {
+          "claims": 1046,
+          "wrong": 739,
+          "miss_rate": 0.0013531799729364006,
+          "false_alarm_rate": 0.035830618892508145,
+          "share_sent_to_judge": 0.369980879541109
+        },
+        "VitaminC": {
+          "claims": 600,
+          "wrong": 400,
+          "miss_rate": 0.025,
+          "false_alarm_rate": 0.6,
+          "share_sent_to_judge": 0.21833333333333332
+        },
+        "WikiBio": {
+          "claims": 1908,
+          "wrong": 1392,
+          "miss_rate": 0.0014367816091954023,
+          "false_alarm_rate": 0.7887596899224806,
+          "share_sent_to_judge": 0.09067085953878407
+        }
+      }
+    }
+  },
+  "production": {
+    "alpha": 0.05,
+    "max_extra_false_alarms": 0.02,
+    "tau": 0.14,
+    "judge": "anthropic_claude-haiku-5.5",
+    "calibration_claims": 1021,
+    "calibration_wrong_claims": 724,
+    "note": "chosen on calibration companies only; see EXP-008 for where it fails"
+  }
+}

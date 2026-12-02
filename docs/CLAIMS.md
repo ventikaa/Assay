@@ -10,3 +10,5 @@ Rules:
 - "Catches X%" is never stated without saying which error types and which test set.
 - Words like "production", "enterprise", "state of the art" are not used.
 - Anything not measured is described as a design goal, not a result.
+
+- Verdicts are stable under number formatting, sentence order, injected instructions and repetition (tests/unit/test_metamorphic.py, offline fakes; the LLM extractor is faked, so this covers the verifier and policy, not the extractor).

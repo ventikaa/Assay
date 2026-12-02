@@ -465,3 +465,35 @@ def test_a_single_sentence_claim_goes_straight_to_the_inner_checker() -> None:
     one = claim_for("Alpha", 2025, "Net sales increased 6% during 2025.")
     assert checker.verify(one, src.retrieve(one)).label is FindingLabel.SUPPORTED
     assert backend.calls == 1
+
+
+def test_the_judge_has_two_modes_and_rejects_an_unknown_one() -> None:
+    import tempfile
+
+    import pytest
+
+    from assay.verify.textual import JUDGE_MODES
+
+    client = LLMClient(
+        FakeBackend(lambda r: "{}"), DiskCache(tempfile.mkdtemp()), Budget(max_calls=5)
+    )
+    assert LLMJudgeVerifier(client, "fake").mode == "strict"
+    assert LLMJudgeVerifier(client, "fake", mode="reasoned").mode == "reasoned"
+    assert JUDGE_MODES["strict"] != JUDGE_MODES["reasoned"]
+    with pytest.raises(ValueError):
+        LLMJudgeVerifier(client, "fake", mode="lenient")
+
+
+def test_the_mode_changes_the_instructions_the_judge_is_given() -> None:
+    import tempfile
+
+    seen: list[str] = []
+
+    def responder(req):  # type: ignore[no-untyped-def]
+        seen.append(req.system)
+        return '{"label": "supported", "passage": 0}'
+
+    client = LLMClient(FakeBackend(responder), DiskCache(tempfile.mkdtemp()), Budget(max_calls=5))
+    claim = claim_for("Alpha", 2025, "Net sales increased 6%.")
+    LLMJudgeVerifier(client, "fake", mode="reasoned").verify(claim, EVIDENCE)
+    assert "simple, direct reasoning" in seen[0]

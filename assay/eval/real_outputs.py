@@ -105,7 +105,7 @@ def generate(args: argparse.Namespace) -> int:
                      "text": text, "writer": args.writer}
                 )  # fmt: skip
     DIR.mkdir(parents=True, exist_ok=True)
-    (DIR / f"notes_{args.split}.jsonl").write_text(
+    (DIR / f"notes_{args.split}{getattr(args, 'tag', '')}.jsonl").write_text(
         "\n".join(json.dumps(n) for n in notes) + "\n", encoding="utf-8"
     )
     print(f"wrote {len(notes)} notes by {args.writer}; cost ~${client.budget.spent_usd:.4f}")
@@ -114,7 +114,10 @@ def generate(args: argparse.Namespace) -> int:
 
 def run(args: argparse.Namespace) -> int:
     notes = [
-        json.loads(line) for line in (DIR / f"notes_{args.split}.jsonl").read_text().splitlines()
+        json.loads(line)
+        for line in (DIR / f"notes_{args.split}{getattr(args, 'tag', '')}.jsonl")
+        .read_text()
+        .splitlines()
     ]
     meta = json.loads(Path(f"bench/generated/prose_{args.split}.meta.json").read_text("utf-8"))
     companies = json.loads(Path("bench/companies.json").read_text("utf-8"))
@@ -181,7 +184,9 @@ def run(args: argparse.Namespace) -> int:
     except httpx.HTTPStatusError as exc:
         print(f"STOPPED: HTTP {exc.response.status_code}. Cached answers kept; rerun.")
         sys.exit(2)
-    (DIR / f"results_{args.split}.json").write_text(json.dumps(results, indent=1) + "\n", "utf-8")
+    (DIR / f"results_{args.split}{getattr(args, 'tag', '')}.json").write_text(
+        json.dumps(results, indent=1) + "\n", "utf-8"
+    )
 
     n_claims = [c for r in results for c in r["numeric"]]
     labels = Counter(c["label"] for c in n_claims)
@@ -200,7 +205,9 @@ def run(args: argparse.Namespace) -> int:
 
 
 def sheet(args: argparse.Namespace) -> int:
-    results = json.loads((DIR / f"results_{args.split}.json").read_text("utf-8"))
+    results = json.loads(
+        (DIR / f"results_{args.split}{getattr(args, 'tag', '')}.json").read_text("utf-8")
+    )
     companies = {c["ticker"]: c for c in json.loads(Path("bench/companies.json").read_text())}
     rng = random.Random(11)
     numeric = [(r, c) for r in results for c in r["numeric"]]
@@ -256,7 +263,7 @@ def sheet(args: argparse.Namespace) -> int:
             f"  - best filing excerpt: {p['top_passage'] or '(none found)'}",
             "",
         ]
-    out = DIR / f"review_{args.split}.md"
+    out = DIR / f"review_{args.split}{getattr(args, 'tag', '')}.md"
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"wrote {out}: {len(pick_n)} number claims and {len(pick_p)} sentences to review")
     return 0
@@ -267,6 +274,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("command", choices=["generate", "run", "sheet"])
     parser.add_argument("--split", default="dev")
     parser.add_argument("--writer", default="google/gemini-3.1-flash-lite")
+    parser.add_argument("--tag", default="", help="suffix for file names, e.g. _mistral")
     parser.add_argument("--extractor", default="deepseek/deepseek-v4-flash")
     parser.add_argument("--judge", default="anthropic/claude-haiku-5.5")
     parser.add_argument("--per-style", type=int, default=3)
