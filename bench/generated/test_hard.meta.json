@@ -1,0 +1,56 @@
+{
+  "split": "test",
+  "variant": "hard",
+  "seed": 7,
+  "by_feature": {
+    "alt_format": 183,
+    "compound": 80,
+    "date_period": 68,
+    "elliptical": 177,
+    "hedge": 122,
+    "distractor": 102,
+    "self_contradiction": 36,
+    "short_year": 63
+  },
+  "per_company_requested": 40,
+  "tickers": [
+    "NVDA",
+    "AMZN",
+    "DIS",
+    "SBUX",
+    "JNJ"
+  ],
+  "outputs": 200,
+  "claims": 838,
+  "outputs_with_error": 120,
+  "incorrect_claims": 154,
+  "by_operator": {
+    "scale_error": 30,
+    "self_contradict": 36,
+    "number_perturb": 45,
+    "period_shift": 17,
+    "entity_swap": 26
+  },
+  "by_difficulty": {
+    "medium": 34,
+    "small": 11,
+    "large": 36
+  },
+  "by_metric": {
+    "gross_profit": 39,
+    "total_assets": 113,
+    "cash": 78,
+    "stockholders_equity": 47,
+    "operating_income": 72,
+    "eps_diluted": 86,
+    "operating_cash_flow": 112,
+    "net_income": 108,
+    "revenue": 87,
+    "total_equity": 40,
+    "capex": 56
+  },
+  "alias_table_version": "2026-12-01.2",
+  "alias_table_fingerprint": "347b9dff62a4365ce9a671e48d72a662f9ee623e0fa8a20ee550f33486e25a6d",
+  "dropped_year_collisions": 0,
+  "sha256": "180e8fa314ce0c9ed1eefc588b04c22f389fcce1ce87d9d22b49190b37609525"
+}

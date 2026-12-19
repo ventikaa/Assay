@@ -1,0 +1,58 @@
+{
+  "split": "test",
+  "seed": 7,
+  "per_class_requested": 30,
+  "tickers": [
+    "NVDA",
+    "AMZN",
+    "DIS",
+    "SBUX",
+    "JNJ"
+  ],
+  "filings": [
+    "AMZN:0001018724-25-000004",
+    "AMZN:0001018724-26-000004",
+    "DIS:0001744489-25-000155",
+    "DIS:0001744489-26-000066",
+    "JNJ:0000200406-25-000038",
+    "JNJ:0000200406-26-000016",
+    "NVDA:0001045810-25-000023",
+    "NVDA:0001045810-26-000021",
+    "SBUX:0000829224-25-000114",
+    "SBUX:0000829224-26-000162"
+  ],
+  "claims": 636,
+  "by_label": {
+    "supported": 300,
+    "contradicted": 36,
+    "unsupported": 300
+  },
+  "by_company_label": {
+    "NVDA": {
+      "supported": 60,
+      "contradicted": 5,
+      "unsupported": 60
+    },
+    "AMZN": {
+      "supported": 60,
+      "contradicted": 8,
+      "unsupported": 60
+    },
+    "DIS": {
+      "supported": 60,
+      "contradicted": 4,
+      "unsupported": 60
+    },
+    "SBUX": {
+      "supported": 60,
+      "contradicted": 12,
+      "unsupported": 60
+    },
+    "JNJ": {
+      "supported": 60,
+      "contradicted": 7,
+      "unsupported": 60
+    }
+  },
+  "sha256": "a8cf7ee0a46d305fd38d8ea12226194a8cc0d989cff8445c52dce18fed228c91"
+}

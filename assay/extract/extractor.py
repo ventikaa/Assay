@@ -39,6 +39,10 @@ SYSTEM = (
     "convert dates to years. Return only JSON."
 )
 
+# Answer length limits, first attempt then retry. A long paragraph can fill the first one
+# (the reply is cut off mid-JSON, or comes back empty), so the retry gets far more room.
+MAX_TOKENS = (1500, 6000)
+
 SCHEMA: dict[str, Any] = {
     "type": "object",
     "properties": {
@@ -99,7 +103,7 @@ class LLMExtractor:
             prompt=prompt,
             json_schema=SCHEMA,
             provider=self.provider,
-            max_tokens=1500,
+            max_tokens=MAX_TOKENS[attempt],
         )
         try:
             response = self.client.complete(request)

@@ -1,0 +1,17 @@
+
+fresh: 200 outputs, 811 claims, 162 incorrect | model deepseek/deepseek-v4-flash
+extraction  span recall 97.4%  (95% CI 95.3% to 99.4%)
+            metric 99.9%, year 95.8%, company 100.0%, value 100.0%
+detection   recall 92.6%  (95% CI 82.6% to 99.3%)
+            precision 62.2%  (95% CI 33.5% to 100.0%)
+            false contradiction rate 14.0%  (95% CI 0.0% to 42.7%)
+            diagnosis accuracy 94.0%
+            entity_swap     n= 34 recall 100.0%
+            number_perturb  n= 34 recall 91.2%
+            period_shift    n= 31 recall 83.9%
+            scale_error     n= 37 recall 97.3%
+            self_contradict n= 26 recall 88.5%
+outputs     bad caught (flag or block) 100.0%  (95% CI 100.0% to 100.0%); blocked 95.7%
+            clean falsely flagged 19.3%  (95% CI 1.4% to 55.7%); falsely blocked 14.5%
+cost        ~$0.0132 for 135 calls, 118.6s, 4 extraction issues
+saved results/fix/fresh_deepseek_deepseek-v4-flash_200.json

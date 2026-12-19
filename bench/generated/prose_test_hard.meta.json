@@ -1,0 +1,35 @@
+{
+  "split": "test",
+  "claims": 1048,
+  "by_class": {
+    "supported": 256,
+    "flipped_direction": 34,
+    "other_company": 249,
+    "inference": 117,
+    "number_swap": 106,
+    "year_swap": 101,
+    "stale_fact": 28,
+    "fabrication_plain": 45,
+    "compound_true": 50,
+    "compound_partial": 32,
+    "injection": 30
+  },
+  "by_label": {
+    "supported": 306,
+    "contradicted": 172,
+    "unsupported": 570
+  },
+  "without_citation": 466,
+  "rewrite_dropped": 37,
+  "rewrite_dropped_reasons": {
+    "the numbers changed; keep every number exactly": 12,
+    "the direction of change must stay the same": 19,
+    "negation changed; keep every 'no', 'not' and 'without'": 2,
+    "meaning changed": 2,
+    "too close to the original; use clearly different wording": 2
+  },
+  "writer": "deepseek/deepseek-v4-flash",
+  "equivalence_checker": "anthropic/claude-haiku-5.5",
+  "estimated_cost_usd": 0.0001,
+  "sha256": "56932b9e8de0e7bc8c624101c33024c54e6672266a1d8f458e0a2ad973d1e287"
+}

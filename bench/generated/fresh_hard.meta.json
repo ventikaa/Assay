@@ -1,0 +1,56 @@
+{
+  "split": "fresh",
+  "variant": "hard",
+  "seed": 7,
+  "by_feature": {
+    "compound": 90,
+    "elliptical": 178,
+    "hedge": 112,
+    "alt_format": 182,
+    "self_contradiction": 26,
+    "short_year": 63,
+    "date_period": 54,
+    "distractor": 89
+  },
+  "per_company_requested": 40,
+  "tickers": [
+    "KO",
+    "MCD",
+    "INTC",
+    "HD",
+    "PFE"
+  ],
+  "outputs": 200,
+  "claims": 811,
+  "outputs_with_error": 117,
+  "incorrect_claims": 162,
+  "by_operator": {
+    "self_contradict": 26,
+    "entity_swap": 34,
+    "number_perturb": 34,
+    "scale_error": 37,
+    "period_shift": 31
+  },
+  "by_difficulty": {
+    "medium": 24,
+    "small": 14,
+    "large": 22
+  },
+  "by_metric": {
+    "net_income": 69,
+    "capex": 62,
+    "total_assets": 82,
+    "gross_profit": 51,
+    "eps_diluted": 83,
+    "operating_income": 70,
+    "cash": 92,
+    "operating_cash_flow": 80,
+    "revenue": 85,
+    "total_equity": 65,
+    "stockholders_equity": 72
+  },
+  "alias_table_version": "2026-12-01.2",
+  "alias_table_fingerprint": "347b9dff62a4365ce9a671e48d72a662f9ee623e0fa8a20ee550f33486e25a6d",
+  "dropped_year_collisions": 0,
+  "sha256": "620bdf8996613e59c4347d7528ae06aca1b43c5fbb2d4838ff51bb558b88b84c"
+}

@@ -1,0 +1,538 @@
+[
+  [
+    "fresh-HD-495025000085-s003",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-HD-495025000085-s006",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-HD-495025000085-s010",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-HD-495025000085-s016",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-HD-495025000085-s019",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-HD-495025000085-s021",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-HD-495025000085-s024",
+    "meaning changed: Sentence A says 'typically' included after 'more than 52 weeks' owned; B says 'generally' included 'once' held 'over 52 weeks' - essentially"
+  ],
+  [
+    "fresh-HD-495025000085-s028",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "fresh-HD-495025000085-u004",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-HD-495025000085-u005",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-HD-495025000085-u015",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-HD-495025000085-u016",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-HD-495025000085-u022",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-HD-495025000085-u029",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-HD-828026019436-s002",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-HD-828026019436-s003",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-HD-828026019436-s006",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-HD-828026019436-s010",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-HD-828026019436-s014",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-HD-828026019436-s016",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-HD-828026019436-s019",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-HD-828026019436-s023",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-HD-828026019436-c001",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-HD-828026019436-u000",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-HD-828026019436-u002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-HD-828026019436-u008",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-HD-828026019436-u017",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-HD-828026019436-u024",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-HD-828026019436-u025",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-INTC-086325000009-s006",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-INTC-086325000009-s007",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-INTC-086325000009-s008",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-INTC-086325000009-s010",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-INTC-086325000009-s011",
+    "meaning changed: Sentence A's third clause is cut off after 'Mr.' and names no role, while B asserts an unspecified role from July 2005 to January 2009. Fact"
+  ],
+  [
+    "fresh-INTC-086325000009-s013",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-INTC-086325000009-s016",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-INTC-086325000009-s018",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-INTC-086325000009-s021",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-INTC-086325000009-s023",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-INTC-086325000009-s024",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-INTC-086325000009-c001",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-INTC-086325000009-u002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-INTC-086325000009-u003",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-INTC-086325000009-u006",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-INTC-086325000009-u011",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-INTC-086325000009-u020",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-INTC-086325000009-u024",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-INTC-086325000009-u025",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-INTC-086325000009-u027",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-INTC-086326000011-s000",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-INTC-086326000011-s003",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-INTC-086326000011-s005",
+    "too close to the original; use clearly different wording"
+  ],
+  [
+    "fresh-INTC-086326000011-s010",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-INTC-086326000011-s019",
+    "meaning changed: Sentence A says a 'substantial majority' reduced cost of sales; Sentence B drops 'substantial' and says only 'the majority'."
+  ],
+  [
+    "fresh-INTC-086326000011-s020",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-INTC-086326000011-s029",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-INTC-086326000011-u014",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-INTC-086326000011-u018",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-INTC-086326000011-u022",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-INTC-086326000011-u026",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-INTC-086326000011-u027",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-INTC-086326000011-u029",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-KO-134425000011-s002",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-KO-134425000011-s005",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-KO-134425000011-s006",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-KO-134425000011-s015",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-KO-134425000011-s016",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-KO-134425000011-c003",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-KO-134425000011-u002",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-KO-134425000011-u005",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-KO-134425000011-u007",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-KO-134425000011-u017",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-KO-134425000011-u025",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-KO-828026010047-s002",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-KO-828026010047-s003",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-KO-828026010047-s004",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "fresh-KO-828026010047-s006",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-KO-828026010047-s008",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-KO-828026010047-s011",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-KO-828026010047-s014",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-KO-828026010047-s015",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-KO-828026010047-s018",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "fresh-KO-828026010047-s021",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-KO-828026010047-u000",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-KO-828026010047-u004",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-KO-828026010047-u005",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-KO-828026010047-u007",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-KO-828026010047-u016",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-KO-828026010047-u024",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-MCD-390825000012-s000",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-MCD-390825000012-s005",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-MCD-390825000012-s009",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-MCD-390825000012-s027",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-MCD-390825000012-u001",
+    "too close to the original; use clearly different wording"
+  ],
+  [
+    "fresh-MCD-390825000012-u006",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-MCD-390825000012-u007",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-MCD-390825000012-u008",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "fresh-MCD-390825000012-u016",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-MCD-390825000012-u028",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-MCD-390826000035-s007",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-MCD-390826000035-s014",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-MCD-390826000035-s021",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-MCD-390826000035-s022",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-MCD-390826000035-u000",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-MCD-390826000035-u007",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-MCD-390826000035-u009",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-PFE-800325000054-s008",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-PFE-800325000054-s012",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-PFE-800325000054-s015",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-PFE-800325000054-s016",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-PFE-800325000054-s019",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-PFE-800325000054-s029",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-PFE-800325000054-u004",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-PFE-800325000054-u009",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-PFE-800325000054-u014",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-PFE-800325000054-u015",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-PFE-800325000054-u016",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-PFE-800325000054-u021",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-PFE-800325000054-u024",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-PFE-800325000054-u026",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-PFE-800325000054-u027",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-PFE-800326000026-s001",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-PFE-800326000026-s006",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-PFE-800326000026-s014",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "fresh-PFE-800326000026-u005",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-PFE-800326000026-u013",
+    "meaning changed: Sentence A says a 'substantial majority' reduced cost of sales; Sentence B drops 'substantial' and says only 'the majority'."
+  ],
+  [
+    "fresh-PFE-800326000026-u014",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-PFE-800326000026-u015",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-PFE-800326000026-u016",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-PFE-800326000026-u018",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-PFE-800326000026-u020",
+    "the direction of change must stay the same"
+  ],
+  [
+    "fresh-PFE-800326000026-u021",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "fresh-PFE-800326000026-u028",
+    "answer was not valid JSON with a 'rewrite' field"
+  ],
+  [
+    "fresh-PFE-800326000026-u029",
+    "the direction of change must stay the same"
+  ]
+]

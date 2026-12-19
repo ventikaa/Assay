@@ -3,5 +3,6 @@
   "dev": ["AAPL", "XOM", "WMT", "PG", "NFLX"],
   "calibration": ["MSFT", "CAT", "NKE", "TTWO", "WMG"],
   "test": ["NVDA", "AMZN", "DIS", "SBUX", "JNJ"],
-  "stress": ["TKO"]
+  "stress": ["TKO"],
+  "fresh": ["KO", "MCD", "INTC", "HD", "PFE"]
 }

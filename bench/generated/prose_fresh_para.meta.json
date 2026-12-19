@@ -1,0 +1,32 @@
+{
+  "split": "fresh",
+  "source_sha256": "d9773d7a211fa9f5b8fcaaf7648c37a8e25da0020fc96d3c1dafbe21eb782a48",
+  "paraphrase_model": "deepseek/deepseek-v4-flash",
+  "equivalence_checker_model": "anthropic/claude-haiku-5.5",
+  "claims_in": 637,
+  "claims_kept": 503,
+  "kept_by_label": {
+    "supported": 234,
+    "contradicted": 34,
+    "unsupported": 235
+  },
+  "dropped_by_label": {
+    "supported": 66,
+    "unsupported": 65,
+    "contradicted": 3
+  },
+  "dropped_reasons": {
+    "the numbers changed; keep every number exactly": 39,
+    "answer was not valid JSON with a 'rewrite' field": 37,
+    "meaning changed: Sentence A says 'typically' included after 'more than 52 weeks' owned; B says 'generally' included 'once' held 'over 52 weeks' - essentially": 1,
+    "negation changed; keep every 'no', 'not' and 'without'": 2,
+    "the direction of change must stay the same": 47,
+    "meaning changed: Sentence A's third clause is cut off after 'Mr.' and names no role, while B asserts an unspecified role from July 2005 to January 2009. Fact": 1,
+    "too close to the original; use clearly different wording": 2,
+    "meaning changed: Sentence A says a 'substantial majority' reduced cost of sales; Sentence B drops 'substantial' and says only 'the majority'.": 2,
+    "must be exactly one sentence ending in a full stop": 3
+  },
+  "mean_word_similarity_to_original": 0.574,
+  "estimated_cost_usd": 0.0674,
+  "sha256": "8d110050b6b267000eae8c969c0a346ca23054d831b871f99ebdd473fbacf61a"
+}

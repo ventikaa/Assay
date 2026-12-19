@@ -1,0 +1,8 @@
+{
+ "plain prompt (whole paragraph)": {
+  "correct": 83,
+  "wrong": 117,
+  "wrong_caught": 1.0,
+  "correct_flagged": 1.0
+ }
+}

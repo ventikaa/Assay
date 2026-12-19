@@ -1,0 +1,58 @@
+{
+  "split": "fresh",
+  "seed": 7,
+  "per_class_requested": 30,
+  "tickers": [
+    "KO",
+    "MCD",
+    "INTC",
+    "HD",
+    "PFE"
+  ],
+  "filings": [
+    "HD:0000354950-25-000085",
+    "HD:0001628280-26-019436",
+    "INTC:0000050863-25-000009",
+    "INTC:0000050863-26-000011",
+    "KO:0000021344-25-000011",
+    "KO:0001628280-26-010047",
+    "MCD:0000063908-25-000012",
+    "MCD:0000063908-26-000035",
+    "PFE:0000078003-25-000054",
+    "PFE:0000078003-26-000026"
+  ],
+  "claims": 637,
+  "by_label": {
+    "supported": 300,
+    "contradicted": 37,
+    "unsupported": 300
+  },
+  "by_company_label": {
+    "KO": {
+      "supported": 60,
+      "contradicted": 7,
+      "unsupported": 60
+    },
+    "MCD": {
+      "supported": 60,
+      "contradicted": 15,
+      "unsupported": 60
+    },
+    "INTC": {
+      "supported": 60,
+      "contradicted": 3,
+      "unsupported": 60
+    },
+    "HD": {
+      "supported": 60,
+      "contradicted": 6,
+      "unsupported": 60
+    },
+    "PFE": {
+      "supported": 60,
+      "contradicted": 6,
+      "unsupported": 60
+    }
+  },
+  "sha256": "d9773d7a211fa9f5b8fcaaf7648c37a8e25da0020fc96d3c1dafbe21eb782a48"
+}

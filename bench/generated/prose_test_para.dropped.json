@@ -1,0 +1,390 @@
+[
+  [
+    "test-AMZN-872425000004-s002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-AMZN-872425000004-s011",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-AMZN-872425000004-s014",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-AMZN-872425000004-s017",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-AMZN-872425000004-u004",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-AMZN-872425000004-u010",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-AMZN-872425000004-u013",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-AMZN-872425000004-u022",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-AMZN-872425000004-u023",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-AMZN-872426000004-s006",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-AMZN-872426000004-s015",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-AMZN-872426000004-s017",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-AMZN-872426000004-u002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-AMZN-872426000004-u013",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-AMZN-872426000004-u017",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-DIS-448925000155-s005",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-DIS-448925000155-s028",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "test-DIS-448925000155-u000",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-DIS-448925000155-u008",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-DIS-448925000155-u026",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-DIS-448925000155-u028",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-DIS-448926000066-s002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-DIS-448926000066-s009",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-DIS-448926000066-s014",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-DIS-448926000066-u000",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-DIS-448926000066-u001",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-DIS-448926000066-u002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-DIS-448926000066-u010",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-DIS-448926000066-u018",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-DIS-448926000066-u027",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-JNJ-040625000038-s006",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "test-JNJ-040625000038-s008",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "test-JNJ-040625000038-s014",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-JNJ-040625000038-s019",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-JNJ-040625000038-s022",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-JNJ-040625000038-u001",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-JNJ-040625000038-u002",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-JNJ-040625000038-u017",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-JNJ-040625000038-u018",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-JNJ-040625000038-u020",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-JNJ-040626000016-s015",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-JNJ-040626000016-s016",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-JNJ-040626000016-s029",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-JNJ-040626000016-c000",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "test-JNJ-040626000016-u006",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-JNJ-040626000016-u007",
+    "too close to the original; use clearly different wording"
+  ],
+  [
+    "test-JNJ-040626000016-u009",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-JNJ-040626000016-u025",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-JNJ-040626000016-u026",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-JNJ-040626000016-u027",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-NVDA-581025000023-s021",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "test-NVDA-581025000023-s026",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-NVDA-581025000023-u002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-NVDA-581025000023-u005",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-NVDA-581025000023-u008",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-NVDA-581025000023-u017",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-NVDA-581025000023-u022",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-NVDA-581025000023-u025",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-NVDA-581025000023-u028",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-NVDA-581026000021-s003",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-NVDA-581026000021-s005",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-NVDA-581026000021-s006",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "test-NVDA-581026000021-s007",
+    "must be exactly one sentence ending in a full stop"
+  ],
+  [
+    "test-NVDA-581026000021-s009",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-NVDA-581026000021-s010",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-NVDA-581026000021-s025",
+    "too close to the original; use clearly different wording"
+  ],
+  [
+    "test-NVDA-581026000021-s026",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-NVDA-581026000021-u002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-NVDA-581026000021-u006",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-NVDA-581026000021-u009",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-NVDA-581026000021-u010",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "test-NVDA-581026000021-u012",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-NVDA-581026000021-u018",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-NVDA-581026000021-u023",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-NVDA-581026000021-u024",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-SBUX-922425000114-s002",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-SBUX-922425000114-s003",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-SBUX-922425000114-s007",
+    "meaning changed: Sentence A says 'company-operated' and 'are leased'; Sentence B says 'company-owned' and 'were under lease agreements', changing the ownersh"
+  ],
+  [
+    "test-SBUX-922425000114-s008",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-SBUX-922425000114-s009",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-SBUX-922425000114-s011",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "test-SBUX-922425000114-s013",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-SBUX-922425000114-s021",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-SBUX-922425000114-u015",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-SBUX-922425000114-u028",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-SBUX-922425000114-u029",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-SBUX-922426000162-s011",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-SBUX-922426000162-s013",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "test-SBUX-922426000162-s014",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-SBUX-922426000162-s018",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-SBUX-922426000162-s022",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-SBUX-922426000162-s026",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-SBUX-922426000162-c005",
+    "the numbers changed; keep every number exactly"
+  ],
+  [
+    "test-SBUX-922426000162-u019",
+    "negation changed; keep every 'no', 'not' and 'without'"
+  ],
+  [
+    "test-SBUX-922426000162-u022",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-SBUX-922426000162-u023",
+    "the direction of change must stay the same"
+  ],
+  [
+    "test-SBUX-922426000162-u024",
+    "the numbers changed; keep every number exactly"
+  ]
+]

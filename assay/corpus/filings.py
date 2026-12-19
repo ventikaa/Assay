@@ -16,6 +16,7 @@ from __future__ import annotations
 import html
 import json
 import re
+from collections.abc import Callable
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
@@ -25,6 +26,13 @@ _BLOCK = re.compile(r"</?(?:p|div|br|tr|li|h[1-6]|table|section|ul|ol)\b[^>]*>",
 _CELL = re.compile(r"</?(?:td|th)\b[^>]*>", re.I)
 _TAGS = re.compile(r"<[^>]+>")
 _ITEM = re.compile(r"^\s*item\s+(\d{1,2}[a-c]?)\s*[.:—-]", re.I)
+# Some companies file a designed annual report whose body has section titles only, with
+# the Item numbers in a cross-reference list at the end.
+_TITLES = (
+    (re.compile(r"management.s discussion and analysis( of .{0,80})?", re.I), "7"),
+    (re.compile(r"risk factors", re.I), "1A"),
+    (re.compile(r"consolidated statements? of (income|operations|earnings)", re.I), "8"),
+)
 _SENT_END = re.compile(r"(?<=[.!?])\s+(?=[A-Z\"“(])")
 _ABBREV = ("U.S", "Inc", "Corp", "Co", "Ltd", "No", "vs", "e.g", "i.e", "approx")
 
@@ -63,13 +71,36 @@ def split_sentences(text: str) -> list[str]:
     return [p.strip() for p in merged if p.strip()]
 
 
+def _numbered_heading(line: str) -> str | None:
+    match = _ITEM.match(line)
+    return match.group(1).upper() if match and len(line) < 140 else None
+
+
+def _titled_heading(line: str) -> str | None:
+    return next((item for title, item in _TITLES if title.fullmatch(line.strip())), None)
+
+
 def build_chunks(doc: str, ticker: str, accession: str, fiscal_year: int) -> list[Chunk]:
+    lines = html_to_lines(doc)
+    chunks = _cut(lines, _numbered_heading, ticker, accession, fiscal_year)
+    if any(c.item == "7" for c in chunks):
+        return chunks
+    return _cut(lines, _titled_heading, ticker, accession, fiscal_year)
+
+
+def _cut(
+    lines: list[str],
+    heading_of: Callable[[str], str | None],
+    ticker: str,
+    accession: str,
+    fiscal_year: int,
+) -> list[Chunk]:
     chunks: list[Chunk] = []
     item = ""
-    for line in html_to_lines(doc):
-        heading = _ITEM.match(line)
-        if heading and len(line) < 140:
-            item = heading.group(1).upper()
+    for line in lines:
+        heading = heading_of(line)
+        if heading is not None:
+            item = heading
             continue
         if len(line.split()) < 12 or line.count("|") >= 2:
             continue  # headings, page numbers, and table rows (several cells on one line)

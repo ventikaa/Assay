@@ -65,6 +65,11 @@ SHORT_NAMES = {
     "SBUX": "Starbucks",
     "JNJ": "Johnson & Johnson",
     "TKO": "TKO Group",
+    "KO": "Coca-Cola",
+    "MCD": "McDonald's",
+    "INTC": "Intel",
+    "HD": "Home Depot",
+    "PFE": "Pfizer",
 }
 
 YEAR_FORMS = ("fiscal {fy}", "fiscal year {fy}", "FY{fy}")
@@ -437,7 +442,9 @@ def write_jsonl(outputs: list[GeneratedOutput], path: Path) -> str:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Generate benchmark outputs")
-    parser.add_argument("--split", required=True, choices=["dev", "calibration", "test", "stress"])
+    parser.add_argument(
+        "--split", required=True, choices=["dev", "calibration", "test", "stress", "fresh"]
+    )
     parser.add_argument("--variant", choices=["easy", "hard"], default="easy")
     parser.add_argument("--per-company", type=int, default=40)
     parser.add_argument("--seed", type=int, default=7)

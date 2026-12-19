@@ -1,0 +1,8 @@
+{
+ "plain prompt": {
+  "correct": 284,
+  "wrong": 715,
+  "wrong_caught": 0.9202797202797203,
+  "correct_flagged": 0.1056338028169014
+ }
+}

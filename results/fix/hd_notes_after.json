@@ -1,0 +1,610 @@
+[
+ {
+  "note": "HD-2025-analyst-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "HD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "Home Depot reported a strong fiscal 2024, with gross profit rising $2.3 billion to $53.3 billion.",
+    "amount": "$53.3 billion",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 53300000000.0 matches filed 53308000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The company successfully managed its capital structure during the year, generating $19.8 billion in operating cash flow while utilizing long-term debt and commercial paper to fund the $17.7 billion SRS purchase.",
+    "amount": "$19.8 billion",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 19800000000.0 matches filed 19810000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "By fiscal year-end, aggregate senior notes outstanding reached $51.1 billion.",
+    "amount": "$51.1 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Share repurchases totaled $649 million before the company paused the program in March 2024, leaving $11.7 billion available under the current authorization.",
+    "amount": "$649 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "With $15.2 billion in aggregate lease obligations and disciplined debt management, Home Depot remains focused on navigating its strategic financial commitments.",
+    "amount": "$15.2 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "The gross profit margin remained steady at 33.4%, as lower transportation costs and reduced shrink within the Primary segment were offset by the SRS acquisition.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "By fiscal year-end, aggregate senior notes outstanding reached $51.1 billion.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Share repurchases totaled $649 million before the company paused the program in March 2024, leaving $11.7 billion available under the current authorization.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "With $15.2 billion in aggregate lease obligations and disciplined debt management, Home Depot remains focused on navigating its strategic financial commitments.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 2
+ },
+ {
+  "note": "HD-2025-newsletter-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "HD",
+  "verdict": "block",
+  "figures": [
+   {
+    "claim": "Home Depot's fiscal 2024 performance reflected a year of strategic transformation, highlighted by the $17.7 billion acquisition of SRS.",
+    "amount": "$17.7 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "To facilitate this deal, the company raised significant capital, including $10.0 billion in long-term debt and temporary commercial paper borrowings, which were subsequently repaid.",
+    "amount": "$10.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Financial discipline was evident as management paused share repurchases in March 2024, resulting in only $649 million spent compared to the prior year.",
+    "amount": "$649 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "While diluted earnings per share shifted to $14.91 from $15.11, the 53rd week provided a $0.30 benefit.",
+    "amount": "$14.91",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 14.91 matches filed 14.91",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "While diluted earnings per share shifted to $14.91 from $15.11, the 53rd week provided a $0.30 benefit.",
+    "amount": "$15.11",
+    "label": "contradicted",
+    "verifier": "numeric",
+    "why": "stated 15.11 but filed value is 14.91; matches fiscal 2023",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "While diluted earnings per share shifted to $14.91 from $15.11, the 53rd week provided a $0.30 benefit.",
+    "amount": "$0.30",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Operating cash flow totaled $19.8 billion, facing pressure from normalized inventory levels.",
+    "amount": "$19.8 billion",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 19800000000.0 matches filed 19810000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Ultimately, the company successfully navigated these complex financing activities while continuing to support shareholders with $8.9 billion in paid dividends.",
+    "amount": "$8.9 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "While diluted earnings per share shifted to $14.91 from $15.11, the 53rd week provided a $0.30 benefit.",
+    "amount": "$14.91",
+    "label": "contradicted",
+    "verifier": "consistency",
+    "why": "states 14.91 but HD-2025-newsletter-0-x4 states 15.11 for the same company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "While diluted earnings per share shifted to $14.91 from $15.11, the 53rd week provided a $0.30 benefit.",
+    "amount": "$15.11",
+    "label": "contradicted",
+    "verifier": "consistency",
+    "why": "states 15.11 but HD-2025-newsletter-0-x3 states 14.91 for the same company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Home Depot's fiscal 2024 performance reflected a year of strategic transformation, highlighted by the $17.7 billion acquisition of SRS.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "To facilitate this deal, the company raised significant capital, including $10.0 billion in long-term debt and temporary commercial paper borrowings, which were subsequently repaid.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Financial discipline was evident as management paused share repurchases in March 2024, resulting in only $649 million spent compared to the prior year.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Ultimately, the company successfully navigated these complex financing activities while continuing to support shareholders with $8.9 billion in paid dividends.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 2
+ },
+ {
+  "note": "HD-2026-analyst-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "HD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "Home Depot reported a 3.2% increase in fiscal 2025 net sales to $164.7 billion, largely driven by $6.3 billion in incremental revenue from SRS and GMS acquisitions.",
+    "amount": "$164.7 billion",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 164700000000.0 matches filed 164683000000",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Home Depot reported a 3.2% increase in fiscal 2025 net sales to $164.7 billion, largely driven by $6.3 billion in incremental revenue from SRS and GMS acquisitions.",
+    "amount": "$6.3 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Gross profit rose to $54.9 billion, though margins compressed slightly to 33.3% due to the integration of recent acquisitions, despite improvements in shrink and supply chain efficiency.",
+    "amount": "$54.9 billion",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 54900000000.0 matches filed 54865000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The company remains focused on strategic expansion, investing $3.7 billion in capital expenditures during 2025 and planning $4 billion for 2026.",
+    "amount": "$3.7 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The company remains focused on strategic expansion, investing $3.7 billion in capital expenditures during 2025 and planning $4 billion for 2026.",
+    "amount": "$4 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Home Depot reported a 3.2% increase in fiscal 2025 net sales to $164.7 billion, largely driven by $6.3 billion in incremental revenue from SRS and GMS acquisitions.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "While new store openings and positive comparable sales contributed to growth, results were partially offset by the absence of the 2024 extra week.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "The company remains focused on strategic expansion, investing $3.7 billion in capital expenditures during 2025 and planning $4 billion for 2026.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Financial flexibility is bolstered by new credit facilities established in 2025, supporting the company's commitment to core initiatives and long-term strategic positioning within the construction and pro markets.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 1
+ },
+ {
+  "note": "HD-2026-newsletter-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "HD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "Home Depot completed the strategic acquisition of GMS, a specialty building products distributor, for approximately $5.5 billion on September 4, 2025.",
+    "amount": "$5.5 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "This expansion contributed to a 2.9% increase in gross profit, reaching $54.9 billion for fiscal 2025, although the gross profit margin moderated slightly to 33.3%.",
+    "amount": "$54.9 billion",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 54900000000.0 matches filed 54865000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "With $1.4 billion in cash and ongoing operational strength, Home Depot remains well-positioned to fund future capital expenditures, dividend payments, and potential share repurchases through the coming fiscal years.",
+    "amount": "$1.4 billion",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 1400000000.0 matches filed 1389000000",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Home Depot completed the strategic acquisition of GMS, a specialty building products distributor, for approximately $5.5 billion on September 4, 2025.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Financing for growth initiatives included increasing the commercial paper program and establishing new credit facilities.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "While operating cash flow decreased by $3.5 billion due to working capital shifts and tax payment timing, the company maintains a robust liquidity position.",
+    "label": "supported",
+    "why": "judge said supported"
+   }
+  ],
+  "settled_sentences": 2
+ },
+ {
+  "note": "HD-2025-analyst-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "HD",
+  "verdict": "block",
+  "figures": [
+   {
+    "claim": "Gross profit rose $2.3B (4.6%) to $53.3B, with gross margin stable at 33.4% due to lower transportation costs and shrink offsetting SRS integration.",
+    "amount": "$53.3B",
+    "label": "contradicted",
+    "verifier": "numeric",
+    "why": "stated 53300000000.0 but filed value is 54865000000; matches fiscal 2024",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Operating cash flow was robust at $19.8B, complemented by $10B in long-term debt proceeds and $316M in commercial paper.",
+    "amount": "$19.8B",
+    "label": "contradicted",
+    "verifier": "numeric",
+    "why": "stated 19800000000.0 but filed value is 16325000000; matches fiscal 2024",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Home Depot reported fiscal 2025 results highlighting strong operational performance and strategic capital management.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company executed a $10B senior note issuance in June 2024 to fund the $17.7B SRS acquisition, using $15B in commercial paper borrowings (largely repaid post-acquisition).",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Outstanding senior notes totaled $51.1B with $4.3B due within 12 months, carrying $27.1B in future interest payments ($2.1B due in 12 months).",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Share repurchases totaled $649M before pausing in March 2024, leaving $11.7B available under the $15B authorization.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Lease obligations stood at $15.2B, with $2B payable within 12 months.",
+    "label": "supported",
+    "why": "judge said supported"
+   }
+  ],
+  "settled_sentences": 2
+ },
+ {
+  "note": "HD-2025-newsletter-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "HD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "The company generated $19.8 billion in operating cash flow for fiscal 2024 while raising $10.0 billion in long-term debt and $316 million via commercial paper to fund the $17.7 billion SRS acquisition, with commercial borrowings fully repaid post-acquisition.",
+    "amount": "$19.8 billion",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 19800000000.0 matches filed 19810000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The company generated $19.8 billion in operating cash flow for fiscal 2024 while raising $10.0 billion in long-term debt and $316 million via commercial paper to fund the $17.7 billion SRS acquisition, with commercial borrowings fully repaid post-acquisition.",
+    "amount": "$10.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The company generated $19.8 billion in operating cash flow for fiscal 2024 while raising $10.0 billion in long-term debt and $316 million via commercial paper to fund the $17.7 billion SRS acquisition, with commercial borrowings fully repaid post-acquisition.",
+    "amount": "$316 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The company generated $19.8 billion in operating cash flow for fiscal 2024 while raising $10.0 billion in long-term debt and $316 million via commercial paper to fund the $17.7 billion SRS acquisition, with commercial borrowings fully repaid post-acquisition.",
+    "amount": "$17.7 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Financing outflows totaled $8.9 billion for dividends, $1.5 billion for debt repayments, and $649 million for share repurchases before pausing buybacks in March 2024.",
+    "amount": "$8.9 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Financing outflows totaled $8.9 billion for dividends, $1.5 billion for debt repayments, and $649 million for share repurchases before pausing buybacks in March 2024.",
+    "amount": "$1.5 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Financing outflows totaled $8.9 billion for dividends, $1.5 billion for debt repayments, and $649 million for share repurchases before pausing buybacks in March 2024.",
+    "amount": "$649 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Operating cash flow declined by $1.4 billion year-over-year due to normalized inventory levels and deferred tax payments, while investing activities surged by $16.3 billion from the SRS deal.",
+    "amount": "$1.4 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Operating cash flow declined by $1.4 billion year-over-year due to normalized inventory levels and deferred tax payments, while investing activities surged by $16.3 billion from the SRS deal.",
+    "amount": "$16.3 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Diluted earnings per share dipped to $14.91 from $15.11, partly offset by share reductions and a 53rd week\u2019s $0.30 boost.",
+    "amount": "$14.91",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 14.91 matches filed 14.91",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Diluted earnings per share dipped to $14.91 from $15.11, partly offset by share reductions and a 53rd week\u2019s $0.30 boost.",
+    "amount": "$15.11",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 15.11 matches filed 15.11",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Diluted earnings per share dipped to $14.91 from $15.11, partly offset by share reductions and a 53rd week\u2019s $0.30 boost.",
+    "amount": "$0.30",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Home Depot\u2019s fiscal 2025 saw significant financial activity driven by strategic acquisitions and shifts in capital allocation.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company generated $19.8 billion in operating cash flow for fiscal 2024 while raising $10.0 billion in long-term debt and $316 million via commercial paper to fund the $17.7 billion SRS acquisition, with commercial borrowings fully repaid post-acquisition.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Financing outflows totaled $8.9 billion for dividends, $1.5 billion for debt repayments, and $649 million for share repurchases before pausing buybacks in March 2024.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Operating cash flow declined by $1.4 billion year-over-year due to normalized inventory levels and deferred tax payments, while investing activities surged by $16.3 billion from the SRS deal.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Diluted earnings per share dipped to $14.91 from $15.11, partly offset by share reductions and a 53rd week\u2019s $0.30 boost.",
+    "label": "supported",
+    "why": "judge said supported"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "HD-2026-analyst-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "HD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "Home Depot reported fiscal 2025 net sales of $164.7 billion, up $5.2 billion (3.2%) driven by acquisitions\u2014$6.3 billion from SRS and GMS\u2014and new stores, offset by a $2.5 billion sales impact from an extra week in fiscal 2024.",
+    "amount": "$164.7 billion",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 164700000000.0 matches filed 164683000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Gross profit rose $1.6 billion (2.9%) to $54.9 billion, though gross margin declined to 33.3% from 33.4% due to SRS and GMS integration.",
+    "amount": "$54.9 billion",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 54900000000.0 matches filed 54865000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Capital expenditures totaled $3.7 billion in fiscal 2025, with $4.0 billion planned for fiscal 2026 (2.5% of projected net sales), focusing on store expansion, operational efficiency, and Pro customer initiatives.",
+    "amount": "$3.7 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Capital expenditures totaled $3.7 billion in fiscal 2025, with $4.0 billion planned for fiscal 2026 (2.5% of projected net sales), focusing on store expansion, operational efficiency, and Pro customer initiatives.",
+    "amount": "$4.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Operating cash flow reached $16.3 billion in fiscal 2025, funding $9.2 billion in dividends, $5.0 billion in debt repayment, and $3.7 billion in capex, alongside a $5.5 billion cash acquisition of GMS.",
+    "amount": "$16.3 billion",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 16300000000.0 matches filed 16325000000",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Capital expenditures totaled $3.7 billion in fiscal 2025, with $4.0 billion planned for fiscal 2026 (2.5% of projected net sales), focusing on store expansion, operational efficiency, and Pro customer initiatives.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Debt structure was optimized with a new $3.5 billion five-year credit facility and updated back-up facilities totaling $7.5 billion through July 2028.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   }
+  ],
+  "settled_sentences": 3
+ },
+ {
+  "note": "HD-2026-newsletter-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "HD",
+  "verdict": "block",
+  "figures": [
+   {
+    "claim": "Fiscal 2025 operating cash flow reached $16.3 billion, used to pay $9.2 billion in dividends, reduce $5.0 billion of long-term debt, and invest $3.7 billion in capital expenditures.",
+    "amount": "$16.3 billion",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 16300000000.0 matches filed 16325000000",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Fiscal 2025 operating cash flow reached $16.3 billion, used to pay $9.2 billion in dividends, reduce $5.0 billion of long-term debt, and invest $3.7 billion in capital expenditures.",
+    "amount": "$3.7 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "operational flexibility is maintained with $1.4 billion in cash, a $3.5 billion five-year credit facility, and a $3.5 billion 364-day facility maturing in May 2026.",
+    "amount": "$1.4 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "For fiscal 2026, Home Depot\u2019s financial position appears robust despite near-term pressures.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company completed the $5.5 billion GMS acquisition in September 2025, funded by $10 billion in long-term debt and $4.1 billion in commercial paper proceeds, positioning GMS as a strategic subsidiary.",
+    "label": "contradicted",
+    "why": "judge said contradicted"
+   },
+   {
+    "sentence": "Fiscal 2025 operating cash flow reached $16.3 billion, used to pay $9.2 billion in dividends, reduce $5.0 billion of long-term debt, and invest $3.7 billion in capital expenditures.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "While gross profit margin slightly declined to 33.3% due to GMS integration and higher inventories, operational flexibility is maintained with $1.4 billion in cash, a $3.5 billion five-year credit facility, and a $3.5 billion 364-day facility maturing in May 2026.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company expects sufficient liquidity to meet obligations, fund dividends, and support share repurchases through fiscal 2026.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   }
+  ],
+  "settled_sentences": 0
+ }
+]

@@ -1,0 +1,3142 @@
+[
+ {
+  "note": "HD-2025-analyst-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "HD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "",
+    "amount": null,
+    "label": "not_found",
+    "verifier": "extractor",
+    "why": "extractor returned no valid JSON after a retry",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Home Depot reported a strong fiscal 2024, with gross profit rising $2.3 billion to $53.3 billion.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The gross profit margin remained steady at 33.4%, as lower transportation costs and reduced shrink within the Primary segment were offset by the SRS acquisition.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "The company successfully managed its capital structure during the year, generating $19.8 billion in operating cash flow while utilizing long-term debt and commercial paper to fund the $17.7 billion SRS purchase.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "By fiscal year-end, aggregate senior notes outstanding reached $51.1 billion.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Share repurchases totaled $649 million before the company paused the program in March 2024, leaving $11.7 billion available under the current authorization.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "With $15.2 billion in aggregate lease obligations and disciplined debt management, Home Depot remains focused on navigating its strategic financial commitments.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "HD-2025-newsletter-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "HD",
+  "verdict": "block",
+  "figures": [
+   {
+    "claim": "Home Depot's fiscal 2024 performance reflected a year of strategic transformation, highlighted by the $17.7 billion acquisition of SRS.",
+    "amount": "$17.7 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "To facilitate this deal, the company raised significant capital, including $10.0 billion in long-term debt and temporary commercial paper borrowings, which were subsequently repaid.",
+    "amount": "$10.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Financial discipline was evident as management paused share repurchases in March 2024, resulting in only $649 million spent compared to the prior year.",
+    "amount": "$649 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "While diluted earnings per share shifted to $14.91 from $15.11, the 53rd week provided a $0.30 benefit.",
+    "amount": "$14.91",
+    "label": "contradicted",
+    "verifier": "numeric",
+    "why": "stated 14.91 but filed value is 15.11; matches fiscal 2025",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "While diluted earnings per share shifted to $14.91 from $15.11, the 53rd week provided a $0.30 benefit.",
+    "amount": "$15.11",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 15.11 matches filed 15.11",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "While diluted earnings per share shifted to $14.91 from $15.11, the 53rd week provided a $0.30 benefit.",
+    "amount": "$0.30",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Operating cash flow totaled $19.8 billion, facing pressure from normalized inventory levels.",
+    "amount": "$19.8 billion",
+    "label": "contradicted",
+    "verifier": "numeric",
+    "why": "stated 19800000000.0 but filed value is 21172000000; matches fiscal 2025",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Ultimately, the company successfully navigated these complex financing activities while continuing to support shareholders with $8.9 billion in paid dividends.",
+    "amount": "$8.9 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "While diluted earnings per share shifted to $14.91 from $15.11, the 53rd week provided a $0.30 benefit.",
+    "amount": "$14.91",
+    "label": "contradicted",
+    "verifier": "consistency",
+    "why": "states 14.91 but HD-2025-newsletter-0-x4 states 15.11 for the same company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "While diluted earnings per share shifted to $14.91 from $15.11, the 53rd week provided a $0.30 benefit.",
+    "amount": "$15.11",
+    "label": "contradicted",
+    "verifier": "consistency",
+    "why": "states 15.11 but HD-2025-newsletter-0-x3 states 14.91 for the same company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Home Depot's fiscal 2024 performance reflected a year of strategic transformation, highlighted by the $17.7 billion acquisition of SRS.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "To facilitate this deal, the company raised significant capital, including $10.0 billion in long-term debt and temporary commercial paper borrowings, which were subsequently repaid.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Financial discipline was evident as management paused share repurchases in March 2024, resulting in only $649 million spent compared to the prior year.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Ultimately, the company successfully navigated these complex financing activities while continuing to support shareholders with $8.9 billion in paid dividends.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 2
+ },
+ {
+  "note": "HD-2026-analyst-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "HD",
+  "verdict": "block",
+  "figures": [
+   {
+    "claim": "Home Depot reported a 3.2% increase in fiscal 2025 net sales to $164.7 billion, largely driven by $6.3 billion in incremental revenue from SRS and GMS acquisitions.",
+    "amount": "$164.7 billion",
+    "label": "contradicted",
+    "verifier": "numeric",
+    "why": "stated 164700000000.0 but filed value is 159514000000; matches fiscal 2026",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Home Depot reported a 3.2% increase in fiscal 2025 net sales to $164.7 billion, largely driven by $6.3 billion in incremental revenue from SRS and GMS acquisitions.",
+    "amount": "$6.3 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "not comparable with the filed total: sentence states a change",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Gross profit rose to $54.9 billion, though margins compressed slightly to 33.3% due to the integration of recent acquisitions, despite improvements in shrink and supply chain efficiency.",
+    "amount": "$54.9 billion",
+    "label": "contradicted",
+    "verifier": "numeric",
+    "why": "stated 54900000000.0 but filed value is 53308000000; matches fiscal 2026",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The company remains focused on strategic expansion, investing $3.7 billion in capital expenditures during 2025 and planning $4 billion for 2026.",
+    "amount": "$3.7 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The company remains focused on strategic expansion, investing $3.7 billion in capital expenditures during 2025 and planning $4 billion for 2026.",
+    "amount": "$4 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "While new store openings and positive comparable sales contributed to growth, results were partially offset by the absence of the 2024 extra week.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "The company remains focused on strategic expansion, investing $3.7 billion in capital expenditures during 2025 and planning $4 billion for 2026.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Financial flexibility is bolstered by new credit facilities established in 2025, supporting the company's commitment to core initiatives and long-term strategic positioning within the construction and pro markets.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 2
+ },
+ {
+  "note": "HD-2026-newsletter-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "HD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "",
+    "amount": null,
+    "label": "not_found",
+    "verifier": "extractor",
+    "why": "extractor returned no valid JSON after a retry",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Home Depot completed the strategic acquisition of GMS, a specialty building products distributor, for approximately $5.5 billion on September 4, 2025.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "This expansion contributed to a 2.9% increase in gross profit, reaching $54.9 billion for fiscal 2025, although the gross profit margin moderated slightly to 33.3%.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Financing for growth initiatives included increasing the commercial paper program and establishing new credit facilities.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "While operating cash flow decreased by $3.5 billion due to working capital shifts and tax payment timing, the company maintains a robust liquidity position.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "With $1.4 billion in cash and ongoing operational strength, Home Depot remains well-positioned to fund future capital expenditures, dividend payments, and potential share repurchases through the coming fiscal years.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "INTC-2024-analyst-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "INTC",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "Intel's fiscal 2024 results reflect significant financial pressures, highlighted by a substantial increase in operating expenses to $5.4 billion, up $961 million from the prior year.",
+    "amount": "$5.4 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Intel's fiscal 2024 results reflect significant financial pressures, highlighted by a substantial increase in operating expenses to $5.4 billion, up $961 million from the prior year.",
+    "amount": "$961 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "The company also navigated notable non-cash headwinds, recognizing $3.0 billion in goodwill impairment charges alongside a $108 million impairment charge for acquired intangible assets due to declining cash flow projections.",
+    "amount": "$3.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "The company also navigated notable non-cash headwinds, recognizing $3.0 billion in goodwill impairment charges alongside a $108 million impairment charge for acquired intangible assets due to declining cash flow projections.",
+    "amount": "$108 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Despite these challenges, the firm maintained stable financial structures, including $12.0 billion in outstanding interest rate swaps.",
+    "amount": "$12.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Notably, the company did not execute any share repurchases throughout 2024, leaving $7.2 billion available under its long-standing authorization.",
+    "amount": "$7.2 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Additionally, net periodic benefit costs for pension and retiree medical plans declined to $69 million, providing a modest offset to broader operational expenditure growth.",
+    "amount": "$69 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Intel's fiscal 2024 results reflect significant financial pressures, highlighted by a substantial increase in operating expenses to $5.4 billion, up $961 million from the prior year.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "This rise was primarily attributed to intensified investments in process technology.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "The company also navigated notable non-cash headwinds, recognizing $3.0 billion in goodwill impairment charges alongside a $108 million impairment charge for acquired intangible assets due to declining cash flow projections.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Despite these challenges, the firm maintained stable financial structures, including $12.0 billion in outstanding interest rate swaps.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Notably, the company did not execute any share repurchases throughout 2024, leaving $7.2 billion available under its long-standing authorization.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Additionally, net periodic benefit costs for pension and retiree medical plans declined to $69 million, providing a modest offset to broader operational expenditure growth.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "INTC-2024-newsletter-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "INTC",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "The company recorded $2.2 billion in charges related to the 2024 Restructuring Plan, alongside $294 million for operational streamlining.",
+    "amount": "$2.2 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "The company recorded $2.2 billion in charges related to the 2024 Restructuring Plan, alongside $294 million for operational streamlining.",
+    "amount": "$294 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "R&D spending rose by $500 million, reflecting sustained investment in process technology and products.",
+    "amount": "$500 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Meanwhile, financial discipline remained a priority, evidenced by a reduction in CCG operating expenses by $338 million and a decrease in net periodic benefit costs to $69 million.",
+    "amount": "$338 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Meanwhile, financial discipline remained a priority, evidenced by a reduction in CCG operating expenses by $338 million and a decrease in net periodic benefit costs to $69 million.",
+    "amount": "$69 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Additionally, Intel recognized $115 million in state government grants for facility modernization.",
+    "amount": "$115 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Intel continued to navigate a complex operational landscape throughout fiscal 2024, characterized by strategic restructuring and targeted cost management.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "The company recorded $2.2 billion in charges related to the 2024 Restructuring Plan, alongside $294 million for operational streamlining.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "R&D spending rose by $500 million, reflecting sustained investment in process technology and products.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Meanwhile, financial discipline remained a priority, evidenced by a reduction in CCG operating expenses by $338 million and a decrease in net periodic benefit costs to $69 million.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Additionally, Intel recognized $115 million in state government grants for facility modernization.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "While legal challenges like the VLSI patent dispute persist, these deliberate actions underscore management\u2019s commitment to rebalancing the workforce and optimizing capital allocation for long-term growth.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "INTC-2025-analyst-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "INTC",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "",
+    "amount": null,
+    "label": "not_found",
+    "verifier": "extractor",
+    "why": "no checkable claims found",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Intel's fiscal 2025 results were marked by significant non-cash charges and strategic divestitures.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company recorded $3.1 billion in impairment charges related to goodwill and acquired intangible assets, alongside $3.3 billion in charges for manufacturing asset impairments and accelerated depreciation, largely tied to the Intel 7 process node.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Restructuring efforts resulted in an additional $522 million in non-cash asset impairment charges.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Conversely, Intel completed the 51% divestiture of Altera, generating $4.3 billion in cash proceeds at closing and $500 million in deferred proceeds during the third quarter.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Operationally, the firm managed a weighted average lease term of 6.7 years and a 4.7% discount rate.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Furthermore, matching contributions for employee plans decreased as part of broader cost-management initiatives throughout the 2025 fiscal year.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "INTC-2025-newsletter-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "INTC",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "The company incurred $13.8 billion in R&D expenses while managing a $2.6 billion non-recourse accounts receivable factoring program.",
+    "amount": "$13.8 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "The company incurred $13.8 billion in R&D expenses while managing a $2.6 billion non-recourse accounts receivable factoring program.",
+    "amount": "$2.6 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Financial performance reflected diverse pressures, including $229 million in net charges related to an SK hynix settlement, though the firm recorded $1.8 billion in net proceeds from that agreement.",
+    "amount": "$229 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Financial performance reflected diverse pressures, including $229 million in net charges related to an SK hynix settlement, though the firm recorded $1.8 billion in net proceeds from that agreement.",
+    "amount": "$1.8 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Additionally, Intel received $2.3 billion in U.S. CHIPS Act incentives by August 2025, with total funding for the Secure Enclave program rising to $3.3 billion.",
+    "amount": "$2.3 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Additionally, Intel received $2.3 billion in U.S. CHIPS Act incentives by August 2025, with total funding for the Secure Enclave program rising to $3.3 billion.",
+    "amount": "$3.3 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Capital management remains critical, as Intel faces potential delay-related liquidated damages for Fab 34 reaching $1.1 billion, while capitalizing $1.2 billion in interest and prioritizing ongoing competitive manufacturing expansion.",
+    "amount": "$1.1 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Capital management remains critical, as Intel faces potential delay-related liquidated damages for Fab 34 reaching $1.1 billion, while capitalizing $1.2 billion in interest and prioritizing ongoing competitive manufacturing expansion.",
+    "amount": "$1.2 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Intel navigated a complex fiscal 2025, balancing significant capital investments against strategic capacity adjustments.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "The company incurred $13.8 billion in R&D expenses while managing a $2.6 billion non-recourse accounts receivable factoring program.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Financial performance reflected diverse pressures, including $229 million in net charges related to an SK hynix settlement, though the firm recorded $1.8 billion in net proceeds from that agreement.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Additionally, Intel received $2.3 billion in U.S. CHIPS Act incentives by August 2025, with total funding for the Secure Enclave program rising to $3.3 billion.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Capital management remains critical, as Intel faces potential delay-related liquidated damages for Fab 34 reaching $1.1 billion, while capitalizing $1.2 billion in interest and prioritizing ongoing competitive manufacturing expansion.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "KO-2024-analyst-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "KO",
+  "verdict": "pass",
+  "figures": [
+   {
+    "claim": "Coca-Cola reported 2024 operating income of $9,992 million, a 12% decline from the previous year.",
+    "amount": "$9,992 million",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 9992000000 matches filed 9992000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Operating cash flows dropped 41% to $6,805 million, largely due to a $6.0 billion IRS tax litigation deposit.",
+    "amount": "$6,805 million",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 6805000000 matches filed 6805000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "However, the company remains financially robust, holding $14.6 billion in liquidity alongside $4.6 billion in unused credit lines.",
+    "amount": "$14.6 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "not comparable with the filed total: sentence states a other_measure",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Bolstering its commitment to shareholders, the board approved a dividend increase to $2.04 per share for 2025, marking the 63rd consecutive annual hike.",
+    "amount": "$2.04 per share",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "This performance reflects headwinds from higher commodity costs, increased operating expenses, and an 11% unfavorable currency exchange impact, despite a 2% rise in concentrate sales volume.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "However, the company remains financially robust, holding $14.6 billion in liquidity alongside $4.6 billion in unused credit lines.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Bolstering its commitment to shareholders, the board approved a dividend increase to $2.04 per share for 2025, marking the 63rd consecutive annual hike.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Management plans to prioritize continued business investment and share repurchases while maintaining a disciplined capital allocation strategy heading into 2025.",
+    "label": "supported",
+    "why": "judge said supported"
+   }
+  ],
+  "settled_sentences": 2
+ },
+ {
+  "note": "KO-2024-newsletter-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "KO",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "Coca-Cola reported operating income of $9,992 million for 2024, a 12% decrease from $11,311 million in 2023.",
+    "amount": "$9,992 million",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 9992000000 matches filed 9992000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Coca-Cola reported operating income of $9,992 million for 2024, a 12% decrease from $11,311 million in 2023.",
+    "amount": "$11,311 million",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 11311000000 matches filed 11311000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Regarding tax litigation, the Company paid $6.0 billion in response to IRS invoices in September 2024, alongside $103 million in accrued interest.",
+    "amount": "$6.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Regarding tax litigation, the Company paid $6.0 billion in response to IRS invoices in September 2024, alongside $103 million in accrued interest.",
+    "amount": "$103 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Financing activities included $12,061 million in debt issuances.",
+    "amount": "$12,061 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Additionally, the Company utilized a trade accounts receivable factoring program, selling $21,873 million in receivables during 2024 at a cost of $114 million, reflecting ongoing strategic management of liquidity and capital resources throughout the fiscal year.",
+    "amount": "$21,873 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Additionally, the Company utilized a trade accounts receivable factoring program, selling $21,873 million in receivables during 2024 at a cost of $114 million, reflecting ongoing strategic management of liquidity and capital resources throughout the fiscal year.",
+    "amount": "$114 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "This decline was primarily driven by higher commodity costs, increased selling, general and administrative expenses, and an unfavorable 11% foreign currency exchange rate impact, despite 2% concentrate sales volume growth.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Regarding tax litigation, the Company paid $6.0 billion in response to IRS invoices in September 2024, alongside $103 million in accrued interest.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Financing activities included $12,061 million in debt issuances.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Additionally, the Company utilized a trade accounts receivable factoring program, selling $21,873 million in receivables during 2024 at a cost of $114 million, reflecting ongoing strategic management of liquidity and capital resources throughout the fiscal year.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 1
+ },
+ {
+  "note": "KO-2025-analyst-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "KO",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "Coca-Cola reported a strong performance in fiscal 2025, highlighted by equity income rising to $2,031 million, a 15% increase over 2024.",
+    "amount": "$2,031 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Operational efficiency remained a focus, as selling, general, and administrative expenses decreased by $61 million to $14,521 million, reflecting lower incentive costs and foundation contributions that offset higher advertising spending of $5.4 billion and severance initiatives.",
+    "amount": "$14,521 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Operational efficiency remained a focus, as selling, general, and administrative expenses decreased by $61 million to $14,521 million, reflecting lower incentive costs and foundation contributions that offset higher advertising spending of $5.4 billion and severance initiatives.",
+    "amount": "$5.4 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Capital discipline continued with $2,112 million in property, plant, and equipment investments.",
+    "amount": "$2,112 million",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 2112000000 matches filed 2112000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Meanwhile, the company maintained a robust liquidity position, generating $3,567 million in proceeds from business disposals.",
+    "amount": "$3,567 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Although net cash used in investing activities reached $67 million, the firm successfully managed its long-term debt obligations, including payments of $2,988 million during the year.",
+    "amount": "$67 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Although net cash used in investing activities reached $67 million, the firm successfully managed its long-term debt obligations, including payments of $2,988 million during the year.",
+    "amount": "$2,988 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Coca-Cola reported a strong performance in fiscal 2025, highlighted by equity income rising to $2,031 million, a 15% increase over 2024.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "This growth was driven by favorable operating results from equity method investees, despite currency headwinds and divestitures.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Operational efficiency remained a focus, as selling, general, and administrative expenses decreased by $61 million to $14,521 million, reflecting lower incentive costs and foundation contributions that offset higher advertising spending of $5.4 billion and severance initiatives.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Meanwhile, the company maintained a robust liquidity position, generating $3,567 million in proceeds from business disposals.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Although net cash used in investing activities reached $67 million, the firm successfully managed its long-term debt obligations, including payments of $2,988 million during the year.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   }
+  ],
+  "settled_sentences": 1
+ },
+ {
+  "note": "KO-2025-newsletter-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "KO",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "Coca-Cola delivered a resilient performance in fiscal 2025, highlighted by the EMEA operating segment reporting operating income of $4,298 million, up from $4,255 million in 2024.",
+    "amount": "$4,298 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "not comparable with the filed total: sentence states a part",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Coca-Cola delivered a resilient performance in fiscal 2025, highlighted by the EMEA operating segment reporting operating income of $4,298 million, up from $4,255 million in 2024.",
+    "amount": "$4,255 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "not comparable with the filed total: sentence states a part",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Meanwhile, the Company remains focused on disciplined capital allocation, including a $104 million payment toward the fairlife milestone and ongoing management of international pension trusts, which expect approximately $27 million in contributions during 2026.",
+    "amount": "$27 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Coca-Cola delivered a resilient performance in fiscal 2025, highlighted by the EMEA operating segment reporting operating income of $4,298 million, up from $4,255 million in 2024.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "This growth was primarily driven by a 4% increase in concentrate sales volume and favorable pricing initiatives, despite headwinds from higher commodity costs and unfavorable foreign currency impacts.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Shareholders continue to benefit from the Company\u2019s long-term commitment, with the Board of Directors raising the regular quarterly dividend to $0.53 per share for 2026, marking the 64th consecutive annual increase.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Meanwhile, the Company remains focused on disciplined capital allocation, including a $104 million payment toward the fairlife milestone and ongoing management of international pension trusts, which expect approximately $27 million in contributions during 2026.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "MCD-2024-analyst-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "MCD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "",
+    "amount": null,
+    "label": "not_found",
+    "verifier": "extractor",
+    "why": "extractor returned no valid JSON after a retry",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "McDonald's concluded fiscal 2024 with a cash and equivalents balance of $1.1 billion, including $451 million in certificates of deposit.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "The company adjusted its capital management strategy, terminating its 2020 share repurchase program effective year-end and authorizing a new $15.0 billion program starting January 1, 2025.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Similarly, borrowing capacity was refreshed with a new $15.0 billion authorization for 2025, following $7.4 billion in availability as of December 31, 2024.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Operational investments remained steady, with capitalized software reaching $907 million and marketing-related expenses doubling year-over-year to $90 million.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Additionally, the company reported $461 million in gross unrecognized tax benefits.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Looking ahead, the firm carries $187 million in unrecognized compensation costs, expected to be recognized over a weighted-average period of 1.4 years.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "MCD-2024-newsletter-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "MCD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "The company maintained solid financial foundations, reporting consolidated deferred tax assets of $7.0 billion and successfully returning approximately $7.7 billion to shareholders through dividends and share repurchases.",
+    "amount": "$7.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The company maintained solid financial foundations, reporting consolidated deferred tax assets of $7.0 billion and successfully returning approximately $7.7 billion to shareholders through dividends and share repurchases.",
+    "amount": "$7.7 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "While free cash flow reached $6.7 billion, representing an 8% decline compared to the previous year, the company effectively managed its asset portfolio, recording no material impairment of capitalized software.",
+    "amount": "$6.7 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "During fiscal 2024, McDonald's demonstrated a commitment to long-term growth by advancing its Restaurant Development pillar under the Accelerating the Arches strategy, which contributed to an increase in net property and equipment.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "The company maintained solid financial foundations, reporting consolidated deferred tax assets of $7.0 billion and successfully returning approximately $7.7 billion to shareholders through dividends and share repurchases.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "While free cash flow reached $6.7 billion, representing an 8% decline compared to the previous year, the company effectively managed its asset portfolio, recording no material impairment of capitalized software.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Additionally, McDonald's navigated strategic international transitions, including the sale of its South Korea business and the acquisition of operations in Israel, while managing lease liabilities and hedging market-driven risks.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "MCD-2025-analyst-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "MCD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "",
+    "amount": null,
+    "label": "not_found",
+    "verifier": "extractor",
+    "why": "extractor returned no valid JSON after a retry",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "McDonald's demonstrated solid financial performance in 2025, with net income rising 4% to $8,563 million and diluted earnings per share increasing 5% to $11.95.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Growth was supported by a $0.16 positive impact from foreign currency translation.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Operational efficiency remained a focus, as the company continued its 'Accelerating the Organization' initiative.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "This modernization effort resulted in $229 million in pre-tax restructuring charges during the year, contributing to a $697 million total since 2023.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Looking forward, the company anticipates an additional $250 million in charges for 2026.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Capital management remains robust, supported by $15.4 billion in foreign currency-denominated debt hedges.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Investing activities decreased by $1.5 billion to $3.8 billion, reflecting the absence of the prior year's significant ownership stake increase in Grand Foods Holding.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "MCD-2025-newsletter-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "MCD",
+  "verdict": "block",
+  "figures": [
+   {
+    "claim": "The company maintained substantial infrastructure, with net property and equipment under franchise arrangements totaling $22.8 billion, contributing to consolidated long-lived assets of $44.0 billion.",
+    "amount": "$22.8 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The company maintained substantial infrastructure, with net property and equipment under franchise arrangements totaling $22.8 billion, contributing to consolidated long-lived assets of $44.0 billion.",
+    "amount": "$44.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Financial risk management remains disciplined, as the company posted $79 million in collateral for derivative positions while facing no significant individual counterparty exposure.",
+    "amount": "$79 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Tax-related interest and penalty accruals remained stable at $18 million.",
+    "amount": "$18 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Shareholder-related activities also provided significant value, with $285 million in cash received from exercised stock options and $145 million in vested RSUs.",
+    "amount": "$285 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Shareholder-related activities also provided significant value, with $285 million in cash received from exercised stock options and $145 million in vested RSUs.",
+    "amount": "$145 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "These figures underscore the company's commitment to maintaining a strong balance sheet while effectively supporting its global franchise system through contingent loan guarantees totaling $85 million.",
+    "amount": "$85 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "McDonald's fiscal 2025 performance reflects robust asset management and strategic financial positioning.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company maintained substantial infrastructure, with net property and equipment under franchise arrangements totaling $22.8 billion, contributing to consolidated long-lived assets of $44.0 billion.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Financial risk management remains disciplined, as the company posted $79 million in collateral for derivative positions while facing no significant individual counterparty exposure.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Tax-related interest and penalty accruals remained stable at $18 million.",
+    "label": "contradicted",
+    "why": "judge said contradicted"
+   },
+   {
+    "sentence": "Shareholder-related activities also provided significant value, with $285 million in cash received from exercised stock options and $145 million in vested RSUs.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "These figures underscore the company's commitment to maintaining a strong balance sheet while effectively supporting its global franchise system through contingent loan guarantees totaling $85 million.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "PFE-2024-analyst-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "PFE",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "Pfizer\u2019s fiscal 2024 performance reflects a strategic pivot following the Seagen acquisition, where the firm targets $1 billion in annual cost synergies by 2026 against $1.7 billion in anticipated one-time costs.",
+    "amount": "$1 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Pfizer\u2019s fiscal 2024 performance reflects a strategic pivot following the Seagen acquisition, where the firm targets $1 billion in annual cost synergies by 2026 against $1.7 billion in anticipated one-time costs.",
+    "amount": "$1.7 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Cost of sales improved as a percentage of revenue, driven by the non-recurrence of 2023\u2019s $6.2 billion inventory write-down for Comirnaty and Paxlovid, alongside reduced Comirnaty sales.",
+    "amount": "$6.2 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Financial results also benefited from a $771 million favorable adjustment related to prior non-cash revenue reversals and $652 million in plan asset returns.",
+    "amount": "$771 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Financial results also benefited from a $771 million favorable adjustment related to prior non-cash revenue reversals and $652 million in plan asset returns.",
+    "amount": "$652 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "While debt levels were impacted by $30.8 billion in 2023 issuance for Seagen, the company managed $12.6 billion in higher short-term repayments during 2024.",
+    "amount": "$30.8 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "While debt levels were impacted by $30.8 billion in 2023 issuance for Seagen, the company managed $12.6 billion in higher short-term repayments during 2024.",
+    "amount": "$12.6 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Furthermore, Pfizer faces $4.7 billion in future TCJA repatriation tax liabilities and $4.1 billion in outstanding commitments, underscoring ongoing capital allocation priorities.",
+    "amount": "$4.7 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Furthermore, Pfizer faces $4.7 billion in future TCJA repatriation tax liabilities and $4.1 billion in outstanding commitments, underscoring ongoing capital allocation priorities.",
+    "amount": "$4.1 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Pfizer\u2019s fiscal 2024 performance reflects a strategic pivot following the Seagen acquisition, where the firm targets $1 billion in annual cost synergies by 2026 against $1.7 billion in anticipated one-time costs.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Cost of sales improved as a percentage of revenue, driven by the non-recurrence of 2023\u2019s $6.2 billion inventory write-down for Comirnaty and Paxlovid, alongside reduced Comirnaty sales.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Financial results also benefited from a $771 million favorable adjustment related to prior non-cash revenue reversals and $652 million in plan asset returns.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "While debt levels were impacted by $30.8 billion in 2023 issuance for Seagen, the company managed $12.6 billion in higher short-term repayments during 2024.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Furthermore, Pfizer faces $4.7 billion in future TCJA repatriation tax liabilities and $4.1 billion in outstanding commitments, underscoring ongoing capital allocation priorities.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "PFE-2024-newsletter-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "PFE",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "",
+    "amount": null,
+    "label": "not_found",
+    "verifier": "extractor",
+    "why": "extractor returned no valid JSON after a retry",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Pfizer demonstrated solid financial progress in fiscal 2024, reporting total revenues of $63.6 billion, a 7% increase from the previous year.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "This growth was primarily fueled by strong performance from Paxlovid, the Vyndaqel family, and Eliquis, alongside the full-year inclusion of legacy Seagen revenues following its acquisition.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Operational gains were partially offset by a $349 million unfavorable impact from foreign exchange and declines in Comirnaty.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Additionally, the company benefited from a $771 million favorable adjustment related to prior-year revenue reversals.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Efficiency initiatives remained a priority, as Pfizer achieved $1.6 billion in lower spending through its cost realignment program and selective R&D prioritization, even as corporate enabling functions saw a $140 million increase due to the Seagen integration.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "PFE-2025-analyst-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "PFE",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "The company faced a $1 billion revenue impact due to Medicare Part D benefit redesigns under the IRA, which particularly affected higher-priced medicines.",
+    "amount": "$1 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "not comparable with the filed total: sentence states a change",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Operational shifts included $1.3 billion in acquisition-related items, featuring $488 million in restructuring and integration costs.",
+    "amount": "$1.3 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Operational shifts included $1.3 billion in acquisition-related items, featuring $488 million in restructuring and integration costs.",
+    "amount": "$488 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Notably, Pfizer made significant capital moves, including a $6.9 billion cash outlay for the Metsera acquisition and a $1.35 billion payment for an in-license arrangement with 3SBio.",
+    "amount": "$6.9 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Notably, Pfizer made significant capital moves, including a $6.9 billion cash outlay for the Metsera acquisition and a $1.35 billion payment for an in-license arrangement with 3SBio.",
+    "amount": "$1.35 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "While share-purchase authorization remains at $3.3 billion, no repurchases occurred in 2025.",
+    "amount": "$3.3 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Furthermore, the Seagen integration is progressing, with an expected $800 million in annual cost synergies projected by year-end 2025 as the company optimizes its cost structure following the major acquisition.",
+    "amount": "$800 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Pfizer\u2019s fiscal 2025 performance reflects significant strategic transitions and regulatory headwinds.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company faced a $1 billion revenue impact due to Medicare Part D benefit redesigns under the IRA, which particularly affected higher-priced medicines.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Operational shifts included $1.3 billion in acquisition-related items, featuring $488 million in restructuring and integration costs.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Notably, Pfizer made significant capital moves, including a $6.9 billion cash outlay for the Metsera acquisition and a $1.35 billion payment for an in-license arrangement with 3SBio.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "While share-purchase authorization remains at $3.3 billion, no repurchases occurred in 2025.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Furthermore, the Seagen integration is progressing, with an expected $800 million in annual cost synergies projected by year-end 2025 as the company optimizes its cost structure following the major acquisition.",
+    "label": "supported",
+    "why": "judge said supported"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "PFE-2025-newsletter-0",
+  "writer": "google/gemini-3.1-flash-lite",
+  "ticker": "PFE",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "The company successfully executed the sale of its remaining Haleon investment for $6.3 billion, reinforcing its capital allocation priorities.",
+    "amount": "$6.3 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Operational efficiency remains a primary focus, highlighted by an $800 million achievement in annual cost synergies related to the Seagen acquisition by year-end 2025.",
+    "amount": "$800 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Furthermore, research and development expenses decreased by $385 million, driven by pipeline optimization and digital capability expansion.",
+    "amount": "$385 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Financial stability was also supported by a $446 million reduction in aggregate plan obligations due to shifting discount rates.",
+    "amount": "$446 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "As Pfizer moves forward, it continues balancing these strategic divestitures and synergy gains against ongoing commitments totaling $5.0 billion, including $1.6 billion due within the next year.",
+    "amount": "$5.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "As Pfizer moves forward, it continues balancing these strategic divestitures and synergy gains against ongoing commitments totaling $5.0 billion, including $1.6 billion due within the next year.",
+    "amount": "$1.6 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Pfizer\u2019s fiscal 2025 performance reflects disciplined capital management and strategic operational adjustments.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company successfully executed the sale of its remaining Haleon investment for $6.3 billion, reinforcing its capital allocation priorities.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Operational efficiency remains a primary focus, highlighted by an $800 million achievement in annual cost synergies related to the Seagen acquisition by year-end 2025.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Furthermore, research and development expenses decreased by $385 million, driven by pipeline optimization and digital capability expansion.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Financial stability was also supported by a $446 million reduction in aggregate plan obligations due to shifting discount rates.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "As Pfizer moves forward, it continues balancing these strategic divestitures and synergy gains against ongoing commitments totaling $5.0 billion, including $1.6 billion due within the next year.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "HD-2025-analyst-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "HD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "Gross profit rose $2.3B (4.6%) to $53.3B, with gross margin stable at 33.4% due to lower transportation costs and shrink offsetting SRS integration.",
+    "amount": "$53.3B",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 53300000000.0 matches filed 53308000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Operating cash flow was robust at $19.8B, complemented by $10B in long-term debt proceeds and $316M in commercial paper.",
+    "amount": "$19.8B",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 19800000000.0 matches filed 19810000000",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Home Depot reported fiscal 2025 results highlighting strong operational performance and strategic capital management.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company executed a $10B senior note issuance in June 2024 to fund the $17.7B SRS acquisition, using $15B in commercial paper borrowings (largely repaid post-acquisition).",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Outstanding senior notes totaled $51.1B with $4.3B due within 12 months, carrying $27.1B in future interest payments ($2.1B due in 12 months).",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Share repurchases totaled $649M before pausing in March 2024, leaving $11.7B available under the $15B authorization.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Lease obligations stood at $15.2B, with $2B payable within 12 months.",
+    "label": "supported",
+    "why": "judge said supported"
+   }
+  ],
+  "settled_sentences": 2
+ },
+ {
+  "note": "HD-2025-newsletter-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "HD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "",
+    "amount": null,
+    "label": "not_found",
+    "verifier": "extractor",
+    "why": "extractor returned no valid JSON after a retry",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Home Depot\u2019s fiscal 2025 saw significant financial activity driven by strategic acquisitions and shifts in capital allocation.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company generated $19.8 billion in operating cash flow for fiscal 2024 while raising $10.0 billion in long-term debt and $316 million via commercial paper to fund the $17.7 billion SRS acquisition, with commercial borrowings fully repaid post-acquisition.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Financing outflows totaled $8.9 billion for dividends, $1.5 billion for debt repayments, and $649 million for share repurchases before pausing buybacks in March 2024.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Operating cash flow declined by $1.4 billion year-over-year due to normalized inventory levels and deferred tax payments, while investing activities surged by $16.3 billion from the SRS deal.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Diluted earnings per share dipped to $14.91 from $15.11, partly offset by share reductions and a 53rd week\u2019s $0.30 boost.",
+    "label": "supported",
+    "why": "judge said supported"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "HD-2026-analyst-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "HD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "",
+    "amount": null,
+    "label": "not_found",
+    "verifier": "extractor",
+    "why": "extractor returned no valid JSON after a retry",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Home Depot reported fiscal 2025 net sales of $164.7 billion, up $5.2 billion (3.2%) driven by acquisitions\u2014$6.3 billion from SRS and GMS\u2014and new stores, offset by a $2.5 billion sales impact from an extra week in fiscal 2024.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Gross profit rose $1.6 billion (2.9%) to $54.9 billion, though gross margin declined to 33.3% from 33.4% due to SRS and GMS integration.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Capital expenditures totaled $3.7 billion in fiscal 2025, with $4.0 billion planned for fiscal 2026 (2.5% of projected net sales), focusing on store expansion, operational efficiency, and Pro customer initiatives.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Operating cash flow reached $16.3 billion in fiscal 2025, funding $9.2 billion in dividends, $5.0 billion in debt repayment, and $3.7 billion in capex, alongside a $5.5 billion cash acquisition of GMS.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Debt structure was optimized with a new $3.5 billion five-year credit facility and updated back-up facilities totaling $7.5 billion through July 2028.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "HD-2026-newsletter-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "HD",
+  "verdict": "block",
+  "figures": [
+   {
+    "claim": "Fiscal 2025 operating cash flow reached $16.3 billion, used to pay $9.2 billion in dividends, reduce $5.0 billion of long-term debt, and invest $3.7 billion in capital expenditures.",
+    "amount": "$16.3 billion",
+    "label": "contradicted",
+    "verifier": "numeric",
+    "why": "stated 16300000000.0 but filed value is 19810000000; matches fiscal 2026",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Fiscal 2025 operating cash flow reached $16.3 billion, used to pay $9.2 billion in dividends, reduce $5.0 billion of long-term debt, and invest $3.7 billion in capital expenditures.",
+    "amount": "$3.7 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "operational flexibility is maintained with $1.4 billion in cash, a $3.5 billion five-year credit facility, and a $3.5 billion 364-day facility maturing in May 2026.",
+    "amount": "$1.4 billion",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 1400000000.0 matches filed 1389000000",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "For fiscal 2026, Home Depot\u2019s financial position appears robust despite near-term pressures.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company completed the $5.5 billion GMS acquisition in September 2025, funded by $10 billion in long-term debt and $4.1 billion in commercial paper proceeds, positioning GMS as a strategic subsidiary.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "The company expects sufficient liquidity to meet obligations, fund dividends, and support share repurchases through fiscal 2026.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   }
+  ],
+  "settled_sentences": 2
+ },
+ {
+  "note": "INTC-2024-analyst-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "INTC",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "",
+    "amount": null,
+    "label": "not_found",
+    "verifier": "extractor",
+    "why": "extractor returned no valid JSON after a retry",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Intel's fiscal 2024 results reflect a mixed performance.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Operating expenses rose 18% to $5.4B, driven by higher process technology investments.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Non-cash impairments totaled $3.1B ($3.0B goodwill, $108M intangible assets).",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Share buybacks remained inactive in 2024, with $7.2B still available under a $110B authorization.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Interest rate swaps remained at $12.0B outstanding.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Pension and retiree medical costs declined 36% to $69M (from $107M in 2023).",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Despite 2023\u2019s asset life extension boost of $2.5B to gross margin and $400M to R&D reduction, 2024\u2019s impairments and rising opex underscore investment-heavy challenges.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "INTC-2024-newsletter-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "INTC",
+  "verdict": "block",
+  "figures": [
+   {
+    "claim": "Cost of sales for Intel Products dropped to $24.1 billion in 2023, a $3.6 billion decline from 2022, while operating expenses in CCG fell by $338 million due to intersegment credits and cost reductions.",
+    "amount": "$24.1 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Cost of sales for Intel Products dropped to $24.1 billion in 2023, a $3.6 billion decline from 2022, while operating expenses in CCG fell by $338 million due to intersegment credits and cost reductions.",
+    "amount": "$3.6 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Cost of sales for Intel Products dropped to $24.1 billion in 2023, a $3.6 billion decline from 2022, while operating expenses in CCG fell by $338 million due to intersegment credits and cost reductions.",
+    "amount": "$338 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Pension and US retiree medical costs decreased to $69 million from $107 million in 2023, easing operational burdens.",
+    "amount": "$69 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Pension and US retiree medical costs decreased to $69 million from $107 million in 2023, easing operational burdens.",
+    "amount": "$107 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Additionally, Intel secured $115 million in state grants in 2024 for facility modernization, compared to $723 million in 2023 for Ohio-based projects.",
+    "amount": "$115 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Additionally, Intel secured $115 million in state grants in 2024 for facility modernization, compared to $723 million in 2023 for Ohio-based projects.",
+    "amount": "$723 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Share-based awards vested at a fair value of $3.4 billion in 2024, reflecting increased stock compensation expenses.",
+    "amount": "$3.4 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Intel\u2019s fiscal 2024 reflected strategic investments offset by cost-cutting measures.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "R&D rose by $500 million (3%), driven by process technology advancements and higher share-based compensation, despite lower incentive pay and $2.2 billion in restructuring charges.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Cost of sales for Intel Products dropped to $24.1 billion in 2023, a $3.6 billion decline from 2022, while operating expenses in CCG fell by $338 million due to intersegment credits and cost reductions.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Pension and US retiree medical costs decreased to $69 million from $107 million in 2023, easing operational burdens.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Additionally, Intel secured $115 million in state grants in 2024 for facility modernization, compared to $723 million in 2023 for Ohio-based projects.",
+    "label": "contradicted",
+    "why": "judge said contradicted"
+   },
+   {
+    "sentence": "Share-based awards vested at a fair value of $3.4 billion in 2024, reflecting increased stock compensation expenses.",
+    "label": "contradicted",
+    "why": "judge said contradicted"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "INTC-2025-analyst-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "INTC",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "Intel\u2019s fiscal 2025 results reflect significant financial adjustments, including $3.1 billion in non-cash goodwill and intangible asset impairments, driven by structural challenges in core operations.",
+    "amount": "$3.1 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Manufacturing asset impairments totaled $3.3 billion, primarily tied to the Intel 7 process node, while restructuring plan costs contributed an additional $522 million.",
+    "amount": "$3.3 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Manufacturing asset impairments totaled $3.3 billion, primarily tied to the Intel 7 process node, while restructuring plan costs contributed an additional $522 million.",
+    "amount": "$522 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The divestiture of 51% of Altera generated $4.3 billion in net cash proceeds, though offset by separation costs and employee-related expenses.",
+    "amount": "$4.3 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Operating lease assets declined slightly to $421 million (vs. $457 million in 2024), with liabilities decreasing to $110 million (vs. $181 million).",
+    "amount": "$421 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Operating lease assets declined slightly to $421 million (vs. $457 million in 2024), with liabilities decreasing to $110 million (vs. $181 million).",
+    "amount": "$110 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Key liabilities included long-term debt adjustments of $7 million, down from $36 million, reflecting tightened financial controls.",
+    "amount": "$7 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Employee contribution matching expenses totaled $347 million, down from $541 million in 2024, aligning with cost-cutting initiatives.",
+    "amount": "$347 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Intel\u2019s fiscal 2025 results reflect significant financial adjustments, including $3.1 billion in non-cash goodwill and intangible asset impairments, driven by structural challenges in core operations.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Manufacturing asset impairments totaled $3.3 billion, primarily tied to the Intel 7 process node, while restructuring plan costs contributed an additional $522 million.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "The divestiture of 51% of Altera generated $4.3 billion in net cash proceeds, though offset by separation costs and employee-related expenses.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Operating lease assets declined slightly to $421 million (vs. $457 million in 2024), with liabilities decreasing to $110 million (vs. $181 million).",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Key liabilities included long-term debt adjustments of $7 million, down from $36 million, reflecting tightened financial controls.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Employee contribution matching expenses totaled $347 million, down from $541 million in 2024, aligning with cost-cutting initiatives.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "INTC-2025-newsletter-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "INTC",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "The company sold $2.6 billion in accounts receivable in 2025, up from $2.3 billion in 2024, to bolster cash flow while managing construction delays\u2014highlighted by a $755 million penalty in Q4 2024 for Ireland SCIP delays.",
+    "amount": "$2.6 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The company sold $2.6 billion in accounts receivable in 2025, up from $2.3 billion in 2024, to bolster cash flow while managing construction delays\u2014highlighted by a $755 million penalty in Q4 2024 for Ireland SCIP delays.",
+    "amount": "$2.3 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The company sold $2.6 billion in accounts receivable in 2025, up from $2.3 billion in 2024, to bolster cash flow while managing construction delays\u2014highlighted by a $755 million penalty in Q4 2024 for Ireland SCIP delays.",
+    "amount": "$755 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Capitalized interest totaled $1.2 billion in 2025, down from $1.5 billion in prior years, yet net charges of $229 million were recorded under the SK hynix settlement.",
+    "amount": "$1.2 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Capitalized interest totaled $1.2 billion in 2025, down from $1.5 billion in prior years, yet net charges of $229 million were recorded under the SK hynix settlement.",
+    "amount": "$1.5 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Capitalized interest totaled $1.2 billion in 2025, down from $1.5 billion in prior years, yet net charges of $229 million were recorded under the SK hynix settlement.",
+    "amount": "$229 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Government incentives under the CHIPS Act grew to $2.3 billion by August 2025, with an expanded $3.3 billion award secured for the Secure Enclave program.",
+    "amount": "$2.3 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Government incentives under the CHIPS Act grew to $2.3 billion by August 2025, with an expanded $3.3 billion award secured for the Secure Enclave program.",
+    "amount": "$3.3 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "However, delays in Fab 34 construction risk up to $1.1 billion in liquidated damages starting in 2026.",
+    "amount": "$1.1 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "R&D investments remained substantial at $13.8 billion in 2025, while prior EC fine liabilities were reduced by $163 million, with $340 million deposited to guarantee the remaining obligation.",
+    "amount": "$13.8 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "R&D investments remained substantial at $13.8 billion in 2025, while prior EC fine liabilities were reduced by $163 million, with $340 million deposited to guarantee the remaining obligation.",
+    "amount": "$163 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "R&D investments remained substantial at $13.8 billion in 2025, while prior EC fine liabilities were reduced by $163 million, with $340 million deposited to guarantee the remaining obligation.",
+    "amount": "$340 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Intel's fiscal 2025 financial performance reflects strategic adjustments amid significant capital outlays and operational challenges.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company sold $2.6 billion in accounts receivable in 2025, up from $2.3 billion in 2024, to bolster cash flow while managing construction delays\u2014highlighted by a $755 million penalty in Q4 2024 for Ireland SCIP delays.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Capitalized interest totaled $1.2 billion in 2025, down from $1.5 billion in prior years, yet net charges of $229 million were recorded under the SK hynix settlement.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Government incentives under the CHIPS Act grew to $2.3 billion by August 2025, with an expanded $3.3 billion award secured for the Secure Enclave program.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "However, delays in Fab 34 construction risk up to $1.1 billion in liquidated damages starting in 2026.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "R&D investments remained substantial at $13.8 billion in 2025, while prior EC fine liabilities were reduced by $163 million, with $340 million deposited to guarantee the remaining obligation.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "KO-2024-analyst-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "KO",
+  "verdict": "block",
+  "figures": [
+   {
+    "claim": "Operating income declined 12% to $9,992 million, primarily due to higher commodity costs ($1,319 million decrease), elevated SG&A expenses, and an 11% unfavorable currency impact.",
+    "amount": "$9,992 million",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 9992000000 matches filed 9992000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Net cash provided by operating activities fell 41% to $6,805 million, driven by a $6.0 billion IRS tax litigation deposit, higher tax and charitable payments, and refranchising impacts.",
+    "amount": "$6,805 million",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 6805000000 matches filed 6805000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The company maintains strong liquidity with $14.6 billion in cash, equivalents, and marketable securities, plus $4.6 billion in unused credit lines, supporting capital allocation priorities: $2.2 billion in 2025 capex, dividend growth (raised to $2.04/share annually), and share repurchases to offset dilution.",
+    "amount": "$14.6 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "not comparable with the filed total: sentence states a other_measure",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The company maintains strong liquidity with $14.6 billion in cash, equivalents, and marketable securities, plus $4.6 billion in unused credit lines, supporting capital allocation priorities: $2.2 billion in 2025 capex, dividend growth (raised to $2.04/share annually), and share repurchases to offset dilution.",
+    "amount": "$2.2 billion",
+    "label": "contradicted",
+    "verifier": "numeric",
+    "why": "stated 2200000000.0 but filed value is 2112000000; matches no other known value",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Coca-Cola's fiscal 2024 results reflect a mixed performance.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Refranchising bottling operations in key markets (Philippines, Bangladesh, India) also weighed on results.",
+    "label": "contradicted",
+    "why": "judge said contradicted"
+   },
+   {
+    "sentence": "Partially offsetting these challenges were a 2% increase in concentrate sales volume and pricing initiatives.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "The Board increased the quarterly dividend to $0.51/share for the 63rd consecutive annual hike.",
+    "label": "supported",
+    "why": "judge said supported"
+   }
+  ],
+  "settled_sentences": 3
+ },
+ {
+  "note": "KO-2024-newsletter-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "KO",
+  "verdict": "block",
+  "figures": [
+   {
+    "claim": "",
+    "amount": null,
+    "label": "not_found",
+    "verifier": "extractor",
+    "why": "extractor returned no valid JSON after a retry",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Coca-Cola's fiscal 2024 saw a 12% decline in operating income to $9.99 billion from $11.31 billion in 2023, driven by higher commodity costs, increased selling expenses, and a 11% unfavorable foreign exchange impact.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company also faced $1.32 billion in other operating charges, including $1.7 billion from fairlife\u2019s contingent liability remeasurement in 2023.",
+    "label": "contradicted",
+    "why": "judge said contradicted"
+   },
+   {
+    "sentence": "Global Ventures delivered $359 million in operating income, up from $329 million, supported by 4% concentrate sales growth and lower commodity costs.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Cash outflows for financing activities dropped significantly to $31 million in 2024 from $465 million in 2023, reflecting reduced milestone and acquisition payments.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "The company raised $12.06 billion in new debt, while trade receivables factoring costs rose to $114 million on $21.87 billion in sales.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Notably, a $6 billion IRS dispute and a $312 million foreign currency loss further impacted results.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "KO-2025-analyst-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "KO",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "",
+    "amount": null,
+    "label": "not_found",
+    "verifier": "extractor",
+    "why": "extractor returned no valid JSON after a retry",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Coca-Cola's fiscal 2025 results reflect modest operational and financial improvements.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Equity income rose 15% to $2,031 million from $1,770 million in 2024, driven by stronger performance at key equity investees, offset partially by divestitures and currency headwinds.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "SG&A expenses declined by $61 million to $14,521 million, aided by reduced foundation contributions and lower incentive costs, though offset by severance and higher advertising spend ($5.4B vs. $5.1B in 2024).",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "The company\u2019s pension liability stood at $863 million as of December 31, 2025, reflecting actuarial adjustments.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Investing activities shifted to a net cash outflow of $67 million in 2025 from a $2,524 million inflow in 2024, while proceeds from asset disposals increased to $3,567 million.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Capital expenditures edged up to $2,112 million from $2,064 million.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Debt management saw $2,988 million in long-term debt payments, following $485 million extinguished early in 2024.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "KO-2025-newsletter-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "KO",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "Dividend growth continued with a 64th consecutive annual increase, raising the quarterly payout to $0.53 per share in 2026, up from $2.04 in 2025.",
+    "amount": "$0.53",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Dividend growth continued with a 64th consecutive annual increase, raising the quarterly payout to $0.53 per share in 2026, up from $2.04 in 2025.",
+    "amount": "$2.04",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Pension contributions remain minimal, with $27 million allocated to international plans in 2026, funded entirely by operating cash flows.",
+    "amount": "$27 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Notable one-time outflows included a $104 million milestone payment for fairlife and $157 million in withholding taxes related to a noncontrolling interest sale.",
+    "amount": "$104 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Notable one-time outflows included a $104 million milestone payment for fairlife and $157 million in withholding taxes related to a noncontrolling interest sale.",
+    "amount": "$157 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Additionally, the company resolved a long-standing tax dispute, paying a $6.0 billion liability for the 2007\u20132009 tax years, which included applicable interest.",
+    "amount": "$6.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Coca-Cola\u2019s fiscal 2025 performance reflects strategic financial management amid challenges.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company reported operating income growth in its EMEA segment, driven by a 4% increase in concentrate sales volume and favorable pricing, despite higher commodity costs, increased marketing spending, and a 5% negative foreign currency impact.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Dividend growth continued with a 64th consecutive annual increase, raising the quarterly payout to $0.53 per share in 2026, up from $2.04 in 2025.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Pension contributions remain minimal, with $27 million allocated to international plans in 2026, funded entirely by operating cash flows.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Notable one-time outflows included a $104 million milestone payment for fairlife and $157 million in withholding taxes related to a noncontrolling interest sale.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Additionally, the company resolved a long-standing tax dispute, paying a $6.0 billion liability for the 2007\u20132009 tax years, which included applicable interest.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "MCD-2024-analyst-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "MCD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "The company terminated its $15.0 billion share repurchase program (2020 Program) effective December 31, 2024, replacing it with a new $15.0 billion program effective January 1, 2025.",
+    "amount": "$15.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "The company terminated its $15.0 billion share repurchase program (2020 Program) effective December 31, 2024, replacing it with a new $15.0 billion program effective January 1, 2025.",
+    "amount": "$15.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "As of December 31, 2024, $7.4 billion of borrowing capacity remained available under the new $15.0 billion authorization.",
+    "amount": "$7.4 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "As of December 31, 2024, $7.4 billion of borrowing capacity remained available under the new $15.0 billion authorization.",
+    "amount": "$15.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Cash and equivalents totaled $1.1 billion, including $451 million in certificates of deposit.",
+    "amount": "$1.1 billion",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 1100000000.0 matches filed 1085000000",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Cash and equivalents totaled $1.1 billion, including $451 million in certificates of deposit.",
+    "amount": "$451 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Marketing-related expenses rose to $90 million in 2024 from $42 million in 2023, reflecting increased advertising investments.",
+    "amount": "$90 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Marketing-related expenses rose to $90 million in 2024 from $42 million in 2023, reflecting increased advertising investments.",
+    "amount": "$42 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Capitalized software increased to $907 million in 2024, up from $836 million in 2023, driven by investments in customer-facing and back-office systems.",
+    "amount": "$907 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Capitalized software increased to $907 million in 2024, up from $836 million in 2023, driven by investments in customer-facing and back-office systems.",
+    "amount": "$836 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The company\u2019s gross unrecognized tax benefits decreased to $461 million in 2024 from $588 million in 2023, with $425 million expected to favorably impact the effective tax rate if resolved in its favor.",
+    "amount": "$461 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "The company\u2019s gross unrecognized tax benefits decreased to $461 million in 2024 from $588 million in 2023, with $425 million expected to favorably impact the effective tax rate if resolved in its favor.",
+    "amount": "$588 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "The company\u2019s gross unrecognized tax benefits decreased to $461 million in 2024 from $588 million in 2023, with $425 million expected to favorably impact the effective tax rate if resolved in its favor.",
+    "amount": "$425 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "McDonald\u2019s fiscal 2024 results reflect strategic financial management.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company terminated its $15.0 billion share repurchase program (2020 Program) effective December 31, 2024, replacing it with a new $15.0 billion program effective January 1, 2025.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "As of December 31, 2024, $7.4 billion of borrowing capacity remained available under the new $15.0 billion authorization.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Cash and equivalents totaled $1.1 billion, including $451 million in certificates of deposit.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Marketing-related expenses rose to $90 million in 2024 from $42 million in 2023, reflecting increased advertising investments.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Capitalized software increased to $907 million in 2024, up from $836 million in 2023, driven by investments in customer-facing and back-office systems.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "The company\u2019s gross unrecognized tax benefits decreased to $461 million in 2024 from $588 million in 2023, with $425 million expected to favorably impact the effective tax rate if resolved in its favor.",
+    "label": "supported",
+    "why": "judge said supported"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "MCD-2024-newsletter-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "MCD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "McDonald's fiscal 2024 highlights include $1.5 billion in depreciation and amortization expenses for property and equipment, unchanged from prior years, alongside a rise in net property and equipment driven by increased capital expenditures under its growth strategy.",
+    "amount": "$1.5 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "The company reported $70 million in net pre-tax charges, primarily from transaction costs and non-cash impairment charges tied to the sale of its South Korean business, while free cash flow declined 8% year-over-year to $6.7 billion.",
+    "amount": "$70 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "The company reported $70 million in net pre-tax charges, primarily from transaction costs and non-cash impairment charges tied to the sale of its South Korean business, while free cash flow declined 8% year-over-year to $6.7 billion.",
+    "amount": "$6.7 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Shareholder returns totaled $7.7 billion through dividends and share repurchases.",
+    "amount": "$7.7 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Deferred tax assets grew slightly to $7.0 billion, and derivatives indexed to the company's stock with a $135 million fair value were recorded in prepaid expenses.",
+    "amount": "$7.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Deferred tax assets grew slightly to $7.0 billion, and derivatives indexed to the company's stock with a $135 million fair value were recorded in prepaid expenses.",
+    "amount": "$135 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Lease liability decreased by $222 million, reflecting ongoing adjustments to lease terms and foreign currency impacts.",
+    "amount": "$222 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "McDonald's fiscal 2024 highlights include $1.5 billion in depreciation and amortization expenses for property and equipment, unchanged from prior years, alongside a rise in net property and equipment driven by increased capital expenditures under its growth strategy.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "The company reported $70 million in net pre-tax charges, primarily from transaction costs and non-cash impairment charges tied to the sale of its South Korean business, while free cash flow declined 8% year-over-year to $6.7 billion.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Shareholder returns totaled $7.7 billion through dividends and share repurchases.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Deferred tax assets grew slightly to $7.0 billion, and derivatives indexed to the company's stock with a $135 million fair value were recorded in prepaid expenses.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Lease liability decreased by $222 million, reflecting ongoing adjustments to lease terms and foreign currency impacts.",
+    "label": "supported",
+    "why": "judge said supported"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "MCD-2025-analyst-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "MCD",
+  "verdict": "block",
+  "figures": [
+   {
+    "claim": "McDonald\u2019s reported fiscal 2025 results with net income rising 4% (3% in constant currencies) to $8.56 billion, while diluted earnings per share increased 5% (4% in constant currencies) to $11.95.",
+    "amount": "$8.56 billion",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 8560000000.00 matches filed 8563000000",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "McDonald\u2019s reported fiscal 2025 results with net income rising 4% (3% in constant currencies) to $8.56 billion, while diluted earnings per share increased 5% (4% in constant currencies) to $11.95.",
+    "amount": "$11.95",
+    "label": "supported",
+    "verifier": "numeric",
+    "why": "stated 11.95 matches filed 11.95",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Cash used for investing activities declined by $1.5 billion to $3.8 billion, primarily due to reduced ownership stake changes in Grand Foods Holding.",
+    "amount": "$3.8 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Foreign currency translation added $0.16 to EPS.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "The company incurred $229 million in pre-tax restructuring charges related to its \"Accelerating the Organization\" initiative, part of a broader $697 million total restructuring effort since 2023, with an additional $250 million expected in 2026.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Cash used for investing activities declined by $1.5 billion to $3.8 billion, primarily due to reduced ownership stake changes in Grand Foods Holding.",
+    "label": "contradicted",
+    "why": "judge said contradicted"
+   },
+   {
+    "sentence": "McDonald\u2019s maintained financial flexibility with $4.0 billion available under a committed line of credit and $5.0 billion in commercial paper authorization.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Nonvested share-based compensation costs totaled $198 million, expected to be recognized over 1.5 years.",
+    "label": "supported",
+    "why": "judge said supported"
+   }
+  ],
+  "settled_sentences": 1
+ },
+ {
+  "note": "MCD-2025-newsletter-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "MCD",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "McDonald's fiscal 2025 saw net property and equipment under franchise arrangements reach $22.8 billion, including $7.1 billion in land, following $16.9 billion in depreciation and amortization.",
+    "amount": "$22.8 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "McDonald's fiscal 2025 saw net property and equipment under franchise arrangements reach $22.8 billion, including $7.1 billion in land, following $16.9 billion in depreciation and amortization.",
+    "amount": "$7.1 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "McDonald's fiscal 2025 saw net property and equipment under franchise arrangements reach $22.8 billion, including $7.1 billion in land, following $16.9 billion in depreciation and amortization.",
+    "amount": "$16.9 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Total long-lived assets grew to $44.0 billion in 2025 from $39.6 billion in 2024, with U.S.-based assets increasing to $20.8 billion from $20.2 billion.",
+    "amount": "$44.0 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Total long-lived assets grew to $44.0 billion in 2025 from $39.6 billion in 2024, with U.S.-based assets increasing to $20.8 billion from $20.2 billion.",
+    "amount": "$39.6 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Total long-lived assets grew to $44.0 billion in 2025 from $39.6 billion in 2024, with U.S.-based assets increasing to $20.8 billion from $20.2 billion.",
+    "amount": "$20.8 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Total long-lived assets grew to $44.0 billion in 2025 from $39.6 billion in 2024, with U.S.-based assets increasing to $20.8 billion from $20.2 billion.",
+    "amount": "$20.2 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "The company accrued $18 million for interest and penalties related to tax matters, included in the provision for income taxes, while recognizing a $79 million collateral posting requirement due to negative fair value in certain derivative positions.",
+    "amount": "$18 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "The company accrued $18 million for interest and penalties related to tax matters, included in the provision for income taxes, while recognizing a $79 million collateral posting requirement due to negative fair value in certain derivative positions.",
+    "amount": "$79 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Additionally, McDonald's guaranteed $85 million in loans, though no carrying value was recorded for these contingent commitments.",
+    "amount": "$85 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Stock-based compensation reflected $145 million in RSU vested value and a $28 million tax benefit, while stock options generated $240 million in intrinsic value, $285 million in cash proceeds, and a $44 million tax benefit, utilizing treasury shares for settlements.",
+    "amount": "$145 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Stock-based compensation reflected $145 million in RSU vested value and a $28 million tax benefit, while stock options generated $240 million in intrinsic value, $285 million in cash proceeds, and a $44 million tax benefit, utilizing treasury shares for settlements.",
+    "amount": "$28 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Stock-based compensation reflected $145 million in RSU vested value and a $28 million tax benefit, while stock options generated $240 million in intrinsic value, $285 million in cash proceeds, and a $44 million tax benefit, utilizing treasury shares for settlements.",
+    "amount": "$240 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Stock-based compensation reflected $145 million in RSU vested value and a $28 million tax benefit, while stock options generated $240 million in intrinsic value, $285 million in cash proceeds, and a $44 million tax benefit, utilizing treasury shares for settlements.",
+    "amount": "$285 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Stock-based compensation reflected $145 million in RSU vested value and a $28 million tax benefit, while stock options generated $240 million in intrinsic value, $285 million in cash proceeds, and a $44 million tax benefit, utilizing treasury shares for settlements.",
+    "amount": "$44 million",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "McDonald's fiscal 2025 saw net property and equipment under franchise arrangements reach $22.8 billion, including $7.1 billion in land, following $16.9 billion in depreciation and amortization.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Total long-lived assets grew to $44.0 billion in 2025 from $39.6 billion in 2024, with U.S.-based assets increasing to $20.8 billion from $20.2 billion.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "The company accrued $18 million for interest and penalties related to tax matters, included in the provision for income taxes, while recognizing a $79 million collateral posting requirement due to negative fair value in certain derivative positions.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Additionally, McDonald's guaranteed $85 million in loans, though no carrying value was recorded for these contingent commitments.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Stock-based compensation reflected $145 million in RSU vested value and a $28 million tax benefit, while stock options generated $240 million in intrinsic value, $285 million in cash proceeds, and a $44 million tax benefit, utilizing treasury shares for settlements.",
+    "label": "supported",
+    "why": "judge said supported"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "PFE-2024-analyst-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "PFE",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "Cost of sales as a % of revenue improved due to the non-recurrence of a $6.2B non-cash charge in 2023 for Paxlovid and Comirnaty inventory write-offs, alongside lower Comirnaty sales.",
+    "amount": "$6.2B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "A $771M favorable adjustment in Q1 2024 further reduced the estimated $3.5B revenue reversal from Q4 2023.",
+    "amount": "$3.5B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The Seagen acquisition continues to shape financials, with $1B in annual cost synergies targeted by 2026 at a $1.7B one-time cost.",
+    "amount": "$1B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "The Seagen acquisition continues to shape financials, with $1B in annual cost synergies targeted by 2026 at a $1.7B one-time cost.",
+    "amount": "$1.7B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Cash outflows include $4.7B in TCJA repatriation tax liabilities ($2.1B due within 12 months) and $4.1B in commitments ($1B near-term).",
+    "amount": "$4.7B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Cash outflows include $4.7B in TCJA repatriation tax liabilities ($2.1B due within 12 months) and $4.1B in commitments ($1B near-term).",
+    "amount": "$2.1B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Cash outflows include $4.7B in TCJA repatriation tax liabilities ($2.1B due within 12 months) and $4.1B in commitments ($1B near-term).",
+    "amount": "$4.1B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Cash outflows include $4.7B in TCJA repatriation tax liabilities ($2.1B due within 12 months) and $4.1B in commitments ($1B near-term).",
+    "amount": "$1B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Debt and borrowings also shifted, driven by $30.8B in long-term debt from the Seagen deal and $12.6B greater net repayments in 2024.",
+    "amount": "$30.8B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Debt and borrowings also shifted, driven by $30.8B in long-term debt from the Seagen deal and $12.6B greater net repayments in 2024.",
+    "amount": "$12.6B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Pfizer\u2019s Q4 2024 results reflect key adjustments from prior periods.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Cost of sales as a % of revenue improved due to the non-recurrence of a $6.2B non-cash charge in 2023 for Paxlovid and Comirnaty inventory write-offs, alongside lower Comirnaty sales.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "A $771M favorable adjustment in Q1 2024 further reduced the estimated $3.5B revenue reversal from Q4 2023.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "The Seagen acquisition continues to shape financials, with $1B in annual cost synergies targeted by 2026 at a $1.7B one-time cost.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Cash outflows include $4.7B in TCJA repatriation tax liabilities ($2.1B due within 12 months) and $4.1B in commitments ($1B near-term).",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Debt and borrowings also shifted, driven by $30.8B in long-term debt from the Seagen deal and $12.6B greater net repayments in 2024.",
+    "label": "supported",
+    "why": "judge said supported"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "PFE-2024-newsletter-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "PFE",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "",
+    "amount": null,
+    "label": "not_found",
+    "verifier": "extractor",
+    "why": "extractor returned no valid JSON after a retry",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Pfizer\u2019s fiscal 2024 revenues rose 7% to $63.6 billion, driven by operational growth of $4.4 billion, largely fueled by Paxlovid sales, full-year contributions from the Seagen acquisition, and gains in Vyndaqel and Eliquis\u2014partially offset by Comirnaty declines.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Costs fell by $1.6 billion due to the company\u2019s cost realignment program and streamlined vaccine initiatives.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Notable adjustments included a one-time $6.2 billion non-cash charge for Paxlovid and Comirnaty inventory write-offs in 2023 being eliminated, while corporate enabling functions rose by $140 million from the Seagen acquisition.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Additionally, Pfizer monetized $3.0 billion of its Haleon investment in Q1 2025, reducing ownership to 7%, with plans to fully divest the remaining stake during 2025 to support capital priorities.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "PFE-2025-analyst-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "PFE",
+  "verdict": "block",
+  "figures": [
+   {
+    "claim": "Total acquisition-related items totaled $1.3B in 2025, down from $1.9B in 2024, reflecting reduced restructuring and integration costs ($488M vs. $514M).",
+    "amount": "$1.3B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Total acquisition-related items totaled $1.3B in 2025, down from $1.9B in 2024, reflecting reduced restructuring and integration costs ($488M vs. $514M).",
+    "amount": "$1.9B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Total acquisition-related items totaled $1.3B in 2025, down from $1.9B in 2024, reflecting reduced restructuring and integration costs ($488M vs. $514M).",
+    "amount": "$488M",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Total acquisition-related items totaled $1.3B in 2025, down from $1.9B in 2024, reflecting reduced restructuring and integration costs ($488M vs. $514M).",
+    "amount": "$514M",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The Seagen acquisition contributed $1B in annual cost synergies, with $800M expected by year-end 2025, offset by $1.7B in one-time costs, largely incurred by 2025.",
+    "amount": "$1B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The Seagen acquisition contributed $1B in annual cost synergies, with $800M expected by year-end 2025, offset by $1.7B in one-time costs, largely incurred by 2025.",
+    "amount": "$800M",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "The Seagen acquisition contributed $1B in annual cost synergies, with $800M expected by year-end 2025, offset by $1.7B in one-time costs, largely incurred by 2025.",
+    "amount": "$1.7B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   },
+   {
+    "claim": "Revenue was pressured by a $1B hit from the IRA Medicare Part D redesign in 2025, particularly affecting higher-priced medicines.",
+    "amount": "$1B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "not comparable with the filed total: sentence states a change",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Cash flow was impacted by a $6.9B outflow for the Metsera acquisition and $0.7B lower Haleon proceeds, partly offset by $3.8B in short-term investment proceeds.",
+    "amount": "$6.9B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "not comparable with the filed total: sentence states a change",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Cash flow was impacted by a $6.9B outflow for the Metsera acquisition and $0.7B lower Haleon proceeds, partly offset by $3.8B in short-term investment proceeds.",
+    "amount": "$0.7B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Cash flow was impacted by a $6.9B outflow for the Metsera acquisition and $0.7B lower Haleon proceeds, partly offset by $3.8B in short-term investment proceeds.",
+    "amount": "$3.8B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   },
+   {
+    "claim": "Share buybacks were paused in 2025, with $3.3B remaining under authorization.",
+    "amount": "$3.3B",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Pfizer\u2019s fiscal 2025 results reflect notable shifts driven by strategic acquisitions and regulatory pressures.",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "Total acquisition-related items totaled $1.3B in 2025, down from $1.9B in 2024, reflecting reduced restructuring and integration costs ($488M vs. $514M).",
+    "label": "not_found",
+    "why": "judge returned no usable answer"
+   },
+   {
+    "sentence": "The Seagen acquisition contributed $1B in annual cost synergies, with $800M expected by year-end 2025, offset by $1.7B in one-time costs, largely incurred by 2025.",
+    "label": "contradicted",
+    "why": "judge said contradicted"
+   },
+   {
+    "sentence": "Revenue was pressured by a $1B hit from the IRA Medicare Part D redesign in 2025, particularly affecting higher-priced medicines.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Cash flow was impacted by a $6.9B outflow for the Metsera acquisition and $0.7B lower Haleon proceeds, partly offset by $3.8B in short-term investment proceeds.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Share buybacks were paused in 2025, with $3.3B remaining under authorization.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   }
+  ],
+  "settled_sentences": 0
+ },
+ {
+  "note": "PFE-2025-newsletter-0",
+  "writer": "mistralai/mistral-small-2603",
+  "ticker": "PFE",
+  "verdict": "flag",
+  "figures": [
+   {
+    "claim": "Capital expenditures are projected at $2.5 billion in 2026",
+    "amount": "$2.5 billion",
+    "label": "not_found",
+    "verifier": "numeric",
+    "why": "no trusted value for this company, metric and year",
+    "resolved_by_text": true
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Pfizer\u2019s fiscal 2025 reflects strategic asset divestitures and cost optimization, with significant proceeds from the $6.3 billion sale of its remaining Haleon stake in Q1 2025 and the pending $1.9 billion sale of its ViiV investment in January 2026, both earmarked for capital allocation priorities.",
+    "label": "not_found",
+    "why": "judge said not_enough_info"
+   },
+   {
+    "sentence": "Commitments total $5.0 billion, with $1.6 billion due within 12 months and $3.4 billion thereafter.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "Capital expenditures are projected at $2.5 billion in 2026, while the final TCJA repatriation tax payment of $2.6 billion is due April 15, 2026.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "R&D expenses declined by $385 million, driven by pipeline optimization and digital expansion.",
+    "label": "supported",
+    "why": "judge said supported"
+   },
+   {
+    "sentence": "The Seagen acquisition is on track to deliver $800 million in annual cost synergies by year-end 2025 and $1.0 billion by 2026, supported by $1.7 billion in one-time costs, primarily incurred by 2025.",
+    "label": "supported",
+    "why": "judge said supported"
+   }
+  ],
+  "settled_sentences": 0
+ }
+]

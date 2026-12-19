@@ -1,0 +1,29 @@
+{
+  "split": "test",
+  "source_sha256": "a8cf7ee0a46d305fd38d8ea12226194a8cc0d989cff8445c52dce18fed228c91",
+  "paraphrase_model": "deepseek/deepseek-v4-flash",
+  "equivalence_checker_model": "anthropic/claude-haiku-5.5",
+  "claims_in": 636,
+  "claims_kept": 539,
+  "kept_by_label": {
+    "supported": 256,
+    "contradicted": 34,
+    "unsupported": 249
+  },
+  "dropped_by_label": {
+    "supported": 44,
+    "unsupported": 51,
+    "contradicted": 2
+  },
+  "dropped_reasons": {
+    "the direction of change must stay the same": 53,
+    "the numbers changed; keep every number exactly": 30,
+    "negation changed; keep every 'no', 'not' and 'without'": 9,
+    "must be exactly one sentence ending in a full stop": 2,
+    "too close to the original; use clearly different wording": 2,
+    "meaning changed: Sentence A says 'company-operated' and 'are leased'; Sentence B says 'company-owned' and 'were under lease agreements', changing the ownersh": 1
+  },
+  "mean_word_similarity_to_original": 0.556,
+  "estimated_cost_usd": 0.0549,
+  "sha256": "9d4ede1cd30151a15da56c915d27b98bb286c58a928ffdb575f1fed7d738fa1c"
+}

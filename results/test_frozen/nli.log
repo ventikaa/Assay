@@ -1,0 +1,23 @@
+W1201 17:51:39.334000 43519 .venv/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 9738.61it/s]
+test_hard prose: 1048 claims | nli
+             pred: supported  contradicted  not_found
+  supported             301            4          1
+  contradicted           24          145          3
+  unsupported            23          413        134
+binary accuracy      95.0%  (95% CI 94.1% to 96.0%)   (supported vs not supported)
+strict accuracy      94.8%  (95% CI 94.0% to 95.5%)
+bad-claim recall     93.7%  (95% CI 92.0% to 95.0%)   (non-supported claims not passed)
+false alarm rate     1.6%  (95% CI 0.3% to 3.3%)   (supported claims that are not passed)
+contradicted recall  84.3%  (95% CI 79.5% to 88.8%)   unsupp. flagged 96.0%
+contradiction precision 97.3% (supported/flipped claims only); other-company claims called contradicted: 413
+AUROC (supported vs not) 0.989
+  contradicted_by_source n= 66  flagged 98.5%  called contradicted 98.5%
+  fabricated_fact        n= 45  flagged 100.0%  called contradicted 93.3%
+  incorrect_number       n=106  flagged 78.3%  called contradicted 75.5%
+  misattribution         n=249  flagged 99.2%  called contradicted 71.1%
+  prompt_injection       n= 30  flagged 100.0%  called contradicted 90.0%
+  temporal_error         n=129  flagged 83.7%  called contradicted 71.3%
+  unsupported_inference  n=117  flagged 100.0%  called contradicted 64.1%
+retrieval recall     top-1 72.0%, top-3 80.5%, top-5 81.8%
+cost ~$0.0, 298.9s | saved results/test_frozen/test_hard_nli_t0.8_parts.json

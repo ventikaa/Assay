@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assay labelling</title>
+<style>
+  :root { --bg:#fbfaf7; --fg:#1c1b19; --muted:#66625a; --card:#fff; --line:#e3dfd6; --accent:#2f5d50; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151513; --fg:#ece9e2; --muted:#a29d92; --card:#1e1e1b; --line:#33322d; --accent:#8fc3b0; }
+  }
+  body { margin:0; padding:24px 16px 80px; background:var(--bg); color:var(--fg);
+         font:18px/1.55 system-ui, sans-serif; }
+  main { max-width:760px; margin:0 auto; }
+  h1 { font-size:23px; line-height:1.3; margin:0 0 8px; }
+  .muted { color:var(--muted); font-size:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin:12px 0; }
+  .sentence { font-size:23px; line-height:1.45; }
+  button { font:inherit; padding:9px 14px; margin:0 6px 8px 0; border-radius:8px; cursor:pointer;
+           border:1px solid var(--line); background:var(--card); color:var(--fg); }
+  button[aria-pressed="true"] { border-color:var(--accent); box-shadow:0 0 0 2px var(--accent); }
+  input { font:inherit; width:100%; box-sizing:border-box; padding:8px; border-radius:8px;
+          border:1px solid var(--line); background:var(--card); color:var(--fg); }
+  .passages { white-space:pre-wrap; font-size:14px; max-height:420px; overflow:auto; }
+  mark { background:#f3dd8a; color:#1c1b19; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Is this sentence backed by the filing?</h1>
+  <p class="muted">
+    Judge against the passages below, which are all the writer was given (figures are highlighted).
+    <b>1 Supported</b>: everything it says is there, including any cause it gives.
+    <b>2 Conflicts</b>: the passages say otherwise (wrong number, direction or year).
+    <b>3 Not in filing</b>: you cannot find it, or it adds a conclusion they never state.
+    <b>4 Unsure</b>.
+  </p>
+  <p class="muted" id="progress">Loading…</p>
+  <div class="card">
+    <div class="muted" id="who"></div>
+    <p class="sentence" id="sentence"></p>
+    <div id="buttons"></div>
+    <input id="comment" placeholder="Optional note: why? (typed before choosing)">
+  </div>
+  <button id="back">← Back</button><button id="next">Next →</button><button id="open">Jump to first unlabelled</button>
+  <details class="card"><summary>The whole note, for context</summary><p id="whole"></p></details>
+  <div class="card"><div class="muted">Passages the writer was given</div><div class="passages" id="passages"></div></div>
+</main>
+<script>
+const CHOICES = [["supported","1 Supported"],["conflicts","2 Conflicts"],["not_in_filing","3 Not in filing"],["unsure","4 Unsure"]];
+let items = [], labels = {}, at = 0;
+const el = id => document.getElementById(id);
+
+function highlight(node, text, sentence) {
+  const figures = [...new Set(sentence.match(/\d[\d,.]*\d|\d/g) || [])].filter(f => f.length > 1);
+  node.textContent = "";
+  if (!figures.length) { node.textContent = text; return; }
+  const escaped = figures.map(f => f.replace(/[.]/g, "\\."));
+  text.split(new RegExp("(" + escaped.join("|") + ")")).forEach((part, i) => {
+    const child = i % 2 ? document.createElement("mark") : document.createTextNode("");
+    child.textContent = part;
+    node.appendChild(child);
+  });
+}
+
+function show() {
+  const item = items[at], saved = labels[item.id] || {};
+  const done = Object.keys(labels).length;
+  el("progress").textContent = `Sentence ${at + 1} of ${items.length} · ${done} labelled`;
+  el("who").textContent = `${item.id} · ${item.company} · the writer was asked about "fiscal ${item.asked_year}"; trust the years written in the passages`;
+  el("sentence").textContent = item.sentence;
+  el("whole").textContent = item.whole_note;
+  highlight(el("passages"), item.passages, item.sentence);
+  el("comment").value = saved.comment || "";
+  el("buttons").textContent = "";
+  for (const [value, name] of CHOICES) {
+    const button = document.createElement("button");
+    button.textContent = name;
+    button.setAttribute("aria-pressed", String(saved.label === value));
+    button.onclick = () => choose(value);
+    el("buttons").appendChild(button);
+  }
+}
+
+async function choose(label) {
+  const item = items[at], comment = el("comment").value;
+  const response = await fetch("/label", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ id: item.id, label, comment }) });
+  if (!response.ok) { el("progress").textContent = "NOT SAVED. Is the server still running?"; return; }
+  labels[item.id] = { label, comment };
+  at = Math.min(at + 1, items.length - 1);
+  show();
+}
+
+const firstOpen = () => Math.max(0, items.findIndex(i => !labels[i.id]));
+el("back").onclick = () => { at = Math.max(0, at - 1); show(); };
+el("next").onclick = () => { at = Math.min(items.length - 1, at + 1); show(); };
+el("open").onclick = () => { at = firstOpen(); show(); };
+document.addEventListener("keydown", e => {
+  if (e.target === el("comment") || e.metaKey || e.ctrlKey) return;
+  if ("1234".includes(e.key)) choose(CHOICES[Number(e.key) - 1][0]);
+});
+fetch("/items").then(r => r.json()).then(d => { items = d.items; labels = d.labels; at = firstOpen(); show(); });
+</script>
+</body>
+</html>

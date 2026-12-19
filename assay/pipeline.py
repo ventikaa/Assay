@@ -14,6 +14,9 @@ from assay.core.interfaces import EvidenceSource, Policy, Verifier
 from assay.core.types import Claim, Finding, FindingLabel, Verdict
 from assay.extract.extractor import Extractor
 from assay.verify.consistency import ConsistencyChecker
+from assay.verify.scope import TOTAL, ScopeCheck
+
+NO_CLAIMS = "no checkable claims found"
 
 
 @dataclass
@@ -35,8 +38,10 @@ class Pipeline:
         verifier: Verifier,
         policy: Policy,
         consistency: ConsistencyChecker | None = None,
+        scope: ScopeCheck | None = None,
     ) -> None:
         self.consistency = consistency
+        self.scope = scope
         self.extractor = extractor
         self.source = source
         self.verifier = verifier
@@ -48,11 +53,11 @@ class Pipeline:
         for claim in extraction.claims:
             findings.append(self.verifier.verify(claim, self.source.retrieve(claim)))
         if self.consistency is not None:
-            findings.extend(self.consistency.check(extraction.claims))
+            findings.extend(self._consistency(extraction.claims))
         for issue in extraction.issues:
             findings.append(_unchecked("extractor", output_id, issue))
         if not extraction.claims and not extraction.issues:
-            findings.append(_unchecked("extractor", output_id, "no checkable claims found"))
+            findings.append(_unchecked("extractor", output_id, NO_CLAIMS))
         return Report(
             output_id=output_id,
             claims=extraction.claims,
@@ -62,6 +67,16 @@ class Pipeline:
             input_tokens=extraction.input_tokens,
             output_tokens=extraction.output_tokens,
         )
+
+    def _consistency(self, claims: list[Claim]) -> list[Finding]:
+        """Only company-wide totals can contradict each other (a segment is not a total)."""
+        assert self.consistency is not None
+        found = self.consistency.check(claims)
+        if self.scope is None or not found:
+            return found
+        flagged = {f.claim_id for f in found}
+        not_totals = {c.id for c in claims if c.id in flagged and self.scope.kind(c) != TOTAL}
+        return self.consistency.check([c for c in claims if c.id not in not_totals])
 
 
 def _unchecked(verifier: str, output_id: str, reason: str) -> Finding:

@@ -84,3 +84,15 @@ The strict judge flags ~3.6% of genuine claims on dev (faithful paraphrases). Th
 ## Real-output notes are closed-book (experiment 0010)
 All three writer families were asked from memory, so nearly every note is wrong and gets blocked. That shows
 catch rate on fabrication, not false-alarm rate on correct writing. A writer given the filing is still to do.
+
+## Realistic grounded writing breaks the checker (experiment 0012)
+On notes written from filing excerpts, about 40 of 43 numeric contradictions look false (segments, changes,
+parts, definitions), and the local gate blocks most prose the judge accepts. Do not quote the synthetic false
+contradiction or false alarm rates without this.
+
+## Found on fresh companies (0013)
+- Fiscal-year naming is read from each company's filings (0015). Not yet tested on an unseen company that names
+  years this way.
+- A comparison ("$14.91 from $15.11") gives both figures the same year, so the earlier one is called wrong.
+- The extractor sometimes returns no readable answer (21 of 200 paragraphs); the paragraph is flagged.
+- Filings without numbered headings in the body get approximate section labels, from section titles.

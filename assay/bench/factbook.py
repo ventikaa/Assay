@@ -17,6 +17,7 @@ Resolution steps for one company and one metric:
 
 from __future__ import annotations
 
+from collections import Counter
 from dataclasses import dataclass
 from decimal import Decimal
 from enum import StrEnum
@@ -63,6 +64,29 @@ def annual_periods(store: FactStore, cik: str) -> list[tuple[str, str]]:
     return sorted((start, end) for end, start in seen.items())
 
 
+def naming_offset(store: FactStore, cik: str) -> int:
+    """How far the company's own year names sit from the end-date convention.
+
+    Each annual report states which fiscal year it covers (the `fy` of its newest
+    full-year facts). Home Depot calls the year ending February 2026 "fiscal 2025",
+    so its offset is -1; most companies are 0. One filing can be mistagged, so the
+    most common answer across all of them wins, and only a one-year shift is believed.
+    """
+    newest: dict[str, tuple[str, int]] = {}  # filing -> (latest year-end, fy it claims)
+    for concept in ANCHOR_CONCEPTS:
+        for f in store.lookup(cik, concept, "USD"):
+            if f.form != "10-K" or f.fp != "FY" or f.fy is None or f.accn is None:
+                continue
+            if f.start and is_annual_length(f.duration_days):
+                if f.accn not in newest or f.end > newest[f.accn][0]:
+                    newest[f.accn] = (f.end, f.fy)
+    offsets = Counter(fy - fiscal_year_label(end) for end, fy in newest.values())
+    if not offsets:
+        return 0
+    offset, votes = offsets.most_common(1)[0]
+    return offset if abs(offset) == 1 and votes * 2 > len(newest) else 0
+
+
 def _latest_by_period(facts: list[Fact], metric: Metric, start: str, end: str) -> list[Fact]:
     annual = [f for f in facts if f.form in ANNUAL_REPORT_FORMS]
     if metric.kind == "duration":
@@ -82,9 +106,10 @@ def resolve_metric(
         periods = periods[-last_n_years:]
     by_concept = {c: store.lookup(cik, c, metric.unit) for c in metric.concepts}
     results: list[YearFact] = []
+    offset = naming_offset(store, cik)
 
     for start, end in periods:
-        label = fiscal_year_label(end)
+        label = fiscal_year_label(end) + offset
         found: list[tuple[str, list[Fact]]] = []
         for concept in metric.concepts:
             matches = _latest_by_period(by_concept[concept], metric, start, end)

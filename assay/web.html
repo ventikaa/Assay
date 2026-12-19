@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Assay</title>
+<style>
+  :root { --bg:#fbfaf7; --ink:#1d211d; --soft:#5f665f; --line:#e2e0d8; --card:#fff;
+          --ok:#2f7d4f; --no:#b3261e; --unk:#9a6700; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141714; --ink:#e9ece6; --soft:#a4aca2;
+          --line:#2e342e; --card:#1c211c; --ok:#6fcf97; --no:#ff8a80; --unk:#e8b34b; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 system-ui,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { margin:0 0 4px; font-size:28px; } p.sub { margin:0 0 20px; color:var(--soft); }
+  textarea, select, button { font:inherit; color:inherit; background:var(--card);
+          border:1px solid var(--line); border-radius:8px; padding:10px 12px; }
+  textarea { width:100%; box-sizing:border-box; min-height:170px; resize:vertical; }
+  .bar { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; }
+  button { cursor:pointer; font-weight:600; } button:disabled { opacity:.5; cursor:wait; }
+  #verdict { margin:24px 0 8px; font-size:22px; font-weight:700; }
+  .row { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--c);
+          border-radius:8px; padding:12px 14px; margin:10px 0; }
+  .tag { color:var(--c); font-weight:700; font-size:13px; }
+  .why, details { color:var(--soft); font-size:14px; }
+  .supported { --c:var(--ok); } .contradicted { --c:var(--no); } .not_found { --c:var(--unk); }
+</style>
+<main>
+  <h1>Assay</h1>
+  <p class="sub">Paste an AI-written note about one company's annual report. Each figure and sentence
+  is checked against the filing. A research prototype: it can be wrong in both directions.</p>
+  <textarea id="text" placeholder="Paste a paragraph..." maxlength="4000"></textarea>
+  <div class="bar">
+    <select id="company" aria-label="Company"></select>
+    <select id="year" aria-label="Fiscal year"></select>
+    <button id="go">Check</button>
+  </div>
+  <div id="verdict" role="status"></div>
+  <div id="rows"></div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const NAMES = { supported: "Backed by the filing", contradicted: "Conflicts with the filing",
+                not_found: "Could not verify" };
+const VERDICTS = { pass: "PASS: everything was backed", flag: "FLAG: a person should look",
+                   block: "BLOCK: something conflicts with the filing" };
+let companies = {};
+function el(tag, text, cls) { const e = document.createElement(tag); e.textContent = text;
+  if (cls) e.className = cls; return e; }
+function years() { $("year").replaceChildren(...(companies[$("company").value] || [])
+  .map(y => el("option", y))); }
+fetch("/companies").then(r => r.json()).then(c => { companies = c;
+  $("company").replaceChildren(...Object.keys(c).map(n => el("option", n))); years(); });
+$("company").onchange = years;
+$("go").onclick = async () => {
+  $("go").disabled = true; $("rows").replaceChildren(); $("verdict").textContent = "Checking...";
+  try {
+    const r = await fetch("/check", { method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({ text: $("text").value, company: $("company").value,
+                             year: Number($("year").value) }) });
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error);
+    $("verdict").textContent = VERDICTS[d.decision];
+    for (const row of d.rows) {
+      const box = el("div", "", "row " + row.label);
+      box.append(el("div", NAMES[row.label] || row.label, "tag"), el("div", row.text),
+        el("div", (row.focus ? row.focus + ": " : "") + row.why, "why"));
+      if (row.evidence) { const x = document.createElement("details");
+        x.append(el("summary", "Filing passage"), el("p", row.evidence)); box.append(x); }
+      $("rows").append(box);
+    }
+    $("rows").append(el("p", "Audit log entry " + d.audit, "why"));
+  } catch (e) { $("verdict").textContent = e.message; }
+  $("go").disabled = false;
+};
+</script>
+</html>

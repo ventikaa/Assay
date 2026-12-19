@@ -31,7 +31,9 @@ def load_filings(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Generate prose claims")
-    parser.add_argument("--split", required=True, choices=["dev", "calibration", "test", "stress"])
+    parser.add_argument(
+        "--split", required=True, choices=["dev", "calibration", "test", "stress", "fresh"]
+    )
     parser.add_argument("--per-class", type=int, default=30)
     parser.add_argument("--seed", type=int, default=7)
     parser.add_argument("--corpus-dir", type=Path, default=Path("data/corpus"))

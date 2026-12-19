@@ -1,0 +1,17 @@
+
+test: 200 outputs, 838 claims, 154 incorrect | model anthropic/claude-haiku-5.5
+extraction  span recall 99.9%  (95% CI 99.6% to 100.0%)
+            metric 100.0%, year 99.9%, company 100.0%, value 100.0%
+detection   recall 98.7%  (95% CI 97.4% to 100.0%)
+            precision 100.0%  (95% CI 100.0% to 100.0%)
+            false contradiction rate 0.0%  (95% CI 0.0% to 0.0%)
+            diagnosis accuracy 100.0%
+            entity_swap     n= 26 recall 100.0%
+            number_perturb  n= 45 recall 97.8%
+            period_shift    n= 17 recall 100.0%
+            scale_error     n= 30 recall 100.0%
+            self_contradict n= 36 recall 97.2%
+outputs     bad caught (flag or block) 100.0%  (95% CI 100.0% to 100.0%); blocked 99.2%
+            clean falsely flagged 0.0%  (95% CI 0.0% to 0.0%); falsely blocked 0.0%
+cost        ~$0.1013 for 200 calls, 177.0s, 0 extraction issues
+saved results/test_frozen/test_anthropic_claude-haiku-5.5_200.json

@@ -1,50 +1,36 @@
 # Assay
 
-Claim-level verification for AI agent output. Give it a paragraph an AI agent wrote about a
-company; it checks each claim against the company's SEC filings and returns one decision:
+**Claim-level verification for AI-written company summaries.** Give it a paragraph about a company. It checks each claim against that company's SEC filings and returns one decision.
 
 | Decision | Meaning |
 |---|---|
-| **PASS** | every claim was checked and backed |
-| **FLAG** | something could not be backed, so a person should look |
-| **BLOCK** | something is contradicted by the filings, or by the paragraph itself |
+| `PASS` | every claim was checked and backed |
+| `FLAG` | something could not be backed, so a person should look |
+| `BLOCK` | the filings, or the paragraph itself, contradict something |
 
-The worst claim decides. Every decision is written to a tamper-evident log.
+The worst claim decides. Nothing is averaged.
 
 ## How it works
-
 ```
-paragraph --+--> dollar figures --> extract (a model copies, code does the arithmetic)
-            |                       compare with the value filed with the SEC (exact, rounding-aware)
-            |                       check the paragraph does not contradict itself
-            |
-            +--> every other sentence --> retrieve passages from the company's filing
-                                          local NLI model scores support (free)
-                                          score below the threshold --> not backed (FLAG)
-                                          otherwise a judge confirms, part by part
-            --> decision (PASS / FLAG / BLOCK) --> hash-chained audit log
+paragraph ─┬─ dollar figures ─► model copies the amount, code does the arithmetic ─► compare with filed value
+           └─ other sentences ─► retrieve filing passages ─► local NLI model ─► LLM judge ─► finding
+                                                   findings ─► policy ─► hash-chained audit log
 ```
-
-Ideas that matter:
-- **Numbers are checked by code, not by a model.** A model only copies the amount as written.
+- **Code checks numbers, not a model.**
 - **"Could not check" is never "contradicted".** Missing evidence flags; it does not block.
-- **The threshold is calibrated, not guessed**: conformal risk control on held-out companies
-  caps how often a wrong claim is passed, and the evaluation says where that promise breaks.
-- **Fail closed everywhere**: a malformed answer, an unreadable claim or a missing filing
-  becomes a FLAG, never a PASS.
+- **The threshold is calibrated** with conformal risk control on held-out companies.
+- **It fails closed.** An unreadable claim or missing filing becomes `FLAG`.
 
-## Status: research prototype
+## Results
+| Run | Wrong claims caught | Correct claims flagged |
+|---|---|---|
+| Frozen test, 5 unseen companies: numbers | 98.7% of 154 | 0% of clean outputs |
+| Frozen test: text | 100% of 697 (none passed) | 7.5% |
+| Fresh companies: text | 99.7% of 715 | 3.9% of 284 |
+| Fresh companies: numbers | 85.2% of 162 (**target was 90%**) | 7.2% of clean paragraphs |
+| Plain "is this supported?" prompt, same text claims | 92.0% | 10.6% |
 
-It is a measured prototype on 16 large US companies, not a product. Read `docs/LIMITATIONS.md`
-before quoting any number: scores on my synthetic benchmarks (95 to 99%) fell to 77 to 86% on
-outside data, and the settings are domain-specific.
-
-## Where to read next
-- `PLAN.md`: the original technical plan and a glossary of the ideas used
-- `docs/experiments/`: every result, with what it does and does not show
-- `docs/decisions/`: why the companies, splits and models were chosen
-- `docs/progress/`: a walkthrough of what was built and why, with questions to test understanding
-- `docs/LIMITATIONS.md`, `docs/DATA_NOTES.md`, `docs/LICENSES.md`
+**These are generated benchmarks, and real writing is much harder.** On 40 model-written notes, the version tested blocked 26, flagged 14 and passed none, mostly from false alarms on segment figures and year-over-year changes. Scores on outside datasets fell to 77–86%. Treat this as a research prototype.
 
 ## Run it
 
@@ -65,5 +51,8 @@ python -m assay.bench.generate_prose_hard --split dev        # prose benchmark
 python -m assay.eval.report_hard results/prose_hard          # per-class results table
 python -m assay.core.audit path/to/audit.jsonl               # verify an audit log
 ```
+
+## Read more
+`docs/experiments/` (every result), `docs/decisions/`, `docs/LIMITATIONS.md`.
 
 Personal research project. Public data only.

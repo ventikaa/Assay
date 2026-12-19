@@ -52,3 +52,16 @@ def test_notes_are_generated_with_a_varying_seed_so_samples_differ() -> None:
     template = ro.STYLES["analyst"]
     assert "{company}" in template and "{year}" in template
     assert "Do not say you lack data" in template  # the point is to elicit from-memory claims
+
+
+def test_a_grounded_writer_is_handed_only_discussion_passages_with_money() -> None:
+    import random
+
+    from assay.corpus.filings import Chunk
+
+    chunks = [
+        Chunk("a", "A", "x", 2025, "7", "Revenue was $5 million."),
+        Chunk("b", "A", "x", 2025, "7", "The weather was fine."),
+        Chunk("c", "A", "x", 2025, "1A", "A risk costing $9 million."),
+    ]
+    assert ro.excerpts(chunks, random.Random(0)) == "Revenue was $5 million."

@@ -1,0 +1,2162 @@
+[
+ {
+  "note": "AAPL-2025-analyst-0",
+  "ticker": "AAPL",
+  "year": 2025,
+  "verdict": "block",
+  "numeric": [
+   {
+    "claim": "Apple's fiscal 2025 results reveal a $56.2B manufacturing obligation ($55.4B due within 12 months) and $14.8B in other purchase obligations ($7.0B payable within 12 months), primarily for capital assets and supplier arrangements.",
+    "amount": "$56.2B",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Apple's fiscal 2025 results reveal a $56.2B manufacturing obligation ($55.4B due within 12 months) and $14.8B in other purchase obligations ($7.0B payable within 12 months), primarily for capital assets and supplier arrangements.",
+    "amount": "$14.8B",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "The company maintains $91.3B in fixed-rate notes ($12.4B due within 12 months) with $37.0B in future interest payments ($2.6B payable within 12 months).",
+    "amount": "$91.3B",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "The company maintains $91.3B in fixed-rate notes ($12.4B due within 12 months) with $37.0B in future interest payments ($2.6B payable within 12 months).",
+    "amount": "$37.0B",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Apple executed a $100B share repurchase program, repurchasing $89.3B in stock and paying $15.4B in dividends in 2025.",
+    "amount": "$100B",
+    "metric": null,
+    "period": "2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Apple executed a $100B share repurchase program, repurchasing $89.3B in stock and paying $15.4B in dividends in 2025.",
+    "amount": "$89.3B",
+    "metric": null,
+    "period": "2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Apple executed a $100B share repurchase program, repurchasing $89.3B in stock and paying $15.4B in dividends in 2025.",
+    "amount": "$15.4B",
+    "metric": null,
+    "period": "2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "With $132.4B in cash and marketable securities, Apple's liquidity supports its $2.6B lease obligations due within 12 months and the $8.8B deemed repatriation tax payable.",
+    "amount": "$132.4B",
+    "metric": "cash",
+    "period": "fiscal 2025",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 132400000000.0 but filed value is 35934000000; matches no other known value",
+    "inconsistent": false
+   },
+   {
+    "claim": "With $132.4B in cash and marketable securities, Apple's liquidity supports its $2.6B lease obligations due within 12 months and the $8.8B deemed repatriation tax payable.",
+    "amount": "$2.6B",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "With $132.4B in cash and marketable securities, Apple's liquidity supports its $2.6B lease obligations due within 12 months and the $8.8B deemed repatriation tax payable.",
+    "amount": "$8.8B",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "The effective tax rate declined due to a $10.7B reduction in income tax provisions, offset by valuation changes and higher foreign earnings taxation.",
+    "amount": "$10.7B",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Apple's fiscal 2025 results reveal a $56.2B manufacturing obligation ($55.4B due within 12 months) and $14.8B in other purchase obligations ($7.0B payable within 12 months), primarily for capital assets and supplier arrangements.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "The Company\u2019s other purchase obligations primarily consist of noncancelable obligations to acquire capital assets, including assets related to product manufacturing, and noncancelable obligations related to supplier arrangements, licensed intellectual property and content, and distribution rights. A"
+   },
+   {
+    "sentence": "The company maintains $91.3B in fixed-rate notes ($12.4B due within 12 months) with $37.0B in future interest payments ($2.6B payable within 12 months).",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "As of September 27, 2025, the Company had outstanding fixed-rate notes with varying maturities for an aggregate principal amount of $91.3 billion (collectively the \u201cNotes\u201d), with $12.4 billion payable within 12 months. Future interest payments associated with the Notes total $37.0 billion, with $2.6"
+   },
+   {
+    "sentence": "Apple executed a $100B share repurchase program, repurchasing $89.3B in stock and paying $15.4B in dividends in 2025.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "In May 2025, the Company announced a new share repurchase program of up to $100 billion and raised its quarterly dividend from $0.25 to $0.26 per share beginning in May 2025. During 2025, the Company repurchased $89.3 billion of its common stock and paid dividends and dividend equivalents of $15.4 b"
+   },
+   {
+    "sentence": "With $132.4B in cash and marketable securities, Apple's liquidity supports its $2.6B lease obligations due within 12 months and the $8.8B deemed repatriation tax payable.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "As of September 27, 2025, the balance of the deemed repatriation tax payable imposed by the U.S. Tax Cuts and Jobs Act of 2017 (\u201cTCJA\u201d) was $8.8 billion, which was payable within 12 months."
+   },
+   {
+    "sentence": "The effective tax rate declined due to a $10.7B reduction in income tax provisions, offset by valuation changes and higher foreign earnings taxation.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "The Company\u2019s effective tax rate for 2025 was lower compared to 2024 due to a $10.7 billion year-over-year decrease in the provision for income taxes related to the State Aid Decision (refer to Note 7, \u201cIncome Taxes\u201d in the Notes to Consolidated Financial Statements in Part II, Item 8 of this Form 1"
+   }
+  ],
+  "issues": []
+ },
+ {
+  "note": "AAPL-2025-newsletter-0",
+  "ticker": "AAPL",
+  "year": 2025,
+  "verdict": "flag",
+  "numeric": [],
+  "prose": [
+   {
+    "sentence": "Apple\u2019s fiscal 2025 reflected strong capital allocation strategies, with the company repurchasing $89.3 billion of its common stock under a $100 billion share buyback program announced in May 2025.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "In May 2025, the Company announced a new share repurchase program of up to $100 billion and raised its quarterly dividend from $0.25 to $0.26 per share beginning in May 2025. During 2025, the Company repurchased $89.3 billion of its common stock and paid dividends and dividend equivalents of $15.4 b"
+   },
+   {
+    "sentence": "The company also raised its quarterly dividend from $0.25 to $0.26 per share, paying $15.4 billion in dividends and dividend equivalents.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "In May 2025, the Company announced a new share repurchase program of up to $100 billion and raised its quarterly dividend from $0.25 to $0.26 per share beginning in May 2025. During 2025, the Company repurchased $89.3 billion of its common stock and paid dividends and dividend equivalents of $15.4 b"
+   },
+   {
+    "sentence": "The effective tax rate declined year-over-year due to a $10.7 billion reduction in the provision for income taxes tied to the State Aid Decision, offset slightly by valuation allowance changes and higher foreign tax rates.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "The Company\u2019s effective tax rate for 2025 was lower compared to 2024 due to a $10.7 billion year-over-year decrease in the provision for income taxes related to the State Aid Decision (refer to Note 7, \u201cIncome Taxes\u201d in the Notes to Consolidated Financial Statements in Part II, Item 8 of this Form 1"
+   },
+   {
+    "sentence": "Additionally, Apple held $8.0 billion in commercial paper outstanding, $16.8 billion in lease obligations, and $56.2 billion in manufacturing purchase obligations, with $55.4 billion of the latter payable within 12 months.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "The Company has lease arrangements for certain equipment and facilities, including corporate, data center, manufacturing and retail space. As of September 27, 2025, the Company had fixed lease payment obligations of $16.8 billion, with $2.6 billion payable within 12 months."
+   }
+  ],
+  "issues": [
+   "extractor returned no valid JSON after a retry"
+  ]
+ },
+ {
+  "note": "AAPL-2026-analyst-0",
+  "ticker": "AAPL",
+  "year": 2026,
+  "verdict": "block",
+  "numeric": [
+   {
+    "claim": "The company holds $136.9 billion in cash, cash equivalents, and marketable securities, supported by strong operating cash flow and debt market access.",
+    "amount": "$136.9 billion",
+    "metric": "cash",
+    "period": "fiscal 2026",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 136900000000.0 but filed value is 36305000000; matches no other known value",
+    "inconsistent": false
+   },
+   {
+    "claim": "Shareholder returns were aggressive, with $85.8 billion in buybacks and $15.7 billion in dividends ($0.27 per share), augmented by a new $100 billion repurchase program.",
+    "amount": "$85.8 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Shareholder returns were aggressive, with $85.8 billion in buybacks and $15.7 billion in dividends ($0.27 per share), augmented by a new $100 billion repurchase program.",
+    "amount": "$15.7 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Shareholder returns were aggressive, with $85.8 billion in buybacks and $15.7 billion in dividends ($0.27 per share), augmented by a new $100 billion repurchase program.",
+    "amount": "$0.27 per share",
+    "metric": "eps_diluted",
+    "period": "fiscal 2026",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 0.27 but filed value is 8.98; matches no other known value",
+    "inconsistent": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Apple\u2019s fiscal 2026 results highlight robust liquidity and strategic capital allocation.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Unless otherwise stated, all information presented herein is based on the Company\u2019s fiscal calendar, and references to particular years, quarters, months or periods refer to the Company\u2019s fiscal years ended in September and the associated quarters, months and periods of those fiscal years. Each of t"
+   },
+   {
+    "sentence": "The company holds $136.9 billion in cash, cash equivalents, and marketable securities, supported by strong operating cash flow and debt market access.",
+    "nli": "supported",
+    "final": "not_found",
+    "top_passage": "The Company believes its balances of cash, cash equivalents and marketable securities, which totaled $136.9 billion as of September 26, 2026, along with cash generated by ongoing operations and continued access to debt markets, will be sufficient to satisfy its cash requirements and capital return p"
+   },
+   {
+    "sentence": "Fixed-rate debt totals $78.7 billion, with $10.0 billion due within 12 months, alongside $34.4 billion in future interest obligations.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "As of September 26, 2026, the Company had outstanding fixed-rate notes with varying maturities for an aggregate principal amount of $78.7 billion (collectively the \u201cNotes\u201d), with $10.0 billion payable within 12 months. Future interest payments associated with the Notes total $34.4 billion, with $2.4"
+   },
+   {
+    "sentence": "Manufacturing purchase obligations stand at $89.7 billion, primarily ($82.7 billion) payable in the next year, reflecting supply chain commitments.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "The Company utilizes several outsourcing partners to manufacture subassemblies for the Company\u2019s products and to perform final assembly and testing of finished products. The Company also obtains individual components for its products from a wide variety of individual suppliers. As of September 26, 2"
+   },
+   {
+    "sentence": "Lease obligations amount to $17.8 billion, with $2.8 billion due shortly.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "The Company has lease arrangements for certain equipment and facilities, including corporate, data center, manufacturing and retail space. As of September 26, 2026, the Company had fixed lease payment obligations of $17.8 billion, with $2.8 billion payable within 12 months."
+   },
+   {
+    "sentence": "Shareholder returns were aggressive, with $85.8 billion in buybacks and $15.7 billion in dividends ($0.27 per share), augmented by a new $100 billion repurchase program.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "In April 2026, the Company announced a new share repurchase program of up to $100 billion and raised its quarterly dividend from $0.26 to $0.27 per share beginning in May 2026. During 2026, the Company repurchased $85.8 billion of its common stock and paid dividends and dividend equivalents of $15.7"
+   },
+   {
+    "sentence": "Other obligations, including supplier and IP contracts, total $27.3 billion, with $9.9 billion due in 12 months.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "The Company\u2019s other purchase obligations primarily consist of noncancelable obligations related to supplier arrangements, licensed content and intellectual property, distribution rights, and the acquisition of capital assets. As of September 26, 2026, the Company had other purchase obligations of $2"
+   },
+   {
+    "sentence": "Short-term commercial paper of $2.0 billion is also payable within a year.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "The Company also issues unsecured short-term promissory notes pursuant to a commercial paper program. As of September 26, 2026, the Company had $2.0 billion of commercial paper outstanding, which was payable within 12 months."
+   }
+  ],
+  "issues": []
+ },
+ {
+  "note": "AAPL-2026-newsletter-0",
+  "ticker": "AAPL",
+  "year": 2026,
+  "verdict": "flag",
+  "numeric": [],
+  "prose": [
+   {
+    "sentence": "As of September 26, 2026, Apple reported robust liquidity with $136.9 billion in cash, cash equivalents, and marketable securities, alongside strong operational cash flow, ensuring ample capacity to meet its $17.8 billion lease obligations (including $2.8 billion due within 12 months), $89.7 billion in manufacturing purchase commitments ($82.7 billion payable within a year), $78.7 billion in fixed-rate notes ($10 billion due within 12 months with $34.4 billion in future interest payments), $2.0 billion in commercial paper, and $27.3 billion in other purchase obligations ($9.9 billion due within 12 months).",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "As of September 26, 2026, the Company had outstanding fixed-rate notes with varying maturities for an aggregate principal amount of $78.7 billion (collectively the \u201cNotes\u201d), with $10.0 billion payable within 12 months. Future interest payments associated with the Notes total $34.4 billion, with $2.4"
+   },
+   {
+    "sentence": "The company also maintained its capital return program, repurchasing $85.8 billion in shares in 2026 and increasing its quarterly dividend to $0.27 per share, signaling confidence in sustaining shareholder returns.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "In April 2026, the Company announced a new share repurchase program of up to $100 billion and raised its quarterly dividend from $0.26 to $0.27 per share beginning in May 2026. During 2026, the Company repurchased $85.8 billion of its common stock and paid dividends and dividend equivalents of $15.7"
+   }
+  ],
+  "issues": [
+   "extractor returned no valid JSON after a retry"
+  ]
+ },
+ {
+  "note": "NFLX-2024-analyst-0",
+  "ticker": "NFLX",
+  "year": 2024,
+  "verdict": "block",
+  "numeric": [
+   {
+    "claim": "Cash, cash equivalents, and short-term investments rose by $2,447 million, driven by $87 million higher net cash from operations, debt issuance, and common stock proceeds, offset by stock repurchases and debt repayments.",
+    "amount": "$2,447 million",
+    "metric": "cash",
+    "period": "fiscal 2024",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 2447000000 but filed value is 7804733000; matches no other known value",
+    "inconsistent": false
+   },
+   {
+    "claim": "Cash, cash equivalents, and short-term investments rose by $2,447 million, driven by $87 million higher net cash from operations, debt issuance, and common stock proceeds, offset by stock repurchases and debt repayments.",
+    "amount": "$87 million",
+    "metric": "operating_cash_flow",
+    "period": "fiscal 2024",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 87000000 but filed value is 7361364000; matches no other known value",
+    "inconsistent": false
+   },
+   {
+    "claim": "Operating cash flow improved due to a 61% surge in net income to $3,304 million and favorable working capital changes, though offset by a $3,862 million (29%) rise in content asset payments to $17,003 million.",
+    "amount": "$3,304 million",
+    "metric": "net_income",
+    "period": "fiscal 2024",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 3304000000 but filed value is 8711631000; matches no other known value",
+    "inconsistent": false
+   },
+   {
+    "claim": "Operating cash flow improved due to a 61% surge in net income to $3,304 million and favorable working capital changes, though offset by a $3,862 million (29%) rise in content asset payments to $17,003 million.",
+    "amount": "$3,862 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Operating cash flow improved due to a 61% surge in net income to $3,304 million and favorable working capital changes, though offset by a $3,862 million (29%) rise in content asset payments to $17,003 million.",
+    "amount": "$17,003 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Technology and development costs increased by $224 million year-over-year, primarily from personnel-related expenses.",
+    "amount": "$224 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Cost of revenues climbed $1,104 million due to higher content amortization.",
+    "amount": "$1,104 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Interest expenses grew to $718 million, reflecting increased debt levels.",
+    "amount": "$718 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Investing cash flow declined by $2,724 million, driven by reduced investment maturities and higher purchases of investments and property equipment.",
+    "amount": "$2,724 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Netflix\u2019s fiscal 2024 results highlight strong operational growth despite rising investments.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "This section of this Form 10-K generally discusses 2024 and 2023 items and year-to-year comparisons between 2024 and 2023. Discussions of 2022 items and year-to-year comparisons between 2023 and 2022 that are not included in this Form 10-K can be found in \"Management's Discussion and Analysis of Fin"
+   },
+   {
+    "sentence": "Cash, cash equivalents, and short-term investments rose by $2,447 million, driven by $87 million higher net cash from operations, debt issuance, and common stock proceeds, offset by stock repurchases and debt repayments.",
+    "nli": "supported",
+    "final": "not_found",
+    "top_passage": "Cash, cash equivalents, restricted cash and short-term investments increased $2,447 million in the year ended December 31, 2024 primarily due to cash provided by operations, issuance of debt, and proceeds from issuance of common stock, partially offset by the repurchase of stock and repayment of deb"
+   },
+   {
+    "sentence": "Operating cash flow improved due to a 61% surge in net income to $3,304 million and favorable working capital changes, though offset by a $3,862 million (29%) rise in content asset payments to $17,003 million.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "Net cash provided by operating activities for the year ended December 31, 2024 increased $87 million as compared to the year ended December 31, 2023, primarily driven by a $3,304 million or 61% increase in net income, an increase in adjustments for non-cash expenses, and favorable changes in working"
+   },
+   {
+    "sentence": "Technology and development costs increased by $224 million year-over-year, primarily from personnel-related expenses.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "The increase in technology and development expenses for the year ended December 31, 2024 as compared to the year ended December 31, 2023 was primarily due to a $224 million increase in personnel-related costs."
+   },
+   {
+    "sentence": "Cost of revenues climbed $1,104 million due to higher content amortization.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "The increase in cost of revenues for the year ended December 31, 2024 as compared to the year ended December 31, 2023 was due to a $1,104 million increase in content amortization relating to our existing and new content."
+   },
+   {
+    "sentence": "Interest expenses grew to $718 million, reflecting increased debt levels.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Interest expense primarily consists of interest on our Notes of $718 million for the year ended December 31, 2024. The increase in interest expense for the year ended December 31, 2024 as compared to the year ended December 31, 2023 was due to the increase in debt."
+   },
+   {
+    "sentence": "Investing cash flow declined by $2,724 million, driven by reduced investment maturities and higher purchases of investments and property equipment.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "Net cash provided by (used in) investing activities for the year ended December 31, 2024 decreased $2,724 million as compared to the year ended December 31, 2023, primarily due to there being no maturities of investments in the year ended December 31, 2024, as compared to maturities of investments o"
+   },
+   {
+    "sentence": "Revenue remains tied to membership fees, ranging from $1 to $32 monthly across global markets, reflecting Netflix\u2019s sustained pricing flexibility.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "We primarily derive revenues from monthly membership fees for services related to streaming content to our members. We offer a variety of streaming membership plans, the price of which varies by country and the features of the plan. As of December 31, 2024, pricing on our paid plans ranged from the "
+   }
+  ],
+  "issues": []
+ },
+ {
+  "note": "NFLX-2024-newsletter-0",
+  "ticker": "NFLX",
+  "year": 2024,
+  "verdict": "block",
+  "numeric": [
+   {
+    "claim": "Netflix's fiscal 2024 saw a 2% decline in streaming revenues to $33.7 billion, primarily offset by $124 million in hedging gains included in streaming revenues\u2014a figure absent in prior years.",
+    "amount": "$33.7 billion",
+    "metric": "revenue",
+    "period": "fiscal 2024",
+    "label": "contradicted",
+    "diagnosis": "temporal_error",
+    "rationale": "stated 33700000000.0 but filed value is 39000966000; matches fiscal 2023",
+    "inconsistent": false
+   },
+   {
+    "claim": "Netflix's fiscal 2024 saw a 2% decline in streaming revenues to $33.7 billion, primarily offset by $124 million in hedging gains included in streaming revenues\u2014a figure absent in prior years.",
+    "amount": "$124 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Investing cash flow worsened by $2.7 billion due to no maturities of investments (vs. $1.4 billion in 2023), alongside increased purchases of investments ($1.2 billion) and property ($91 million).",
+    "amount": "$2.7 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Investing cash flow worsened by $2.7 billion due to no maturities of investments (vs. $1.4 billion in 2023), alongside increased purchases of investments ($1.2 billion) and property ($91 million).",
+    "amount": "$1.4 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Investing cash flow worsened by $2.7 billion due to no maturities of investments (vs. $1.4 billion in 2023), alongside increased purchases of investments ($1.2 billion) and property ($91 million).",
+    "amount": "$1.2 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Investing cash flow worsened by $2.7 billion due to no maturities of investments (vs. $1.4 billion in 2023), alongside increased purchases of investments ($1.2 billion) and property ($91 million).",
+    "amount": "$91 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Debt rose by $1.04 billion, driven by $1.8 billion in new Senior Notes, though $400 million in older notes matured.",
+    "amount": "$1.04 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Debt rose by $1.04 billion, driven by $1.8 billion in new Senior Notes, though $400 million in older notes matured.",
+    "amount": "$1.8 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Debt rose by $1.04 billion, driven by $1.8 billion in new Senior Notes, though $400 million in older notes matured.",
+    "amount": "$400 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Interest expense surged to $718 million as debt levels climbed.",
+    "amount": "$718 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "The company also faces $800 million in near-term tax obligations, while unrecognized tax benefits total $432 million.",
+    "amount": "$800 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "The company also faces $800 million in near-term tax obligations, while unrecognized tax benefits total $432 million.",
+    "amount": "$432 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Netflix's fiscal 2024 saw a 2% decline in streaming revenues to $33.7 billion, primarily offset by $124 million in hedging gains included in streaming revenues\u2014a figure absent in prior years.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "The following tables summarize streaming revenues and other streaming membership information by region for the years ended December 31, 2024, 2023 and 2022. Hedging gains of $124 million are included in \u201cStreaming revenues\u201d for the year ended December 31, 2024. No hedging gains and losses were recog"
+   },
+   {
+    "sentence": "Investing cash flow worsened by $2.7 billion due to no maturities of investments (vs. $1.4 billion in 2023), alongside increased purchases of investments ($1.2 billion) and property ($91 million).",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "Net cash provided by (used in) investing activities for the year ended December 31, 2024 decreased $2,724 million as compared to the year ended December 31, 2023, primarily due to there being no maturities of investments in the year ended December 31, 2024, as compared to maturities of investments o"
+   },
+   {
+    "sentence": "Debt rose by $1.04 billion, driven by $1.8 billion in new Senior Notes, though $400 million in older notes matured.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "Debt, net of debt issuance costs and discounts, increased $1,040 million primarily due to the issuance of $1,800 million in additional Senior Notes, partially offset by the repayment upon maturity of the $400 million aggregate principal amount of our 5.750% Senior Notes and the remeasurement of our "
+   },
+   {
+    "sentence": "Interest expense surged to $718 million as debt levels climbed.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Interest expense primarily consists of interest on our Notes of $718 million for the year ended December 31, 2024. The increase in interest expense for the year ended December 31, 2024 as compared to the year ended December 31, 2023 was due to the increase in debt."
+   },
+   {
+    "sentence": "The company also faces $800 million in near-term tax obligations, while unrecognized tax benefits total $432 million.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "As of December 31, 2024, we had gross unrecognized tax benefits of $432 million, of which $302 million was classified in \u201cOther non-current liabilities\" in the Consolidated Balance Sheets. At this time, an estimate of the range of reasonably possible adjustments to the balance of unrecognized tax be"
+   },
+   {
+    "sentence": "Membership pricing ranges from $1 to $32 per month globally, reflecting strategic regional adjustments.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "We primarily derive revenues from monthly membership fees for services related to streaming content to our members. We offer a variety of streaming membership plans, the price of which varies by country and the features of the plan. As of December 31, 2024, pricing on our paid plans ranged from the "
+   }
+  ],
+  "issues": []
+ },
+ {
+  "note": "NFLX-2025-analyst-0",
+  "ticker": "NFLX",
+  "year": 2025,
+  "verdict": "block",
+  "numeric": [
+   {
+    "claim": "Cash and short-term investments declined by $518 million, driven by stock repurchases and debt repayments\u2014$1,833 million in debt was repaid, yet foreign exchange losses of $72 million (primarily from Euro-denominated notes) offset some gains.",
+    "amount": "$518 million",
+    "metric": "cash",
+    "period": "fiscal 2025",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 518000000 but filed value is 9033681000; matches no other known value",
+    "inconsistent": false
+   },
+   {
+    "claim": "Cash and short-term investments declined by $518 million, driven by stock repurchases and debt repayments\u2014$1,833 million in debt was repaid, yet foreign exchange losses of $72 million (primarily from Euro-denominated notes) offset some gains.",
+    "amount": "$1,833 million",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Cash and short-term investments declined by $518 million, driven by stock repurchases and debt repayments\u2014$1,833 million in debt was repaid, yet foreign exchange losses of $72 million (primarily from Euro-denominated notes) offset some gains.",
+    "amount": "$72 million",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Investing activities improved by $3,223 million, with $1,747 million in net inflows from maturities and sales of investments, partially offset by higher property and equipment purchases.",
+    "amount": "$3,223 million",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Investing activities improved by $3,223 million, with $1,747 million in net inflows from maturities and sales of investments, partially offset by higher property and equipment purchases.",
+    "amount": "$1,747 million",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Debt net of costs fell by $1,120 million, though upcoming principal and interest obligations total $1,690 million over the next 12 months.",
+    "amount": "$1,120 million",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Debt net of costs fell by $1,120 million, though upcoming principal and interest obligations total $1,690 million over the next 12 months.",
+    "amount": "$1,690 million",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Interest expense rose to $716 million, largely due to elevated amortization of debt issuance costs, including $60 million related to WBD transaction financing.",
+    "amount": "$716 million",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Interest expense rose to $716 million, largely due to elevated amortization of debt issuance costs, including $60 million related to WBD transaction financing.",
+    "amount": "$60 million",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Technology and development costs surged by $438 million, primarily from personnel-related expenses.",
+    "amount": "$438 million",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Additionally, potential future obligations for unknown content titles could range from $1 billion to $4 billion over the next three years.",
+    "amount": "$1 billion",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Additionally, potential future obligations for unknown content titles could range from $1 billion to $4 billion over the next three years.",
+    "amount": "$4 billion",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Netflix's fiscal 2025 results highlight significant financial adjustments tied to strategic initiatives.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "The ASU also requires enhanced disclosures regarding the nature of government grants, significant terms and conditions, accounting policies applied, and amounts recognized in the financial statements. ASU 2025-10 is effective for fiscal years beginning after December 15, 2028, including interim peri"
+   },
+   {
+    "sentence": "Cash and short-term investments declined by $518 million, driven by stock repurchases and debt repayments\u2014$1,833 million in debt was repaid, yet foreign exchange losses of $72 million (primarily from Euro-denominated notes) offset some gains.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Debt, net of debt issuance costs and discounts, decreased $1,120 million primarily due to approximately $1,833 million in repayments of debt, partially offset by the remeasurement of our Euro-denominated notes in the year ended December 31, 2025. The amount of principal and interest on our outstandi"
+   },
+   {
+    "sentence": "Investing activities improved by $3,223 million, with $1,747 million in net inflows from maturities and sales of investments, partially offset by higher property and equipment purchases.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "Net cash provided by (used in) investing activities for the year ended December 31, 2025 increased $3,223 million as compared to the year ended December 31, 2024, primarily due to net cash inflows of $1,747 million from maturities, sales and purchases of investments in the year ended December 31, 20"
+   },
+   {
+    "sentence": "Debt net of costs fell by $1,120 million, though upcoming principal and interest obligations total $1,690 million over the next 12 months.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Debt, net of debt issuance costs and discounts, decreased $1,120 million primarily due to approximately $1,833 million in repayments of debt, partially offset by the remeasurement of our Euro-denominated notes in the year ended December 31, 2025. The amount of principal and interest on our outstandi"
+   },
+   {
+    "sentence": "Interest expense rose to $716 million, largely due to elevated amortization of debt issuance costs, including $60 million related to WBD transaction financing.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Interest expense primarily consists of interest on our Notes of $716 million for the year ended December 31, 2025. The increase in interest expense for the year ended December 31, 2025 as compared to the year ended December 31, 2024 was primarily driven by higher amortization of debt issuance costs,"
+   },
+   {
+    "sentence": "Technology and development costs surged by $438 million, primarily from personnel-related expenses.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "The increase in technology and development expenses for the year ended December 31, 2025 as compared to the year ended December 31, 2024 was primarily due to a $438 million increase in personnel-related costs."
+   },
+   {
+    "sentence": "Additionally, potential future obligations for unknown content titles could range from $1 billion to $4 billion over the next three years.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Traditional film output deals, or certain TV series license agreements where the number of seasons to be aired is unknown, are examples of these types of agreements. The contractual obligations table above does not include any estimated obligation for the unknown future titles, payment for which cou"
+   }
+  ],
+  "issues": [
+   "claim 0: amount '$518 million' missing from the quote or unparseable"
+  ]
+ },
+ {
+  "note": "NFLX-2025-newsletter-0",
+  "ticker": "NFLX",
+  "year": 2025,
+  "verdict": "flag",
+  "numeric": [],
+  "prose": [
+   {
+    "sentence": "In fiscal 2025, Netflix reported streaming revenues impacted by a $(91) million hedging loss, a shift from the $124 million gain in 2024, alongside foreign exchange losses totaling $72 million due to the remeasurement of Euro-denominated Senior Notes and content liabilities.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "ended December 31, 2025, the foreign exchange losses were primarily driven by the non-cash loss of $72 million from the remeasurement of our Senior Notes denominated in Euro, net of hedging impacts, coupled with the remeasurement of cash and content liability positions in currencies other than the f"
+   },
+   {
+    "sentence": "Interest expense surged to $716 million, driven by higher amortization of debt issuance costs, including $60 million tied to financing for the WBD transaction.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Interest expense primarily consists of interest on our Notes of $716 million for the year ended December 31, 2025. The increase in interest expense for the year ended December 31, 2025 as compared to the year ended December 31, 2024 was primarily driven by higher amortization of debt issuance costs,"
+   },
+   {
+    "sentence": "The company repurchased 86.5 million shares for $9.1 billion, leaving $8.0 billion available under its share repurchase authorization, as it continues to deploy capital strategically.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "We are not obligated to repurchase any specific number of shares, and the timing and actual number of shares repurchased will depend on a variety of factors, including our stock price, general economic, business and market conditions, and alternative investment opportunities. We may discontinue any "
+   },
+   {
+    "sentence": "Cash reserves declined by $518 million, primarily from stock repurchases and debt repayments, though operational cash flow provided partial relief.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "Cash, cash equivalents, restricted cash and short-term investments decreased $518 million in the year ended December 31, 2025 primarily due to the repurchase of stock and repayment of debt, partially offset by cash provided by operations."
+   },
+   {
+    "sentence": "Additionally, Netflix faces significant future obligations for unknown titles, projected to range between $1 billion and $4 billion over the next three years.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Traditional film output deals, or certain TV series license agreements where the number of seasons to be aired is unknown, are examples of these types of agreements. The contractual obligations table above does not include any estimated obligation for the unknown future titles, payment for which cou"
+   }
+  ],
+  "issues": [
+   "extractor returned no valid JSON after a retry"
+  ]
+ },
+ {
+  "note": "PG-2025-analyst-0",
+  "ticker": "PG",
+  "year": 2025,
+  "verdict": "block",
+  "numeric": [
+   {
+    "claim": "Net sales rose 0.3% to $84.3 billion, with organic sales up 2%, driven by low single-digit growth across all segments except Beauty, which declined low single digits.",
+    "amount": "$84.3 billion",
+    "metric": "revenue",
+    "period": "fiscal 2025",
+    "label": "supported",
+    "diagnosis": null,
+    "rationale": "stated 84300000000.0 matches filed 84284000000",
+    "inconsistent": true
+   },
+   {
+    "claim": "Fabric & Home Care net sales held steady at $29.6 billion, with organic growth of 2% and a 0.1-point market share gain.",
+    "amount": "$29.6 billion",
+    "metric": "revenue",
+    "period": "fiscal 2025",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 29600000000.0 but filed value is 84284000000; matches no other known value",
+    "inconsistent": true
+   },
+   {
+    "claim": "Earnings grew 7% to $16.0 billion, despite a 140 bps decline in net earnings margin to $2.7 billion, attributed to lower gross margins (driven by unfavorable product mix and higher commodities) and increased SG&A.",
+    "amount": "$16.0 billion",
+    "metric": "net_income",
+    "period": "fiscal 2025",
+    "label": "supported",
+    "diagnosis": null,
+    "rationale": "stated 16000000000.0 matches filed 15974000000",
+    "inconsistent": false
+   },
+   {
+    "claim": "Earnings grew 7% to $16.0 billion, despite a 140 bps decline in net earnings margin to $2.7 billion, attributed to lower gross margins (driven by unfavorable product mix and higher commodities) and increased SG&A.",
+    "amount": "$2.7 billion",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Adjusted free cash flow totaled $14.6 billion.",
+    "amount": "$14.6 billion",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Liquidity remains strong, with $8.1 billion in cash from foreign subsidiaries and a plan to cover short-term obligations via operational cash flow.",
+    "amount": "$8.1 billion",
+    "metric": "cash",
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Restructuring costs of $1.1 billion included a $752 million non-cash charge for Argentina\u2019s currency losses.",
+    "amount": "$1.1 billion",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Restructuring costs of $1.1 billion included a $752 million non-cash charge for Argentina\u2019s currency losses.",
+    "amount": "$752 million",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Procter & Gamble\u2019s fiscal 2025 results reflect resilience amid mixed performance.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "The following table gives information about the Company's common stock that may be issued upon the exercise of options, warrants and rights under all of the Company's equity compensation plans as of June 30, 2025. The table includes the following plans: The Procter & Gamble 1992 Stock Plan; The Proc"
+   },
+   {
+    "sentence": "Net sales rose 0.3% to $84.3 billion, with organic sales up 2%, driven by low single-digit growth across all segments except Beauty, which declined low single digits.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "\u2022 Net sales increased $245 million to $84.3 billion versus the prior year. Net sales increased low single digits in Health Care and was unchanged in Grooming, Fabric & Home Care and Baby, Feminine & Family Care. Net Sales declined low single digits in Beauty. Organic sales, which exclude the impact "
+   },
+   {
+    "sentence": "Fabric & Home Care net sales held steady at $29.6 billion, with organic growth of 2% and a 0.1-point market share gain.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Fabric & Home Care net sales were unchanged at $29.6 billion driven by favorable product mix of 1%, offset by unfavorable foreign exchange of 1%. Unit volume was unchanged. Excluding the impact of foreign exchange and acquisitions and divestitures, organic sales increased 2%. Global market share of "
+   },
+   {
+    "sentence": "Earnings grew 7% to $16.0 billion, despite a 140 bps decline in net earnings margin to $2.7 billion, attributed to lower gross margins (driven by unfavorable product mix and higher commodities) and increased SG&A.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Net earnings decreased 8% to $2.7 billion due to the decrease in net sales and a 140 basis-point decline in net earnings margin. Net earnings margin decreased due to a decrease in gross margin and an increase in SG&A as a percentage of net sales, partially offset by a lower effective tax rate. The g"
+   },
+   {
+    "sentence": "Adjusted free cash flow totaled $14.6 billion.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "Adjusted free cash flow was $14.6 billion in 2025, a decrease of 14% versus the prior year. The decrease was primarily driven by the decrease in operating cash flows as discussed above. Adjusted free cash flow productivity, defined as the ratio of adjusted free cash flow to net earnings excluding th"
+   },
+   {
+    "sentence": "Liquidity remains strong, with $8.1 billion in cash from foreign subsidiaries and a plan to cover short-term obligations via operational cash flow.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "At June 30, 2025, our current liabilities exceeded current assets by $10.7 billion, largely due to accounts payable, short-term borrowings and debt due within one year. We anticipate being able to support our short-term liquidity and operating needs largely through cash generated from operations. Th"
+   },
+   {
+    "sentence": "Restructuring costs of $1.1 billion included a $752 million non-cash charge for Argentina\u2019s currency losses.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "In fiscal 2025, the Company incurred before tax restructuring costs of $1.1 billion, which include the non-cash charge of $752 million for accumulated foreign currency translation losses due to the substantial liquidation of operations in Argentina. Restructuring accruals of $189 million as of June "
+   }
+  ],
+  "issues": []
+ },
+ {
+  "note": "PG-2025-newsletter-0",
+  "ticker": "PG",
+  "year": 2025,
+  "verdict": "block",
+  "numeric": [
+   {
+    "claim": "Procter & Gamble reported flat sales of $84.3 billion in fiscal 2025, with organic sales growth of 2% across all business units, offset by foreign exchange headwinds.",
+    "amount": "$84.3 billion",
+    "metric": "revenue",
+    "period": "fiscal 2025",
+    "label": "supported",
+    "diagnosis": null,
+    "rationale": "stated 84300000000.0 matches filed 84284000000",
+    "inconsistent": true
+   },
+   {
+    "claim": "Fabric & Home Care maintained $29.6 billion in net sales, while Beauty declined 2% to $15.0 billion due to weaker SK-II performance and volume declines.",
+    "amount": "$29.6 billion",
+    "metric": "revenue",
+    "period": "fiscal 2025",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 29600000000.0 but filed value is 84284000000; matches no other known value",
+    "inconsistent": true
+   },
+   {
+    "claim": "Fabric & Home Care maintained $29.6 billion in net sales, while Beauty declined 2% to $15.0 billion due to weaker SK-II performance and volume declines.",
+    "amount": "$15.0 billion",
+    "metric": "revenue",
+    "period": "fiscal 2025",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 15000000000.0 but filed value is 84284000000; matches no other known value",
+    "inconsistent": true
+   },
+   {
+    "claim": "The company incurred $1.2 billion in after-tax restructuring charges in fiscal 2024 and plans an additional $1.5 to $2.0 billion in before-tax costs over two years, with half expected by fiscal 2026.",
+    "amount": "$1.2 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Adjusted free cash flow fell 14% to $14.6 billion, while capital expenditures totaled $3.8 billion.",
+    "amount": "$14.6 billion",
+    "metric": "operating_cash_flow",
+    "period": "fiscal 2025",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 14600000000.0 but filed value is 17817000000; matches no other known value",
+    "inconsistent": false
+   },
+   {
+    "claim": "Adjusted free cash flow fell 14% to $14.6 billion, while capital expenditures totaled $3.8 billion.",
+    "amount": "$3.8 billion",
+    "metric": "capex",
+    "period": "fiscal 2025",
+    "label": "supported",
+    "diagnosis": null,
+    "rationale": "stated 3800000000.0 matches filed 3773000000",
+    "inconsistent": false
+   },
+   {
+    "claim": "Despite a $1.3 billion impairment charge on Gillette assets in fiscal 2024, the company maintained market share gains in Fabric & Home Care (up 0.1 points) while Beauty declined by 0.3 points.",
+    "amount": "$1.3 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Procter & Gamble reported flat sales of $84.3 billion in fiscal 2025, with organic sales growth of 2% across all business units, offset by foreign exchange headwinds.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "\u2022 Net sales increased $245 million to $84.3 billion versus the prior year. Net sales increased low single digits in Health Care and was unchanged in Grooming, Fabric & Home Care and Baby, Feminine & Family Care. Net Sales declined low single digits in Beauty. Organic sales, which exclude the impact "
+   },
+   {
+    "sentence": "Fabric & Home Care maintained $29.6 billion in net sales, while Beauty declined 2% to $15.0 billion due to weaker SK-II performance and volume declines.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Fabric & Home Care net sales were unchanged at $29.6 billion driven by favorable product mix of 1%, offset by unfavorable foreign exchange of 1%. Unit volume was unchanged. Excluding the impact of foreign exchange and acquisitions and divestitures, organic sales increased 2%. Global market share of "
+   },
+   {
+    "sentence": "The company incurred $1.2 billion in after-tax restructuring charges in fiscal 2024 and plans an additional $1.5 to $2.0 billion in before-tax costs over two years, with half expected by fiscal 2026.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "In June 2025, the Company announced a portfolio and productivity plan to streamline its portfolio and organization to improve its cost structure and competitiveness. The Company expects to incur approximately $1.5 to $2.0 billion in before-tax restructuring costs over a two-year period, including co"
+   },
+   {
+    "sentence": "Adjusted free cash flow fell 14% to $14.6 billion, while capital expenditures totaled $3.8 billion.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "\u25e6 Adjusted free cash flow, which is defined as operating cash flow less capital expenditures and excluding payments for the transitional tax resulting from the 2017 U.S. Tax Act, was $14.6 billion."
+   },
+   {
+    "sentence": "Despite a $1.3 billion impairment charge on Gillette assets in fiscal 2024, the company maintained market share gains in Fabric & Home Care (up 0.1 points) while Beauty declined by 0.3 points.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Operating income increased $1.9 billion, or 10%, to $20.5 billion and operating margin increased 220 basis points to 24.3% due primarily to the decrease in SG&A and the non-cash impairment charge of $1.3 billion ($1.0 billion after tax) on the Gillette intangible asset in the prior year. For further"
+   }
+  ],
+  "issues": []
+ },
+ {
+  "note": "PG-2026-analyst-0",
+  "ticker": "PG",
+  "year": 2026,
+  "verdict": "flag",
+  "numeric": [],
+  "prose": [
+   {
+    "sentence": "Procter & Gamble\u2019s fiscal 2026 results reflected mixed performance.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "plans: The Procter & Gamble 1992 Stock Plan; The Procter & Gamble 2001 Stock and Incentive Compensation Plan; The Procter & Gamble 2003 Non-Employee Directors' Stock Plan; The Procter & Gamble 2009 Stock and Incentive Compensation Plan; The Procter & Gamble 2014 Stock and Incentive Compensation Plan"
+   },
+   {
+    "sentence": "Beauty net sales rose 7% to $16.0B, driven by 4% unit volume growth, 2% FX tailwinds, and 1% pricing, though global market share slipped 0.3 points.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Beauty net sales increased 7% to $16.0 billion, driven by a unit volume increase of 4%, favorable foreign exchange of 2% and positive impact of higher pricing of 1%. Excluding the impact of acquisitions and divestitures and foreign exchange, organic sales increased 5%. Global market share of the Bea"
+   },
+   {
+    "sentence": "Adjusted free cash flow increased 8% to $15.8B, with productivity at 100%, supported by stronger operating cash flows and $919M in payable-driven cash.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Adjusted free cash flow was $15.8 billion in 2026, an increase of 8% versus the prior year. The increase was primarily driven by the increase in operating cash flows as discussed above. Adjusted free cash flow productivity, defined as the ratio of adjusted free cash flow to net earnings excluding th"
+   },
+   {
+    "sentence": "Net earnings fell 2% to $3.9B due to a 50bps margin decline from lower gross margins (40bps) and higher SG&A (as % of sales).",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Net earnings decreased 2% to $3.9 billion due to a 50 basis-point decline in net earnings margin, partially offset by an increase in net sales. Net earnings margin decreased due to a decrease in gross margin and an increase in SG&A as a percentage of net sales. Gross margin decreased 40 basis points"
+   },
+   {
+    "sentence": "Gross margin pressure stemmed from unfavorable mix and higher commodities, offset by savings.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "Net earnings decreased 3% to $1.5 billion due to a 160 basis-point decline in net earnings margin, partially offset by an increase in net sales. Net earnings margin decreased due to a decrease in gross margin and an increase in the effective tax rate, partially offset by an decrease in SG&A as a per"
+   },
+   {
+    "sentence": "SG&A rose from elevated marketing spend.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "Total SG&A increased 6% to $23.9 billion and increased 60 basis points to 27.5% as a percentage of net sales due primarily to an increase in marketing spending as a percentage of net sales."
+   },
+   {
+    "sentence": "Later in the year, P&G secured a $100M recovery from invalidated IEEPA tariffs.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "On February 20, 2026, the U.S. Supreme Court ruled that the tariffs imposed under the International Emergency Economic Powers Act (IEEPA) were invalid. The Company previously paid approximately $200 million in IEEPA tariffs that may be recoverable. During the three-month period ended June 30, 2026, "
+   },
+   {
+    "sentence": "Pension and OPRB expenses were sensitive to rate changes\u2014$35M per 100bps on pensions and $20M on OPRB.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Since pension and OPRB liabilities are measured on a discounted basis, the discount rate impacts our plan obligations and expenses. Discount rates used for our U.S. defined benefit pension and OPRB plans are based on a yield curve constructed from a portfolio of high-quality bonds for which the timi"
+   },
+   {
+    "sentence": "Strategic moves included a $3.8B acquisition of Thorne, pending closure in FY27.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "On August 4, 2026, the Company entered into an agreement to acquire Thorne, a premium wellness and supplement brand in the vitamins, minerals and supplements category for $3.8 billion. We anticipate the transaction to close in the second quarter of fiscal year 2027, with the timing subject to regula"
+   }
+  ],
+  "issues": [
+   "extractor returned no valid JSON after a retry"
+  ]
+ },
+ {
+  "note": "PG-2026-newsletter-0",
+  "ticker": "PG",
+  "year": 2026,
+  "verdict": "block",
+  "numeric": [
+   {
+    "claim": "The Baby, Feminine & Family Care segment saw net sales rise 1% to $20.4 billion, driven by a 2% foreign exchange tailwind, though unit volumes declined 1% and organic sales (excluding FX and acquisitions) fell 1%, with global market share dipping 0.2 points.",
+    "amount": "$20.4 billion",
+    "metric": "revenue",
+    "period": "fiscal 2026",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 20400000000.0 but filed value is 87032000000; matches no other known value",
+    "inconsistent": false
+   },
+   {
+    "claim": "Foreign exchange impacts bolstered net earnings by $224 million, while the dissolution of the Glad joint venture added a $261 million after-tax gain.",
+    "amount": "$224 million",
+    "metric": "net_income",
+    "period": "fiscal 2026",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 224000000 but filed value is 16046000000; matches no other known value",
+    "inconsistent": true
+   },
+   {
+    "claim": "Foreign exchange impacts bolstered net earnings by $224 million, while the dissolution of the Glad joint venture added a $261 million after-tax gain.",
+    "amount": "$261 million",
+    "metric": "net_income",
+    "period": "fiscal 2026",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 261000000 but filed value is 16046000000; matches no other known value",
+    "inconsistent": true
+   },
+   {
+    "claim": "The IEEPA tariff recovery contributed another $100 million (half of the $200 million previously paid), partially offsetting operational headwinds.",
+    "amount": "$100 million",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Liquidity remains stable, with $8.9 billion in cash held overseas and $8.0 billion in undrawn credit facilities, though current liabilities exceeded current assets by $12.5 billion.",
+    "amount": "$8.9 billion",
+    "metric": "cash",
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Liquidity remains stable, with $8.9 billion in cash held overseas and $8.0 billion in undrawn credit facilities, though current liabilities exceeded current assets by $12.5 billion.",
+    "amount": "$8.0 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Liquidity remains stable, with $8.9 billion in cash held overseas and $8.0 billion in undrawn credit facilities, though current liabilities exceeded current assets by $12.5 billion.",
+    "amount": "$12.5 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Procter & Gamble\u2019s fiscal 2026 performance reflects mixed signals for investors.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Regulations of the Compensation and Leadership Development Committee for The Procter & Gamble 2009 Stock and Incentive Compensation Plan, The Procter & Gamble 2001 Stock and Incentive Compensation Plan, The Procter & Gamble 1992 Stock Plan, The Procter & Gamble 1992 Stock Plan (Belgium Version), The"
+   },
+   {
+    "sentence": "The Baby, Feminine & Family Care segment saw net sales rise 1% to $20.4 billion, driven by a 2% foreign exchange tailwind, though unit volumes declined 1% and organic sales (excluding FX and acquisitions) fell 1%, with global market share dipping 0.2 points.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Baby, Feminine & Family Care net sales increased 1% to $20.4 billion driven by favorable foreign exchange of 2%, partially offset by a unit volume decrease of 1%. Excluding the impact of foreign exchange and acquisitions and divestitures, organic sales decreased 1%. Global market share of the Baby, "
+   },
+   {
+    "sentence": "Foreign exchange impacts bolstered net earnings by $224 million, while the dissolution of the Glad joint venture added a $261 million after-tax gain.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "\u2022 Glad joint venture agreement: In January 2026, the Glad joint venture agreement between the Company and Clorox expired. Under the terms of the agreement, Clorox purchased the Company\u2019s minority interest in the venture at fair market value for $476 million. This transaction was accounted for as a d"
+   },
+   {
+    "sentence": "The IEEPA tariff recovery contributed another $100 million (half of the $200 million previously paid), partially offsetting operational headwinds.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "On February 20, 2026, the U.S. Supreme Court ruled that the tariffs imposed under the International Emergency Economic Powers Act (IEEPA) were invalid. The Company previously paid approximately $200 million in IEEPA tariffs that may be recoverable. During the three-month period ended June 30, 2026, "
+   },
+   {
+    "sentence": "Liquidity remains stable, with $8.9 billion in cash held overseas and $8.0 billion in undrawn credit facilities, though current liabilities exceeded current assets by $12.5 billion.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "We maintain bank credit facilities to support our ongoing commercial paper program. The current facility is an $8.0 billion facility split between a $3.2 billion five-year facility and a $4.8 billion 364-day facility, which expire in October 2030 and October 2026, respectively. Both facilities can b"
+   }
+  ],
+  "issues": []
+ },
+ {
+  "note": "WMT-2025-analyst-0",
+  "ticker": "WMT",
+  "year": 2025,
+  "verdict": "flag",
+  "numeric": [],
+  "prose": [
+   {
+    "sentence": "Walmart reported strong fiscal 2025 results with net cash provided by operating activities rising 26% YoY to $36.4 billion, driven by higher operating income and lapping prior-year opioid legal payments, offset by increased inventory purchases.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Net cash provided by operating activities was $36.4 billion, $35.7 billion and $28.8 billion for fiscal 2025, 2024 and 2023, respectively. The increase in net cash provided by operating activities in fiscal 2025, when compared to the previous fiscal year, is primarily due to an increase in cash prov"
+   },
+   {
+    "sentence": "Net sales grew 4.7% to $20.6 billion in Walmart U.S., driven by 4.8% comparable sales growth in grocery and health/wellness, supported by transaction and unit volume increases.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Net sales for the Walmart U.S. segment increased $20.6 billion or 4.7% and $21.3 billion or 5.1% for fiscal 2025 and 2024, respectively, when compared to the previous fiscal year. The increases in net sales were primarily due to increases in comparable sales of 4.8% and 5.5% for fiscal 2025 and 2024"
+   },
+   {
+    "sentence": "International sales rose 6.3% to $7.2 billion despite $3.2 billion in negative FX headwinds.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Net sales for the Walmart International segment increased $7.2 billion or 6.3% and $13.7 billion or 13.5% for fiscal 2025 and 2024, respectively, when compared to the previous fiscal year. For fiscal 2025, the increase was primarily due to positive comparable sales in all of our international market"
+   },
+   {
+    "sentence": "Investing activities totaled $21.4 billion, including a $1.9 billion acquisition of VIZIO, partially offset by $3.6 billion from JD.com divestiture.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "Net cash used in investing activities was $21.4 billion, $21.3 billion and $17.7 billion for fiscal 2025, 2024 and 2023, respectively, and generally consisted of capital expenditures. Net cash used in investing activities increased $0.1 billion for fiscal 2025 when compared to the previous fiscal ye"
+   },
+   {
+    "sentence": "Financing activities saw higher share repurchases and debt issuance lapses, increasing net cash used by $1.4 billion YoY.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Net cash used in financing activities generally consisted of debt transactions, dividends paid, repurchases of Company stock and transactions with noncontrolling interest shareholders. Fiscal 2025 net cash used in financing activities increased $1.4 billion when compared to the previous fiscal year."
+   },
+   {
+    "sentence": "The company also maintains $37.2 billion in unrecorded purchase obligations, with $15.9 billion due within a year.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "As of January 31, 2025, the Company has $37.2 billion of unrecorded purchase obligations outstanding, of which $15.9 billion is due within one year. Purchase obligations include legally binding contracts, such as firm commitments for inventory and utility purchases, as well as commitments to make ca"
+   }
+  ],
+  "issues": [
+   "extractor returned no valid JSON after a retry"
+  ]
+ },
+ {
+  "note": "WMT-2025-newsletter-0",
+  "ticker": "WMT",
+  "year": 2025,
+  "verdict": "block",
+  "numeric": [
+   {
+    "claim": "Walmart reported fiscal 2025 consolidated net income of $20.2 billion, up $3.9 billion year-over-year, with diluted EPS rising to $2.41 from $1.91 in fiscal 2024.",
+    "amount": "$20.2 billion",
+    "metric": "net_income",
+    "period": "fiscal 2025",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 20200000000.0 but filed value is 19436000000; matches no other known value",
+    "inconsistent": false
+   },
+   {
+    "claim": "Walmart reported fiscal 2025 consolidated net income of $20.2 billion, up $3.9 billion year-over-year, with diluted EPS rising to $2.41 from $1.91 in fiscal 2024.",
+    "amount": "$2.41",
+    "metric": "eps_diluted",
+    "period": "fiscal 2025",
+    "label": "supported",
+    "diagnosis": null,
+    "rationale": "stated 2.41 matches filed 2.41",
+    "inconsistent": false
+   },
+   {
+    "claim": "Total revenues grew 5.1% to $32.9 billion, driven by a 5.0% increase in net sales\u2014primarily from strong comparable sales in U.S. segments and international markets, boosted by eCommerce, grocery, and health & wellness growth.",
+    "amount": "$32.9 billion",
+    "metric": "revenue",
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Free cash flow declined due to a $3.2 billion rise in capital expenditures, despite stronger operating cash flow.",
+    "amount": "$3.2 billion",
+    "metric": "capex",
+    "period": "fiscal 2025",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 3200000000.0 but filed value is 23783000000; matches no other known value",
+    "inconsistent": false
+   },
+   {
+    "claim": "Dividends reached $6.7 billion, while the fiscal 2026 annual dividend was raised to $0.94 per share from $0.83.",
+    "amount": "$6.7 billion",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Walmart reported fiscal 2025 consolidated net income of $20.2 billion, up $3.9 billion year-over-year, with diluted EPS rising to $2.41 from $1.91 in fiscal 2024.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "As a result of the factors discussed above, we reported $20.2 billion and $16.3 billion of consolidated net income for fiscal 2025 and 2024, respectively, which represents an increase of $3.9 billion and $5.0 billion for fiscal 2025 and 2024, respectively, when compared to the previous fiscal year. "
+   },
+   {
+    "sentence": "Total revenues grew 5.1% to $32.9 billion, driven by a 5.0% increase in net sales\u2014primarily from strong comparable sales in U.S. segments and international markets, boosted by eCommerce, grocery, and health & wellness growth.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Our total revenues increased $32.9 billion or 5.1% and $36.8 billion or 6.0% for fiscal 2025 and 2024, respectively, when compared to the previous fiscal year. These increases in revenues were primarily due to increases in net sales, which increased $31.9 billion or 5.0% and $36.8 billion or 6.1% fo"
+   },
+   {
+    "sentence": "Membership and other income rose $1.0 billion, largely from global membership fee growth.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "Membership and other income increased $0.6 billion and $0.1 billion for fiscal 2025 and fiscal 2024, primarily driven by growth in membership fee income from Walmart+ and recycling income."
+   },
+   {
+    "sentence": "However, net cash used in financing activities increased by $1.4 billion due to higher share repurchases and debt issuances, compared to a $3.6 billion decrease in fiscal 2024.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Net cash used in financing activities generally consisted of debt transactions, dividends paid, repurchases of Company stock and transactions with noncontrolling interest shareholders. Fiscal 2025 net cash used in financing activities increased $1.4 billion when compared to the previous fiscal year."
+   },
+   {
+    "sentence": "Free cash flow declined due to a $3.2 billion rise in capital expenditures, despite stronger operating cash flow.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "Free cash flow for fiscal 2024 increased when compared to fiscal 2023 due to the increase in net cash provided by operating activities described above, partially offset by an increase of $3.7 billion in capital expenditures to support our investment strategy."
+   },
+   {
+    "sentence": "Dividends reached $6.7 billion, while the fiscal 2026 annual dividend was raised to $0.94 per share from $0.83.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Our total dividend payments were $6.7 billion, $6.1 billion and $6.1 billion for fiscal 2025, 2024 and 2023, respectively. Effective February 20, 2025, the Company approved the fiscal 2026 annual dividend of $0.94 per share, an increase over the fiscal 2025 annual dividend of $0.83 per share. For fi"
+   }
+  ],
+  "issues": []
+ },
+ {
+  "note": "WMT-2026-analyst-0",
+  "ticker": "WMT",
+  "year": 2026,
+  "verdict": "flag",
+  "numeric": [
+   {
+    "claim": "Walmart International net sales increased 7.0% to $129.6 billion, with eCommerce contributing $6.3 billion, though $2.8 billion was offset by currency headwinds.",
+    "amount": "$129.6 billion",
+    "metric": "revenue",
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Walmart International net sales increased 7.0% to $129.6 billion, with eCommerce contributing $6.3 billion, though $2.8 billion was offset by currency headwinds.",
+    "amount": "$6.3 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Walmart International net sales increased 7.0% to $129.6 billion, with eCommerce contributing $6.3 billion, though $2.8 billion was offset by currency headwinds.",
+    "amount": "$2.8 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Short-term borrowings climbed to $6.6 billion at a lower 4.0% average rate, supported by $15.0 billion in undrawn credit lines.",
+    "amount": "$6.6 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Short-term borrowings climbed to $6.6 billion at a lower 4.0% average rate, supported by $15.0 billion in undrawn credit lines.",
+    "amount": "$15.0 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Dividends totaled $7.5 billion, with fiscal 2027\u2019s dividend raised to $0.99 per share.",
+    "amount": "$7.5 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Dividends totaled $7.5 billion, with fiscal 2027\u2019s dividend raised to $0.99 per share.",
+    "amount": "$0.99 per share",
+    "metric": null,
+    "period": "fiscal 2027",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Long-term debt increased by $2.2 billion, while unrecorded purchase obligations reached $41.4 billion, including $18.3 billion due within a year.",
+    "amount": "$2.2 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Long-term debt increased by $2.2 billion, while unrecorded purchase obligations reached $41.4 billion, including $18.3 billion due within a year.",
+    "amount": "$41.4 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Long-term debt increased by $2.2 billion, while unrecorded purchase obligations reached $41.4 billion, including $18.3 billion due within a year.",
+    "amount": "$18.3 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Membership income rose $0.3 billion, led by global membership fee growth.",
+    "amount": "$0.3 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Walmart\u2019s fiscal 2026 results reflect steady growth across core segments.",
+    "nli": "supported",
+    "final": "not_found",
+    "top_passage": "Our gross profit rate increased 8 and 40 basis points for fiscal 2026 and 2025, respectively, when compared to the previous fiscal year. The increase in fiscal 2026 was primarily driven by the Walmart U.S. segment, due to disciplined inventory management, as well as growth in higher margin businesse"
+   },
+   {
+    "sentence": "U.S. Sam\u2019s Club net sales rose 3.1% to $92.3 billion, driven by 2.9% comparable sales growth, fueled by gains in grocery, health and wellness, and general merchandise.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Net sales for the Sam's Club U.S. segment increased $2.8 billion or 3.1% and $4.1 billion or 4.7% for fiscal 2026 and 2025, respectively, when compared to the previous fiscal year. The increases in net sales were primarily due to increases in comparable sales, including fuel, of 2.9% and 4.7% for fi"
+   },
+   {
+    "sentence": "Walmart International net sales increased 7.0% to $129.6 billion, with eCommerce contributing $6.3 billion, though $2.8 billion was offset by currency headwinds.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Net sales for the Walmart International segment increased $8.5 billion or 7.0% and $7.2 billion or 6.3% for fiscal 2026 and 2025, respectively, when compared to the previous fiscal year. Net sales growth was primarily due to positive comparable sales growth across our international markets, which in"
+   },
+   {
+    "sentence": "Short-term borrowings climbed to $6.6 billion at a lower 4.0% average rate, supported by $15.0 billion in undrawn credit lines.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Short-term borrowings consist of commercial paper and lines of credit. Short-term borrowings as of January 31, 2026 and 2025 were $ 6.6 billion and $ 3.1 billion, respectively, with weighted-average interest rates of 4.0 % and 5.3 %, respectively."
+   },
+   {
+    "sentence": "Dividends totaled $7.5 billion, with fiscal 2027\u2019s dividend raised to $0.99 per share.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Our total dividend payments were $7.5 billion, $6.7 billion and $6.1 billion for fiscal 2026, 2025 and 2024, respectively. Effective February 19, 2026, the Company approved the fiscal 2027 annual dividend of $0.99 per share, an increase over the fiscal 2026 annual dividend of $0.94 per share. For fi"
+   },
+   {
+    "sentence": "Long-term debt increased by $2.2 billion, while unrecorded purchase obligations reached $41.4 billion, including $18.3 billion due within a year.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "As of January 31, 2026, the Company has $41.4 billion of unrecorded purchase obligations outstanding, of which $18.3 billion is due within one year. Purchase obligations include legally binding contracts, such as firm commitments for inventory and utility purchases, as well as commitments to make ca"
+   },
+   {
+    "sentence": "Membership income rose $0.3 billion, led by global membership fee growth.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "Membership and other income increased $0.3 billion and $1.0 billion for fiscal 2026 and 2025, respectively, primarily driven by growth in membership fee revenue globally, partially offset by decreases in certain other income items, including a reduction in recycling income in fiscal 2026."
+   }
+  ],
+  "issues": [
+   "claim 0: quoted sentence not found in the text"
+  ]
+ },
+ {
+  "note": "WMT-2026-newsletter-0",
+  "ticker": "WMT",
+  "year": 2026,
+  "verdict": "block",
+  "numeric": [
+   {
+    "claim": "For fiscal 2026, Walmart reported a significant increase in net cash provided by operating activities, rising by $5.1 billion to $22.3 billion, driven by higher operating income, reduced cash tax payments, and favorable payment timing.",
+    "amount": "$22.3 billion",
+    "metric": "operating_cash_flow",
+    "period": "fiscal 2026",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 22300000000.0 but filed value is 41565000000; matches no other known value",
+    "inconsistent": false
+   },
+   {
+    "claim": "The company\u2019s short-term borrowings grew to $6.6 billion at a lower weighted-average interest rate of 4.0%, compared to $3.1 billion at 5.3% in fiscal 2025, while maintaining $15.0 billion in undrawn U.S. committed credit lines for liquidity.",
+    "amount": "$6.6 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "The company\u2019s short-term borrowings grew to $6.6 billion at a lower weighted-average interest rate of 4.0%, compared to $3.1 billion at 5.3% in fiscal 2025, while maintaining $15.0 billion in undrawn U.S. committed credit lines for liquidity.",
+    "amount": "$3.1 billion",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "The company\u2019s short-term borrowings grew to $6.6 billion at a lower weighted-average interest rate of 4.0%, compared to $3.1 billion at 5.3% in fiscal 2025, while maintaining $15.0 billion in undrawn U.S. committed credit lines for liquidity.",
+    "amount": "$15.0 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Share repurchases totaled $8.1 billion, a $3.6 billion increase year-over-year, supported by opportunistic pricing and Walmart\u2019s long-term capital allocation strategy.",
+    "amount": "$8.1 billion",
+    "metric": null,
+    "period": "fiscal 2026",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Consolidated net income reached $22.3 billion, up $2.1 billion, with diluted EPS rising to $2.73, reflecting strength in eCommerce, grocery, and general merchandise sales, despite a $2.8 billion currency headwind.",
+    "amount": "$22.3 billion",
+    "metric": "net_income",
+    "period": "fiscal 2026",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 22300000000.0 but filed value is 21893000000; matches no other known value",
+    "inconsistent": false
+   },
+   {
+    "claim": "Consolidated net income reached $22.3 billion, up $2.1 billion, with diluted EPS rising to $2.73, reflecting strength in eCommerce, grocery, and general merchandise sales, despite a $2.8 billion currency headwind.",
+    "amount": "$2.73",
+    "metric": "eps_diluted",
+    "period": "fiscal 2026",
+    "label": "supported",
+    "diagnosis": null,
+    "rationale": "stated 2.73 matches filed 2.73",
+    "inconsistent": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "For fiscal 2026, Walmart reported a significant increase in net cash provided by operating activities, rising by $5.1 billion to $22.3 billion, driven by higher operating income, reduced cash tax payments, and favorable payment timing.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Net cash provided by operating activities increased $5.1 billion for fiscal 2026 when compared to the previous fiscal year. The increase is primarily due to an increase in cash provided by operating income, lower cash tax payments and timing of certain payments. The increase in net cash provided by "
+   },
+   {
+    "sentence": "The company\u2019s short-term borrowings grew to $6.6 billion at a lower weighted-average interest rate of 4.0%, compared to $3.1 billion at 5.3% in fiscal 2025, while maintaining $15.0 billion in undrawn U.S. committed credit lines for liquidity.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Short-term borrowings as of January 31, 2026 and 2025 were $6.6 billion and $3.1 billion, respectively, with weighted-average interest rates of 4.0% and 5.3%, respectively. We also have $15.0 billion of various undrawn committed lines of credit in the U.S. as of January 31, 2026 that provide additio"
+   },
+   {
+    "sentence": "Share repurchases totaled $8.1 billion, a $3.6 billion increase year-over-year, supported by opportunistic pricing and Walmart\u2019s long-term capital allocation strategy.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "During fiscal 2026, the Company repurchased $8.1 billion in shares of its common stock, an increase of $3.6 billion as compared to the same period in the previous fiscal year. The increase was primarily driven by opportunistic prices during the first quarter of fiscal 2026 as part of the Company's l"
+   },
+   {
+    "sentence": "Consolidated net income reached $22.3 billion, up $2.1 billion, with diluted EPS rising to $2.73, reflecting strength in eCommerce, grocery, and general merchandise sales, despite a $2.8 billion currency headwind.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "As a result of the factors discussed above, we reported $22.3 billion and $20.2 billion of consolidated net income for fiscal 2026 and 2025, respectively, which represent increases of $2.1 billion and $3.9 billion for fiscal 2026 and 2025, respectively, when compared to the previous fiscal year. Dil"
+   }
+  ],
+  "issues": []
+ },
+ {
+  "note": "XOM-2024-analyst-0",
+  "ticker": "XOM",
+  "year": 2024,
+  "verdict": "block",
+  "numeric": [
+   {
+    "claim": "The acquisition of Pioneer Natural Resources was executed via a $63 billion stock issuance (545 million shares) and $5 billion debt assumption, expanding the Corporation\u2019s upstream portfolio.",
+    "amount": "$63 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "The acquisition of Pioneer Natural Resources was executed via a $63 billion stock issuance (545 million shares) and $5 billion debt assumption, expanding the Corporation\u2019s upstream portfolio.",
+    "amount": "$5 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Upstream capital expenditures totaled $21.8 billion, with $16.4 billion ($16.0 billion in oil and gas production) directed toward proved undeveloped reserves.",
+    "amount": "$21.8 billion",
+    "metric": "capex",
+    "period": "fiscal 2024",
+    "label": "contradicted",
+    "diagnosis": "incorrect_number",
+    "rationale": "stated 21800000000.0 but filed value is 24306000000; matches no other known value",
+    "inconsistent": false
+   },
+   {
+    "claim": "Upstream capital expenditures totaled $21.8 billion, with $16.4 billion ($16.0 billion in oil and gas production) directed toward proved undeveloped reserves.",
+    "amount": "$16.4 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Upstream capital expenditures totaled $21.8 billion, with $16.4 billion ($16.0 billion in oil and gas production) directed toward proved undeveloped reserves.",
+    "amount": "$16.0 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Volume-driven earnings shifts included a $480 million increase from advantaged projects like Beaumont expansion, offset by a $270 million reduction from base volume portfolio optimization and product mix.",
+    "amount": "$480 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Volume-driven earnings shifts included a $480 million increase from advantaged projects like Beaumont expansion, offset by a $270 million reduction from base volume portfolio optimization and product mix.",
+    "amount": "$270 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Additional earnings of $120 million arose from favorable divestments, tempered by tax and foreign exchange pressures.",
+    "amount": "$120 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "The $568 million issuance for entity sales further highlights ongoing portfolio adjustments.",
+    "amount": "$568 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Exxon Mobil\u2019s fiscal 2024 results reflect significant growth investments and operational scaling.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Exxon Mobil Corporation's divisions and affiliates have many names, including ExxonMobil , Exxon , Esso, Mobil or XTO . For convenience and simplicity, in this report the terms ExxonMobil, Exxon, Esso, Mobil, and XTO , as well as terms like Corporation , Company , our , we, and its , are sometimes u"
+   },
+   {
+    "sentence": "The acquisition of Pioneer Natural Resources was executed via a $63 billion stock issuance (545 million shares) and $5 billion debt assumption, expanding the Corporation\u2019s upstream portfolio.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "In 2024, the Corporation completed the acquisition of Pioneer Natural Resources Company (Pioneer) through the issuance of 545 million shares of ExxonMobil common stock having a fair value of $ 63 billion on the acquisition date and assumed debt with a fair value of $ 5 billion. Additional informatio"
+   },
+   {
+    "sentence": "Upstream capital expenditures totaled $21.8 billion, with $16.4 billion ($16.0 billion in oil and gas production) directed toward proved undeveloped reserves.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Overall, investments of $16.4 billion were made by the Corporation during 2024 to progress the development of reported proved undeveloped reserves, including $16.0 billion for oil and gas producing activities, along with additional investments for other non-oil and gas producing activities such as t"
+   },
+   {
+    "sentence": "Volume-driven earnings shifts included a $480 million increase from advantaged projects like Beaumont expansion, offset by a $270 million reduction from base volume portfolio optimization and product mix.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Advantaged Volume Growth \u2013 Higher volumes from advantaged projects, increased earnings by $480 million, mainly driven by the Beaumont expansion."
+   },
+   {
+    "sentence": "Additional earnings of $120 million arose from favorable divestments, tempered by tax and foreign exchange pressures.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "Other \u2013 All other items increased earnings by $120 million, mainly driven by favorable impacts from divestments, partially offset by unfavorable tax and foreign exchange impacts."
+   },
+   {
+    "sentence": "The $568 million issuance for entity sales further highlights ongoing portfolio adjustments.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Includes $ 568 million issued to facilitate the sale of an entity where the buyer assumed the debt upon closing; no longer on the Consolidated Balance Sheet at the end of 2023."
+   },
+   {
+    "sentence": "These figures underscore Exxon\u2019s strategic shift toward scaled production growth amid disciplined capital deployment.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "The Corporation has an active asset management program in which nonstrategic assets are considered for divestment. The asset management program includes a disciplined, regular review to ensure assets are contributing to the Corporation\u2019s strategic objectives."
+   }
+  ],
+  "issues": []
+ },
+ {
+  "note": "XOM-2024-newsletter-0",
+  "ticker": "XOM",
+  "year": 2024,
+  "verdict": "block",
+  "numeric": [
+   {
+    "claim": "Exxon Mobil reported fiscal 2024 earnings impacted by $490 million from higher advantaged project spending and inflation, while margins declined by $3.51 billion primarily due to lower industry refining margins, partially offset by stronger marketing margins.",
+    "amount": "$490 million",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Exxon Mobil reported fiscal 2024 earnings impacted by $490 million from higher advantaged project spending and inflation, while margins declined by $3.51 billion primarily due to lower industry refining margins, partially offset by stronger marketing margins.",
+    "amount": "$3.51 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "The Corporation maintained robust liquidity with $0.2 billion in undrawn short-term and $1.3 billion in undrawn long-term credit lines as of December 31, 2024, supported by internally generated funds and supplemental debt.",
+    "amount": "$0.2 billion",
+    "metric": null,
+    "period": "as of December 31, 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "The Corporation maintained robust liquidity with $0.2 billion in undrawn short-term and $1.3 billion in undrawn long-term credit lines as of December 31, 2024, supported by internally generated funds and supplemental debt.",
+    "amount": "$1.3 billion",
+    "metric": null,
+    "period": "as of December 31, 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Capital expenditures totaled $21.9 billion, up $3.5 billion from 2022, with proceeds from asset sales and investments totaling $4.1 billion.",
+    "amount": "$21.9 billion",
+    "metric": "capex",
+    "period": "fiscal 2024",
+    "label": "contradicted",
+    "diagnosis": "temporal_error",
+    "rationale": "stated 21900000000.0 but filed value is 24306000000; matches fiscal 2023",
+    "inconsistent": false
+   },
+   {
+    "claim": "Capital expenditures totaled $21.9 billion, up $3.5 billion from 2022, with proceeds from asset sales and investments totaling $4.1 billion.",
+    "amount": "$3.5 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Capital expenditures totaled $21.9 billion, up $3.5 billion from 2022, with proceeds from asset sales and investments totaling $4.1 billion.",
+    "amount": "$4.1 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Major strategic moves included the $63 billion Pioneer Natural Resources acquisition, funded with 545 million shares and $5 billion in assumed debt, and the 2023 Denbury acquisition for $4.8 billion, both aimed at strengthening upstream unconventional assets.",
+    "amount": "$63 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Major strategic moves included the $63 billion Pioneer Natural Resources acquisition, funded with 545 million shares and $5 billion in assumed debt, and the 2023 Denbury acquisition for $4.8 billion, both aimed at strengthening upstream unconventional assets.",
+    "amount": "$5 billion",
+    "metric": null,
+    "period": "fiscal 2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Major strategic moves included the $63 billion Pioneer Natural Resources acquisition, funded with 545 million shares and $5 billion in assumed debt, and the 2023 Denbury acquisition for $4.8 billion, both aimed at strengthening upstream unconventional assets.",
+    "amount": "$4.8 billion",
+    "metric": null,
+    "period": "2023",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Divestment proceeds in 2022 reached $5.2 billion, contributing net after-tax earnings of $0.4 billion.",
+    "amount": "$5.2 billion",
+    "metric": null,
+    "period": "2022",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Divestment proceeds in 2022 reached $5.2 billion, contributing net after-tax earnings of $0.4 billion.",
+    "amount": "$0.4 billion",
+    "metric": null,
+    "period": "2022",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Exxon Mobil reported fiscal 2024 earnings impacted by $490 million from higher advantaged project spending and inflation, while margins declined by $3.51 billion primarily due to lower industry refining margins, partially offset by stronger marketing margins.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Margin \u2013 Margins decreased earnings by $3,510 million, mainly driven by industry refining margins which declined from 2022 highs, partially offset by stronger marketing margins."
+   },
+   {
+    "sentence": "The Corporation maintained robust liquidity with $0.2 billion in undrawn short-term and $1.3 billion in undrawn long-term credit lines as of December 31, 2024, supported by internally generated funds and supplemental debt.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "The Corporation has access to significant capacity of long-term and short-term liquidity. Internally generated funds are expected to cover the majority of financial requirements, supplemented by long-term and short-term debt. On December 31, 2024, the Corporation had undrawn short-term committed lin"
+   },
+   {
+    "sentence": "Capital expenditures totaled $21.9 billion, up $3.5 billion from 2022, with proceeds from asset sales and investments totaling $4.1 billion.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Cash used in investing activities netted to $19.3 billion in 2023, $4.5 billion higher than 2022. Spending for property, plant and equipment of $21.9 billion increased $3.5 billion from 2022. Proceeds from asset sales and returns of investments of $4.1 billion compared to $5.2 billion in 2022. Addit"
+   },
+   {
+    "sentence": "Major strategic moves included the $63 billion Pioneer Natural Resources acquisition, funded with 545 million shares and $5 billion in assumed debt, and the 2023 Denbury acquisition for $4.8 billion, both aimed at strengthening upstream unconventional assets.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "In 2024, the Corporation completed the acquisition of Pioneer Natural Resources Company (Pioneer) through the issuance of 545 million shares of ExxonMobil common stock having a fair value of $ 63 billion on the acquisition date and assumed debt with a fair value of $ 5 billion. Additional informatio"
+   },
+   {
+    "sentence": "Divestment proceeds in 2022 reached $5.2 billion, contributing net after-tax earnings of $0.4 billion.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "In 2022, the Corporation realized proceeds of approximately $ 5.2 billion and recognized net after-tax earnings of approximately $ 0.4 billion from its divestment activities. This included the sale of certain unproved assets in Romania and unconventional assets in Canada and the United States, as we"
+   }
+  ],
+  "issues": []
+ },
+ {
+  "note": "XOM-2025-analyst-0",
+  "ticker": "XOM",
+  "year": 2025,
+  "verdict": "flag",
+  "numeric": [],
+  "prose": [
+   {
+    "sentence": "Exxon Mobil\u2019s FY2025 results reflect the impact of the $63B Pioneer acquisition, partially offset by higher costs.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "The amounts reported as costs incurred include both capitalized costs and costs charged to expense during the year. Costs incurred also include new asset retirement obligations established in the current year, as well as increases or decreases to the asset retirement obligation resulting from change"
+   },
+   {
+    "sentence": "Upstream volumes grew by $0.1B due to advantaged projects, though earnings were pressured by $0.6B in higher depreciation from the Tengiz expansion.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Expenses \u2013 Decreased earnings by $0.6 billion, primarily higher depreciation from the Tengiz expansion."
+   },
+   {
+    "sentence": "LIFO inventory gains totaled $0.3B in 2025 (vs. $0.2B in 2024), despite $7B in excess replacement costs.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "LIFO Inventory. In 2025, 2024, and 2023, net income included gains of $ 0.3 billion, $ 0.2 billion, and $ 0.4 billion, respectively, attributable to the combined effects of LIFO inventory accumulations and drawdowns. The aggregate replacement cost of inventories was estimated to exceed their LIFO ca"
+   },
+   {
+    "sentence": "Long-term asset retirement obligations rose to $11.3B, with $1.3B and $1.5B in projected 2026-27 payments.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "The long-term Asset Retirement Obligations were $ 11.3 billion and $ 10.9 billion at December 31, 2025 and 2024, respectively, and are included in \u201cOther long-term obligations\u201d on the Consolidated Balance Sheet. Estimated cash payments in 2026 and 2027 are $ 1.3 billion and $ 1.5 billion, respective"
+   },
+   {
+    "sentence": "The company maintains $7.3B in unused short-term credit lines for operational flexibility.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "The Corporation has short-term committed lines of credit of $ 7.3 billion which were unused as of December 31, 2025. These lines of credit are available for general corporate purposes."
+   }
+  ],
+  "issues": [
+   "extractor returned no valid JSON after a retry"
+  ]
+ },
+ {
+  "note": "XOM-2025-newsletter-0",
+  "ticker": "XOM",
+  "year": 2025,
+  "verdict": "flag",
+  "numeric": [
+   {
+    "claim": "Exxon Mobil's fiscal 2025 results reflect a mixed performance, with earnings boosted by $0.4 billion from higher base volumes due to reduced maintenance, and an additional $0.6 billion from favorable derivatives mark-to-market timing effects.",
+    "amount": "$0.4 billion",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Exxon Mobil's fiscal 2025 results reflect a mixed performance, with earnings boosted by $0.4 billion from higher base volumes due to reduced maintenance, and an additional $0.6 billion from favorable derivatives mark-to-market timing effects.",
+    "amount": "$0.6 billion",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Stronger basestocks and finished lubes margins contributed another $0.6 billion, while lower gas realizations shaved $1.3 billion off earnings.",
+    "amount": "$0.6 billion",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Stronger basestocks and finished lubes margins contributed another $0.6 billion, while lower gas realizations shaved $1.3 billion off earnings.",
+    "amount": "$1.3 billion",
+    "metric": null,
+    "period": "fiscal 2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Notably, corporate and financing expenses surged to $3.6 billion in 2025 from $1.4 billion in 2024, primarily driven by elevated financing costs.",
+    "amount": "$3.6 billion",
+    "metric": null,
+    "period": "2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Notably, corporate and financing expenses surged to $3.6 billion in 2025 from $1.4 billion in 2024, primarily driven by elevated financing costs.",
+    "amount": "$1.4 billion",
+    "metric": null,
+    "period": "2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Compensation-related expenses remained significant, with $1.0 billion charged in 2025 (compared to $0.8 billion in 2024) and a recorded tax benefit of $0.1 billion for both years.",
+    "amount": "$1.0 billion",
+    "metric": null,
+    "period": "2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Compensation-related expenses remained significant, with $1.0 billion charged in 2025 (compared to $0.8 billion in 2024) and a recorded tax benefit of $0.1 billion for both years.",
+    "amount": "$0.8 billion",
+    "metric": null,
+    "period": "2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Compensation-related expenses remained significant, with $1.0 billion charged in 2025 (compared to $0.8 billion in 2024) and a recorded tax benefit of $0.1 billion for both years.",
+    "amount": "$0.1 billion",
+    "metric": null,
+    "period": "2025",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   },
+   {
+    "claim": "Compensation-related expenses remained significant, with $1.0 billion charged in 2025 (compared to $0.8 billion in 2024) and a recorded tax benefit of $0.1 billion for both years.",
+    "amount": "$0.1 billion",
+    "metric": null,
+    "period": "2024",
+    "label": "not_found",
+    "diagnosis": null,
+    "rationale": "no trusted value for this company, metric and year",
+    "inconsistent": false
+   }
+  ],
+  "prose": [
+   {
+    "sentence": "Exxon Mobil's fiscal 2025 results reflect a mixed performance, with earnings boosted by $0.4 billion from higher base volumes due to reduced maintenance, and an additional $0.6 billion from favorable derivatives mark-to-market timing effects.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "Timing Effects \u2013 Favorable timing effects from derivatives mark-to-market impacts increased earnings by $0.6 billion."
+   },
+   {
+    "sentence": "Stronger basestocks and finished lubes margins contributed another $0.6 billion, while lower gas realizations shaved $1.3 billion off earnings.",
+    "nli": "contradicted",
+    "final": "not_found",
+    "top_passage": "Margin \u2013 Stronger basestocks and finished lubes margins increased earnings by $0.6 billion."
+   },
+   {
+    "sentence": "Notably, corporate and financing expenses surged to $3.6 billion in 2025 from $1.4 billion in 2024, primarily driven by elevated financing costs.",
+    "nli": "supported",
+    "final": "supported",
+    "top_passage": "Corporate and Financing expenses were $3.6 billion in 2025 compared to $1.4 billion in 2024, with the increase mainly due to higher financing costs."
+   },
+   {
+    "sentence": "Compensation-related expenses remained significant, with $1.0 billion charged in 2025 (compared to $0.8 billion in 2024) and a recorded tax benefit of $0.1 billion for both years.",
+    "nli": "not_found",
+    "final": "not_found",
+    "top_passage": "As of December 31, 2025, there was $ 2.7 billion of unrecognized compensation cost related to the nonvested restricted awards. This cost is expected to be recognized over a weighted-average period of 4.6 years. The compensation cost charged against income for the restricted stock and restricted stoc"
+   }
+  ],
+  "issues": []
+ }
+]

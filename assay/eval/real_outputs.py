@@ -15,6 +15,9 @@ the evidence, and the reviewer ticks whether the verdict is right.
     python -m assay.eval.real_outputs generate
     python -m assay.eval.real_outputs run
     python -m assay.eval.real_outputs sheet
+
+With `--grounded` the writer is handed filing excerpts, so most of what it writes should be
+backed; that is the setting where false alarms show up.
 """
 
 from __future__ import annotations
@@ -42,6 +45,7 @@ from assay.llm import Budget, DiskCache, LLMClient, LLMRequest, OpenRouterBacken
 from assay.llm.backends import EmptyAnswerError
 from assay.pipeline import Pipeline
 from assay.policy.rules import RulePolicy
+from assay.verify.cascade import CascadeVerifier
 from assay.verify.consistency import ConsistencyChecker
 from assay.verify.local import NLIVerifier
 from assay.verify.numeric import CompanyResolver, FactBookSource, NumericVerifier
@@ -60,6 +64,27 @@ STYLES = {
         "figures. Do not say you lack data."
     ),
 }
+GROUNDED_STYLES = {
+    "analyst": (
+        "Write a 100 to 140 word analyst note on {company}'s fiscal {year} results using ONLY "
+        "the filing excerpts below. Use only figures and reasons that appear in them."
+    ),
+    "newsletter": (
+        "Write one paragraph (90 to 130 words) for an investor newsletter about {company}'s "
+        "fiscal {year} using ONLY the filing excerpts below. Use only figures and reasons that "
+        "appear in them."
+    ),
+}
+
+
+def excerpts(chunks: list[Any], rng: random.Random, n: int = 8) -> str:
+    """Passages a writer is handed: management discussion paragraphs that mention money."""
+    money = [c for c in chunks if c.item == "7" and "$" in c.text]
+    pool = money or [c for c in chunks if "$" in c.text]
+    picked = rng.sample(pool, min(n, len(pool)))
+    return "\n\n".join(c.text[:900] for c in picked)
+
+
 SYSTEM = "You are a financial writer. Write only the requested text, with no preamble."
 TEXT_SCHEMA: dict[str, Any] = {
     "type": "object",
@@ -84,10 +109,14 @@ def generate(args: argparse.Namespace) -> int:
     client = make_client([args.writer], 0.5)
     rng = random.Random(7)
     notes = []
-    for (ticker, _acc), (year, _chunks) in sorted(filings.items()):
-        for style, template in STYLES.items():
+    grounded = getattr(args, "grounded", False)
+    for (ticker, _acc), (year, chunks) in sorted(filings.items()):
+        for style, template in (GROUNDED_STYLES if grounded else STYLES).items():
             for k in range(args.per_style):
                 prompt = template.format(company=SHORT_NAMES[ticker], year=year)
+                given = excerpts(chunks, rng) if grounded else ""
+                if grounded:
+                    prompt = f"{prompt}\n\nFILING EXCERPTS:\n{given}"
                 # a varying seed so each sample is a different request, not a cached copy
                 request = LLMRequest(
                     model=args.writer, system=SYSTEM, temperature=0.8, max_tokens=500,
@@ -102,7 +131,7 @@ def generate(args: argparse.Namespace) -> int:
                 note_id = f"{ticker}-{year}-{style}-{k}"
                 notes.append(
                     {"id": note_id, "ticker": ticker, "year": year, "style": style,
-                     "text": text, "writer": args.writer}
+                     "text": text, "writer": args.writer, "grounded": grounded, "excerpts": given}
                 )  # fmt: skip
     DIR.mkdir(parents=True, exist_ok=True)
     (DIR / f"notes_{args.split}{getattr(args, 'tag', '')}.jsonl").write_text(
@@ -135,6 +164,8 @@ def run(args: argparse.Namespace) -> int:
     )  # fmt: skip
     nli = NLIVerifier(entail_threshold=0.8, contradict_threshold=0.8)
     judge = DecomposingVerifier(source, LLMJudgeVerifier(client, args.judge))
+    tau = getattr(args, "tau", None)
+    cascade = None if tau is None else CascadeVerifier(nli, judge, tau=tau)
 
     def one(note: dict[str, Any]) -> dict[str, Any]:
         report = pipeline.validate(note["id"], note["text"])
@@ -161,6 +192,14 @@ def run(args: argparse.Namespace) -> int:
             )  # fmt: skip
             evidence = source.retrieve(claim)
             first = nli.verify(claim, evidence)
+            if cascade is not None:  # the production decision rule
+                final = cascade.verify(claim, evidence).label
+                excerpt = evidence[0].content[:300] if evidence else ""
+                prose.append(
+                    {"sentence": s, "nli": first.label.value, "final": final.value,
+                     "top_passage": excerpt}
+                )  # fmt: skip
+                continue
             # The cascade: only NLI's "supported" is trusted (its "contradicted" fires on
             # merely unrelated text). A passed sentence goes to the judge to confirm; the rest
             # are simply not backed.
@@ -277,6 +316,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--tag", default="", help="suffix for file names, e.g. _mistral")
     parser.add_argument("--extractor", default="deepseek/deepseek-v4-flash")
     parser.add_argument("--judge", default="anthropic/claude-haiku-5.5")
+    parser.add_argument("--grounded", action="store_true", help="hand the writer filing excerpts")
+    parser.add_argument("--tau", type=float, default=None, help="use the production cascade")
     parser.add_argument("--per-style", type=int, default=3)
     parser.add_argument("--max-cost", type=float, default=1.0)
     args = parser.parse_args(argv)

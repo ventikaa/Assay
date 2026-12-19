@@ -685,5 +685,235 @@
         "primary_document": "tko-20231231x10k.htm"
       }
     ]
+  },
+  {
+    "ticker": "KO",
+    "cik": "0000021344",
+    "name": "COCA COLA CO",
+    "fiscal_year_end": "1231",
+    "annual_forms": {
+      "10-K": 8
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2025-12-31",
+        "filing_date": "2026-02-20",
+        "accession": "0001628280-26-010047",
+        "primary_document": "ko-20251231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-12-31",
+        "filing_date": "2025-02-20",
+        "accession": "0000021344-25-000011",
+        "primary_document": "ko-20241231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-12-31",
+        "filing_date": "2024-02-20",
+        "accession": "0000021344-24-000009",
+        "primary_document": "ko-20231231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-12-31",
+        "filing_date": "2023-02-21",
+        "accession": "0000021344-23-000011",
+        "primary_document": "ko-20221231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2021-12-31",
+        "filing_date": "2022-02-22",
+        "accession": "0000021344-22-000009",
+        "primary_document": "ko-20211231.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "MCD",
+    "cik": "0000063908",
+    "name": "MCDONALDS CORP",
+    "fiscal_year_end": "1231",
+    "annual_forms": {
+      "10-K": 10
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2025-12-31",
+        "filing_date": "2026-02-24",
+        "accession": "0000063908-26-000035",
+        "primary_document": "mcd-20251231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-12-31",
+        "filing_date": "2025-02-25",
+        "accession": "0000063908-25-000012",
+        "primary_document": "mcd-20241231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-12-31",
+        "filing_date": "2024-02-22",
+        "accession": "0000063908-24-000072",
+        "primary_document": "mcd-20231231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-12-31",
+        "filing_date": "2023-02-24",
+        "accession": "0000063908-23-000012",
+        "primary_document": "mcd-20221231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2021-12-31",
+        "filing_date": "2022-02-24",
+        "accession": "0000063908-22-000011",
+        "primary_document": "mcd-20211231.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "INTC",
+    "cik": "0000050863",
+    "name": "INTEL CORP",
+    "fiscal_year_end": "1226",
+    "annual_forms": {
+      "10-K": 7
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2025-12-27",
+        "filing_date": "2026-01-23",
+        "accession": "0000050863-26-000011",
+        "primary_document": "intc-20251227.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-12-28",
+        "filing_date": "2025-01-31",
+        "accession": "0000050863-25-000009",
+        "primary_document": "intc-20241228.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-12-30",
+        "filing_date": "2024-01-26",
+        "accession": "0000050863-24-000010",
+        "primary_document": "intc-20231230.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-12-31",
+        "filing_date": "2023-01-27",
+        "accession": "0000050863-23-000006",
+        "primary_document": "intc-20221231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2021-12-25",
+        "filing_date": "2022-01-27",
+        "accession": "0000050863-22-000007",
+        "primary_document": "intc-20211225.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "HD",
+    "cik": "0000354950",
+    "name": "HOME DEPOT, INC.",
+    "fiscal_year_end": "0131",
+    "annual_forms": {
+      "10-K": 8
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2026-02-01",
+        "filing_date": "2026-03-18",
+        "accession": "0001628280-26-019436",
+        "primary_document": "hd-20260201.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2025-02-02",
+        "filing_date": "2025-03-21",
+        "accession": "0000354950-25-000085",
+        "primary_document": "hd-20250202.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-01-28",
+        "filing_date": "2024-03-13",
+        "accession": "0000354950-24-000062",
+        "primary_document": "hd-20240128.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-01-29",
+        "filing_date": "2023-03-15",
+        "accession": "0000354950-23-000059",
+        "primary_document": "hd-20230129.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-01-30",
+        "filing_date": "2022-03-23",
+        "accession": "0000354950-22-000070",
+        "primary_document": "hd-20220130.htm"
+      }
+    ]
+  },
+  {
+    "ticker": "PFE",
+    "cik": "0000078003",
+    "name": "PFIZER INC",
+    "fiscal_year_end": "1231",
+    "annual_forms": {
+      "10-K": 5
+    },
+    "recent_annual_filings": [
+      {
+        "form": "10-K",
+        "report_date": "2025-12-31",
+        "filing_date": "2026-02-26",
+        "accession": "0000078003-26-000026",
+        "primary_document": "pfe-20251231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2024-12-31",
+        "filing_date": "2025-02-27",
+        "accession": "0000078003-25-000054",
+        "primary_document": "pfe-20241231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2023-12-31",
+        "filing_date": "2024-02-22",
+        "accession": "0000078003-24-000039",
+        "primary_document": "pfe-20231231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2022-12-31",
+        "filing_date": "2023-02-23",
+        "accession": "0000078003-23-000024",
+        "primary_document": "pfe-20221231.htm"
+      },
+      {
+        "form": "10-K",
+        "report_date": "2021-12-31",
+        "filing_date": "2022-02-24",
+        "accession": "0000078003-22-000027",
+        "primary_document": "pfe-20211231.htm"
+      }
+    ]
   }
 ]

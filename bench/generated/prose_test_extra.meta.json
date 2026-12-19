@@ -1,0 +1,15 @@
+{
+  "split": "test",
+  "generator_model": "google/gemini-3.1-flash-lite",
+  "claims": 175,
+  "by_error_type": {
+    "fabricated_fact": 58,
+    "unsupported_inference": 117
+  },
+  "dropped_by_checks": {
+    "fabricated_fact": 62,
+    "unsupported_inference": 3
+  },
+  "estimated_cost_usd": 0.0519,
+  "sha256": "e30922e71d0c937e34c0ff7892bbbfdf5d72b39cf8137adbd2acac28e48b72b3"
+}

@@ -457,3 +457,35 @@ figure; a company with no evidence is never passed; repeated runs agree.
 **Concept.** Metamorphic testing: when you cannot list every right answer, check that a change which should not
 matter does not change the output.
 **Teach-back.** Why does a blocked note from a closed-book writer tell us little about false alarms? (Answer: ____)
+
+## 2026-12-01: frozen test run
+**What.** Built facts, corpus and benchmarks for NVDA, AMZN, DIS, SBUX, JNJ with the same code and seeds, then ran
+the final settings once (experiment 0011, settings written before the run).
+**Result.** Numeric: 98.7% caught, no false contradictions. Prose cascade: 0 wrong claims passed (promise was at
+most 5%), 7.5% of genuine claims not passed.
+**Why it matters.** Dev and calibration were used to choose settings; this is the first number that was not.
+**Teach-back.** Why would it be wrong to rerun the test set after changing the prompt? (Answer: ____)
+
+## 2026-12-03: grounded writers
+**What.** Added `--grounded` and `--tau` to `real_outputs`; 40 notes written from filing excerpts (experiment 0012).
+**Result.** The checker over-blocks badly. Two causes: the number checker treats segment/change figures as company
+totals, and the local gate stops sentences the judge would accept.
+**Concept.** Distribution shift: a test set built by the same rules as the checker hides what real writing does.
+**Teach-back.** Why did the frozen test not catch the segment-figure problem? (Answer: ____)
+
+## 2026-12-03: fixes, fresh companies, demo, baseline
+**What.** `assay/verify/scope.py` (what kind of figure is this, asked before calling it wrong); the validator now
+reads unjudged figures against the filing text; local pre-filter removed; `assay/build.py` assembles the
+production setup; `assay/web.py` demo page; `assay/eval/notes.py` and `baseline.py`; experiments 0013, 0014.
+**Why.** Realistic writing broke the earlier checker (0012).
+**Teach-back.** Why can the scope step never cause a wrong figure to pass by itself? (Answer: ____)
+
+## 2026-12-05: hand-label sheet and three fixes
+**What.** `assay/eval/labels.py` + `labels.html` (blind sample of 100 real-note sentences, local labelling page,
+scorer). Retry token limit in `extract/extractor.py`; `naming_offset` in `bench/factbook.py`, used by
+`corpus/build.py`; section-title fallback in `corpus/filings.py`; tests; rebuilt the five fresh companies' chunks;
+experiment 0015.
+**Why.** There is no answer key for real notes, and three faults were known from 0013.
+**Result (development data).** 19 of 21 unreadable paragraphs recovered; details in 0015.
+**Concept.** Blind labelling: if the labeller sees the system's answer first, the labels drift towards it.
+**Teach-back.** Why can't the five fresh companies show that these fixes work? (Answer: ____)

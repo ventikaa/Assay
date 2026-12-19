@@ -43,6 +43,7 @@ from assay.policy.rules import RulePolicy
 from assay.verify.consistency import ConsistencyChecker
 from assay.verify.numeric import CompanyResolver, FactBookSource, NumericVerifier
 from assay.verify.periods import resolve_period
+from assay.verify.scope import ScopeCheck, ScopedNumericVerifier
 
 
 def _gt_amount_span(gt: dict[str, Any]) -> tuple[int, int]:
@@ -183,6 +184,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--data", type=Path, required=True)
     parser.add_argument("--model", required=True)
     parser.add_argument("--provider", default=None)
+    parser.add_argument(
+        "--scope-model", default=None, help="ask what kind of figure before calling it wrong"
+    )
     parser.add_argument("--limit", type=int, default=None)
     parser.add_argument("--workers", type=int, default=6)
     parser.add_argument("--max-cost", type=float, default=1.0)
@@ -210,19 +214,24 @@ def main(argv: list[str] | None = None) -> int:
 
     pricing = price_for(args.model, args.prices_from)
     budget = Budget(max_cost_usd=args.max_cost, pricing=pricing)
+    prices = {args.model: pricing}
+    if args.scope_model:
+        prices[args.scope_model] = price_for(args.scope_model, args.prices_from)
     client = LLMClient(
         OpenRouterBackend(),
         DiskCache(".cache/llm"),
         budget,
         offline=args.offline,
-        pricing_by_model={args.model: pricing},
+        pricing_by_model=prices,
     )
+    scope = ScopeCheck(client, args.scope_model) if args.scope_model else None
     pipeline = Pipeline(
         LLMExtractor(client, args.model, args.provider),
         FactBookSource(index, resolver),
-        NumericVerifier(),
+        ScopedNumericVerifier(NumericVerifier(), scope) if scope else NumericVerifier(),
         RulePolicy(),
         consistency=ConsistencyChecker(resolver, index),
+        scope=scope,
     )
 
     started = time.perf_counter()
@@ -258,6 +267,7 @@ def main(argv: list[str] | None = None) -> int:
             "split": split,
             "outputs_run": len(records),
             "extractor_model": args.model,
+            "scope_model": args.scope_model,
             "provider": args.provider,
             "alias_table_version": ALIAS_TABLE_VERSION,
             "alias_table_fingerprint": alias_table_fingerprint(),
